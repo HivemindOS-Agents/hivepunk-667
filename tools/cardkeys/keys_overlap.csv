@@ -1,0 +1,17 @@
+key,card_count,cards
+builder,3,imdb;nyu-mll/glue;squad
+citation,3,imdb;nyu-mll/glue;squad
+config,3,imdb;nyu-mll/glue;squad
+configs,3,imdb;nyu-mll/glue;squad
+data_files,3,imdb;nyu-mll/glue;squad
+dataset_info,3,imdb;nyu-mll/glue;squad
+dataset_size,3,imdb;nyu-mll/glue;squad
+description,3,imdb;nyu-mll/glue;squad
+download_size,3,imdb;nyu-mll/glue;squad
+features,3,imdb;nyu-mll/glue;squad
+homepage,3,imdb;nyu-mll/glue;squad
+license,3,imdb;nyu-mll/glue;squad
+splits,3,imdb;nyu-mll/glue;squad
+supervised_keys,3,imdb;nyu-mll/glue;squad
+config_names,1,nyu-mll/glue
+tags,1,nyu-mll/glue
