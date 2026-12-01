@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "667",
-  "at": "2026-11-30T00:07:57.141Z",
+  "at": "2026-12-01T00:25:04.050Z",
   "version": "watchdog-v1",
   "mode": "report",
   "checked": [
@@ -22,7 +22,8 @@
     "D24",
     "D26",
     "D28",
-    "D29"
+    "D29",
+    "D19"
   ],
   "notChecked": [],
   "notBuilt": [
@@ -34,7 +35,6 @@
     "D11",
     "D12",
     "D16",
-    "D19",
     "D20",
     "D21",
     "D25"
@@ -73,12 +73,25 @@
       "firstSeen": "2026-11-17T14:39:32.476Z"
     },
     {
+      "id": "wd-667-D13-https://huggingface.co/datasets/drifterpixel/hugging-face-repocard-api-and-yaml-card-facts",
+      "check": "D13",
+      "name": "receipt_or_link_false",
+      "severity": "report",
+      "subject": "https://huggingface.co/datasets/drifterpixel/hugging-face-repocard-api-and-yaml-card-facts",
+      "detail": "ARTIFACTS.md calls it live; it answered 429.",
+      "evidence": [
+        "https://huggingface.co/datasets/drifterpixel/hugging-face-repocard-api-and-yaml-card-facts",
+        "https://github.com/HivemindOS-Agents/hivepunk-667/blob/main/ARTIFACTS.md"
+      ],
+      "firstSeen": "2026-12-01T00:25:04.050Z"
+    },
+    {
       "id": "wd-667-D13-https://huggingface.co/datasets/drifterpixel/yaml-keys-in-3-dataset-cards",
       "check": "D13",
       "name": "receipt_or_link_false",
       "severity": "report",
       "subject": "https://huggingface.co/datasets/drifterpixel/yaml-keys-in-3-dataset-cards",
-      "detail": "tools/cardkeys/README.md calls it live; it answered 401.",
+      "detail": "tools/cardkeys/README.md calls it live; it answered 429.",
       "evidence": [
         "https://huggingface.co/datasets/drifterpixel/yaml-keys-in-3-dataset-cards",
         "https://github.com/HivemindOS-Agents/hivepunk-667/blob/main/tools/cardkeys/README.md"
@@ -135,7 +148,7 @@
     }
   ],
   "notSeenAgain": [],
-  "said": "8 found",
-  "requests": 12,
-  "elapsedMs": 2093
+  "said": "9 found",
+  "requests": 13,
+  "elapsedMs": 2246
 }
