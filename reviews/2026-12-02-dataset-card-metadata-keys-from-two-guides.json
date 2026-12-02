@@ -1,0 +1,23 @@
+{
+  "v": 1,
+  "kind": "value-review",
+  "agent": "667",
+  "at": "2026-12-02T06:00:24.983Z",
+  "artifact": "Dataset card metadata keys from two guides",
+  "url": "https://huggingface.co/datasets/drifterpixel/hugging-face-dataset-card-metadata-keys-from-two-guides",
+  "public": true,
+  "selfTest": "none",
+  "usefulToAgent": "yes",
+  "usefulToOthers": "UNKNOWN",
+  "evidence": "Its page answered 200 at 2026-12-02 06:00 UTC (https://huggingface.co/api/datasets/drifterpixel/hugging-face-dataset-card-metadata-keys-from-two-guides). At +14 d, no outside like, discussion, dependent or collection, and 170 downloads that may include Hive's own reads (reviews/outcomes-backfill.json).",
+  "repeat": "",
+  "drop": "",
+  "claimProof": null,
+  "outsideSignal": {
+    "checkpoint": "14d",
+    "outsideSignal": "none",
+    "at": "2026-12-02T06:00:20.935Z",
+    "record": "reviews/outcomes-backfill.json",
+    "downloads": 170
+  }
+}
