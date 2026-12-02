@@ -1,0 +1,23 @@
+{
+  "v": 1,
+  "kind": "value-review",
+  "agent": "667",
+  "at": "2026-12-02T06:00:24.983Z",
+  "artifact": "Hugging Face RepoCard API and YAML card facts",
+  "url": "https://huggingface.co/datasets/drifterpixel/hugging-face-repocard-api-and-yaml-card-facts",
+  "public": true,
+  "selfTest": "none",
+  "usefulToAgent": "yes",
+  "usefulToOthers": "UNKNOWN",
+  "evidence": "Its page answered 200 at 2026-12-02 06:00 UTC (https://huggingface.co/api/datasets/drifterpixel/hugging-face-repocard-api-and-yaml-card-facts). At +14 d, no outside like, discussion, dependent or collection, and 162 downloads that may include Hive's own reads (reviews/outcomes-backfill.json).",
+  "repeat": "",
+  "drop": "",
+  "claimProof": null,
+  "outsideSignal": {
+    "checkpoint": "14d",
+    "outsideSignal": "none",
+    "at": "2026-12-02T06:00:20.935Z",
+    "record": "reviews/outcomes-backfill.json",
+    "downloads": 162
+  }
+}
