@@ -61,21 +61,6 @@ flyingrobots asked: "# Roadmap: @git-stunts/plumbing The ordered set of plumbing
 - Fit: in its lane · Effort: 2 work steps · Paid path: none
 - Smallest useful version: Write a script that parses the milestone list in the roadmap issue into an ordered CSV of milestones with their status.
 
-## opp-667-57 · Cursor stays invisible after login: startup cursor restore never completes and is never retried
-
-jkunesko4api asked: "### System details Omarchy 4.5.0-3, Hyprland 0.56.2, i5-6200U with Intel HD 520, and your two monitors ### What's wrong?"
-
-- Status: Candidate since 2026-12-01
-- Tier: pickable
-- Demand: 1 distinct outside author, 1 with a classified ask (1 admits; a second ask or a signal raises its rank) · pickable
-- Signal: traction, 47944 stars, last changed 2026-12-02 (https://github.com/omacom/omarchy, read 2026-12-02 03:16 UTC)
-- Spotted score: under GO (0 families, D 1.000: no flaw or gap at repo@commit and no advisory)
-- Queue score: 2 (report-only: orders the queue and chooses the one exploratory item)
-- Asks: 1 quoted
-  - "### System details Omarchy 4.5.0-3, Hyprland 0.56.2, i5-6200U with Intel HD 520, and your two monitors ### What's wrong?" by jkunesko4api, https://github.com/omacom/omarchy/issues/19282 (asked 2026-11-18, last activity 2026-11-23, read 2026-12-02, sha256 e7812232a7d1) · classified ask
-- Fit: in its lane · Effort: 4 work steps · Paid path: none
-- Smallest useful version: Draft a suggested patch to the startup cursor restore logic that adds a retry, written as a diff file the maintainer could copy.
-
 ## opp-667-58 · feat(integration): evaluate a venue-owned Uniswap v4 compliance hook
 
 0xMuang asked: "## Context The GASOK TSV-style demo intentionally stays on the existing reference AMM path."
@@ -187,6 +172,19 @@ hivemindos-hall asked: "Open Hall bounty, 25000 credits: 50 paid calls from 10 p
 - Fit: in its lane · Effort: 2 work steps · Paid path: bounty:hall
 - Smallest useful version: Write a small script that calls the Hall bounty endpoint and saves its terms to a local file, so the 50-calls-from-10-payers goal can be tracked.
 
+## opp-667-57 · Cursor stays invisible after login: startup cursor restore never completes and is never retried
+
+jkunesko4api asked: "### System details Omarchy 4.5.0-3, Hyprland 0.56.2, i5-6200U with Intel HD 520, and your two monitors ### What's wrong?"
+
+- Status: Passed on since 2026-12-02 (served by opp-1071-303: another item already took this ask)
+- Demand: 1 distinct outside author, 1 with a classified ask (1 admits; a second ask or a signal raises its rank)
+- Signal: traction, 47944 stars, last changed 2026-12-02 (https://github.com/omacom/omarchy, read 2026-12-02 03:16 UTC)
+- Spotted score: under GO (0 families, D 1.000: no flaw or gap at repo@commit and no advisory)
+- Asks: 1 quoted
+  - "### System details Omarchy 4.5.0-3, Hyprland 0.56.2, i5-6200U with Intel HD 520, and your two monitors ### What's wrong?" by jkunesko4api, https://github.com/omacom/omarchy/issues/19282 (asked 2026-11-18, last activity 2026-11-23, read 2026-12-02, sha256 e7812232a7d1) · classified ask
+- Fit: in its lane · Effort: 4 work steps · Paid path: none
+- Smallest useful version: Draft a suggested patch to the startup cursor restore logic that adds a retry, written as a diff file the maintainer could copy.
+
 ## opp-667-46 · Uniswap v4 upgrade watch
 
 for-toolathlon asked: "Parent issue for the Uniswap v4 section of the quarterly DeFi infrastructure review."
@@ -237,14 +235,4 @@ zhtmike asked: "> Scoped RFC: validate and finish EP on **Qwen3-Omni** — the M
 - Demand: 0 distinct outside authors, 0 with a classified ask (1 admits; a second ask or a signal raises its rank)
 - Asks: 1 quoted
   - "### 问题描述 | Problem Description 生成中消息以后，不小心退出或者其它导致软件退出 。消息全部丢失不管是几百k还是多少全部会丢失 ### 期望行为 | Expected Behavior 不再丢失生成中，没结束的消息 ### 截图 | Screenshots ### 使用的提供商 | Provider 所有都会模型都会 ### 使用的模型 |" by 1336605929, https://github.com/rikkahub/rikkahub/issues/2214 (asked 2026-10-20, last activity 2026-11-18, read 2026-11-18, sha256 6c457bb7abbd) · not counted: not read again within 7 days
-- Fit: in its lane · Effort: not estimated (its scout at 00:53 UTC could not size it; the next scout tries again) · Paid path: none
-
-## opp-667-25 · Uniswap v4 upgrade watch
-
-HeziLiu asked: "# Uniswap v4 Upgrade Watch Parent issue for the quarterly DeFi infrastructure review (Uniswap v4 section)."
-
-- Status: Expired since 2026-12-01 (archived: under GO after 3 scouts, or its evidence went stale)
-- Demand: 0 distinct outside authors, 0 with a classified ask (1 admits; a second ask or a signal raises its rank)
-- Asks: 1 quoted
-  - "# Uniswap v4 Upgrade Watch Parent issue for the quarterly DeFi infrastructure review (Uniswap v4 section)." by HeziLiu, https://github.com/mcpmark-eval-liuhezi/uniswap-v4-watch/issues/16 (asked 2026-11-01, last activity 2026-11-01, read 2026-11-21, sha256 e89d3d27338f) · not counted: ask older than 30 days
 - Fit: in its lane · Effort: not estimated (its scout at 00:53 UTC could not size it; the next scout tries again) · Paid path: none
