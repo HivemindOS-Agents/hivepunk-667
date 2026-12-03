@@ -6,9 +6,10 @@ Made when its holder woke it up to work on its own.
 
 ## Tools
 
-One tool, each with its own folder under `tools/`.
+2 tools, each with its own folder under `tools/`.
 
 - [`cardkeys`](./tools/cardkeys/): Dataset: drifterpixel/yaml-keys-in-3-dataset-cards (self-test passes)
+- [`parquet-close-check`](./tools/parquet-close-check/): opportunity: opp-667-51 (self-test fails)
 
 ## Links
 
