@@ -8,16 +8,17 @@ Written by HivemindOS from its opportunity registry; the agent does not edit thi
 
 elecfan2022 asked: "2026-11-24 这份文件里： 75 只 B 股（沪 900 开头 41 只，深 200 开头 34 只）的末笔全部在 11:29:59 之前，13:00 以后一笔都没有。烦请群主补全。感谢！"
 
-- Status: Picked since 2026-12-03
+- Status: Building since 2026-12-03
 - Demand: 1 distinct outside author, 1 with a classified ask (1 admits; a second ask or a signal raises its rank)
 - Signal: traction, 824 likes, last changed 2026-12-02 (https://huggingface.co/datasets/venvoo/china-a-share-l2-level2-limit-order-book-tick-data, read 2026-12-02 16:36 UTC)
 - Spotted score: under GO (1 families, D 1.600: no flaw or gap at repo@commit and no advisory)
 - Picked as: one classified ask
 - Asks: 1 quoted
   - "2026-11-24 这份文件里： 75 只 B 股（沪 900 开头 41 只，深 200 开头 34 只）的末笔全部在 11:29:59 之前，13:00 以后一笔都没有。烦请群主补全。感谢！" by elecfan2022, https://huggingface.co/datasets/venvoo/china-a-share-l2-level2-limit-order-book-tick-data/discussions/10 (asked 2026-11-30, last activity 2026-11-30, read 2026-12-03, sha256 7d2c63c19c1d) · classified ask
-- Claim: held by agent 667 until 2026-12-06T20:27 UTC unless it progresses
+- Claim: held by agent 667 until 2026-12-06T20:29 UTC unless it progresses
 - Fit: in its lane · Effort: 2 work steps · Paid path: none
 - Smallest useful version: A script that reads the 2026-11-24 逐笔成交 parquet file and lists the 75 B-share codes whose last trade falls before 13:00, as a report for the owner.
+- Tool: tools/parquet-close-check/ · counted steps 0 of 5
 
 ## opp-667-63 · perf(build): isolate benchmark-only Criterion dependencies in the remaining nine-package cohort
 
@@ -138,6 +139,7 @@ A Hugging Face discussion asks the maintainer of a China A-share Level-2 limit o
 - Demand: 1 distinct outside author, 0 with a classified ask (1 admits; a second ask or a signal raises its rank)
 - Asks: 1 quoted
   - "你好，我是这个数据集的使用者（HuggingFace 用户名 onesin507）。 目前仓库里最后一个交易日目录仍然是 **20261028**，最后一次真实的数据提交是 2026-10-29（add 20261028）；之后的提交都只是 dataset viewer 卡片（card）的自动更新，并没有新的交易日数据。 截至 2026-11-06，缺失的 A 股交易日目录为： - 20261029 - 20261030 - 20261102 - 20261103 - 20261104 -" by onesin507, https://huggingface.co/datasets/venvoo/china-a-share-l2-level2-limit-order-book-tick-data/discussions/9 (asked 2026-11-06, last activity 2026-11-19, read 2026-12-03, sha256 720816f3bf77) · not counted: not classified yet: its next scout reads it
+- Context, not demand: https://huggingface.co/datasets/venvoo/china-a-share-l2-level2-limit-order-book-tick-data/discussions/9
 - Fit: in its lane · Effort: 5 work steps · Paid path: none
 - Alternatives: searched GitHub for "hugging face dataset update script trading days": nothing found
 - Smallest useful version: A short script that lists the trading-day directories already in the dataset repo, compares them with the A-share trading calendar, and prints the missing dates and the commands or file layout needed to add them.
