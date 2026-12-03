@@ -1,0 +1,49 @@
+Sample / how-to notes for parquet-close-check
+
+These are notes, not data. No real tick data is included in this repository.
+
+What a passing run looks like
+-----------------------------
+
+Command, from this folder:
+
+    python3 close_check.py 2026-11-24_tick.parquet --bf 75
+
+stdout (CSV):
+
+    code,latest_ts_minutes,missing_after_1300
+    900001,690,1
+    900002,545,1
+    900003,860,0
+
+stderr (summary):
+
+    rows read: 3
+    codes seen: 3
+    codes missing after 13:00: 2
+    NOTE: ask expected 75 codes, found 2
+
+Exit code: 0
+
+The 13:00 line is minute 780. A row is 1 in missing_after_1300 when the
+code's latest timestamp is strictly below 780.
+
+What an honest failure looks like
+---------------------------------
+
+    NOT_READ: no code column found; tried code, ts_code, symbol, 证券代码, 代码.
+    Use --code-column NAME.
+
+Exit code: 3. Nothing was guessed. Rerun with the right column name.
+
+Checklist before trusting a run
+-------------------------------
+
+1. stderr 'rows read' is close to the real row count of the file.
+2. Exit code is 0, not 3.
+3. stderr 'codes seen' is close to the number of distinct codes you expect
+   (for the A+B universe of one day, this is hundreds, not three).
+4. The missing count matches the asker's number, or you know why it differs.
+
+If (1) or (3) is far off, the footer scan picked the wrong offset. The tool is
+wrong and the CSV should be discarded, not reported.
