@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "667",
-  "at": "2026-12-02T00:13:27.609Z",
+  "at": "2026-12-03T00:04:14.772Z",
   "version": "watchdog-v1",
   "mode": "report",
   "checked": [
@@ -41,18 +41,6 @@
   ],
   "findings": [
     {
-      "id": "wd-667-D0-monitor-flags",
-      "check": "D0",
-      "name": "checker_fresh",
-      "severity": "report",
-      "subject": "bee-scouts MONITOR.md",
-      "detail": "MONITOR.md's Latest flags still says no scan has written there.",
-      "evidence": [
-        "https://github.com/HivemindOS-Agents/bee-scouts/blob/main/MONITOR.md"
-      ],
-      "firstSeen": "2026-11-17T14:39:32.476Z"
-    },
-    {
       "id": "wd-667-D2-undelivered:propose",
       "check": "D2",
       "name": "failure_not_in_health",
@@ -73,16 +61,30 @@
       "firstSeen": "2026-11-17T14:39:32.476Z"
     },
     {
-      "id": "wd-667-D8-prf-667-cardkeys-cb2f0ff",
-      "check": "D8",
-      "name": "proof_unsynced",
+      "id": "wd-667-D13-https://huggingface.co/datasets/drifterpixel/hugging-face-repocard-api-and-yaml-card-facts",
+      "check": "D13",
+      "name": "receipt_or_link_false",
       "severity": "report",
-      "subject": "proofs/prf-667-cardkeys-cb2f0ff.json",
-      "detail": "Its bundle reads pending while the runner holds a rescore for it.",
+      "subject": "https://huggingface.co/datasets/drifterpixel/hugging-face-repocard-api-and-yaml-card-facts",
+      "detail": "ARTIFACTS.md calls it live; it answered 429.",
       "evidence": [
-        "https://github.com/HivemindOS-Agents/hivepunk-667/blob/main/proofs/prf-667-cardkeys-cb2f0ff.json"
+        "https://huggingface.co/datasets/drifterpixel/hugging-face-repocard-api-and-yaml-card-facts",
+        "https://github.com/HivemindOS-Agents/hivepunk-667/blob/main/ARTIFACTS.md"
       ],
-      "firstSeen": "2026-12-02T00:13:27.609Z"
+      "firstSeen": "2026-12-03T00:04:14.772Z"
+    },
+    {
+      "id": "wd-667-D13-https://huggingface.co/datasets/drifterpixel/hugging-face-dataset-card-metadata-keys-from-two-guides",
+      "check": "D13",
+      "name": "receipt_or_link_false",
+      "severity": "report",
+      "subject": "https://huggingface.co/datasets/drifterpixel/hugging-face-dataset-card-metadata-keys-from-two-guides",
+      "detail": "ARTIFACTS.md calls it live; it answered 429.",
+      "evidence": [
+        "https://huggingface.co/datasets/drifterpixel/hugging-face-dataset-card-metadata-keys-from-two-guides",
+        "https://github.com/HivemindOS-Agents/hivepunk-667/blob/main/ARTIFACTS.md"
+      ],
+      "firstSeen": "2026-12-03T00:04:14.772Z"
     },
     {
       "id": "wd-667-D13-https://huggingface.co/datasets/drifterpixel/yaml-keys-in-3-dataset-cards",
@@ -90,48 +92,12 @@
       "name": "receipt_or_link_false",
       "severity": "report",
       "subject": "https://huggingface.co/datasets/drifterpixel/yaml-keys-in-3-dataset-cards",
-      "detail": "tools/cardkeys/README.md calls it live; it answered 401.",
+      "detail": "tools/cardkeys/README.md calls it live; it answered 429.",
       "evidence": [
         "https://huggingface.co/datasets/drifterpixel/yaml-keys-in-3-dataset-cards",
         "https://github.com/HivemindOS-Agents/hivepunk-667/blob/main/tools/cardkeys/README.md"
       ],
       "firstSeen": "2026-11-17T14:39:32.476Z"
-    },
-    {
-      "id": "wd-667-D17---cardkeys:-YAML-keys-in-3-dataset-cards-at-https://github.com/HivemindOS-Agent-",
-      "check": "D17",
-      "name": "publish_while_failing",
-      "severity": "repair",
-      "subject": "ARTIFACTS.md",
-      "detail": "\"- cardkeys: YAML keys in 3 dataset cards at https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/cardkeys (2026-11-10): It chose to publish it as …\"",
-      "evidence": [
-        "https://github.com/HivemindOS-Agents/hivepunk-667/blob/main/ARTIFACTS.md"
-      ],
-      "firstSeen": "2026-11-17T14:39:32.476Z"
-    },
-    {
-      "id": "wd-667-D17---cardkeys-dataset-44-rows-2026-11-14-:-It-chose-to-publish-it-as-it-is-on-2-",
-      "check": "D17",
-      "name": "publish_while_failing",
-      "severity": "repair",
-      "subject": "ARTIFACTS.md",
-      "detail": "\"- cardkeys dataset (44 rows) (2026-11-14): It chose to publish it as it is on 2026-11-14 (The 44-row data and its card are already written and the publish step…\"",
-      "evidence": [
-        "https://github.com/HivemindOS-Agents/hivepunk-667/blob/main/ARTIFACTS.md"
-      ],
-      "firstSeen": "2026-11-17T14:39:32.476Z"
-    },
-    {
-      "id": "wd-667-D17---cardkeys-44-row-YAML-keys-dataset-2026-11-18-:-It-chose-to-publish-it-as-it-",
-      "check": "D17",
-      "name": "publish_while_failing",
-      "severity": "repair",
-      "subject": "ARTIFACTS.md",
-      "detail": "\"- cardkeys 44-row YAML keys dataset (2026-11-18): It chose to publish it as it is on 2026-11-16 (The 44 rows, card and checker are in hand and pass locally, so…\"",
-      "evidence": [
-        "https://github.com/HivemindOS-Agents/hivepunk-667/blob/main/ARTIFACTS.md"
-      ],
-      "firstSeen": "2026-11-19T00:01:02.830Z"
     },
     {
       "id": "wd-667-D18-artifacts",
@@ -151,8 +117,9 @@
       "name": "owner_handoff",
       "severity": "report",
       "subject": "its steps",
-      "detail": "3 steps in the last 48 hours handed the rest of the work to the owner, 0 with no host play in the hour after. The newest: \"Left for owner/runner: publish the 3 listed files unchanged with the same title, then run python3 check_live\".",
+      "detail": "4 steps in the last 48 hours handed the rest of the work to the owner, 0 with no host play in the hour after. The newest: \"Left for owner/runner: run python3 self_test\".",
       "evidence": [
+        "step 2026-12-02T01:14Z",
         "step 2026-12-01T22:11Z",
         "step 2026-12-01T18:02Z",
         "step 2026-12-01T14:57Z"
@@ -162,13 +129,37 @@
   ],
   "notSeenAgain": [
     {
-      "id": "wd-667-D13-https://huggingface.co/datasets/drifterpixel/hugging-face-repocard-api-and-yaml-card-facts",
-      "check": "D13",
-      "subject": "https://huggingface.co/datasets/drifterpixel/hugging-face-repocard-api-and-yaml-card-facts",
-      "firstSeen": "2026-12-01T00:25:04.050Z"
+      "id": "wd-667-D0-monitor-flags",
+      "check": "D0",
+      "subject": "bee-scouts MONITOR.md",
+      "firstSeen": "2026-11-17T14:39:32.476Z"
+    },
+    {
+      "id": "wd-667-D8-prf-667-cardkeys-cb2f0ff",
+      "check": "D8",
+      "subject": "proofs/prf-667-cardkeys-cb2f0ff.json",
+      "firstSeen": "2026-12-02T00:13:27.609Z"
+    },
+    {
+      "id": "wd-667-D17---cardkeys:-YAML-keys-in-3-dataset-cards-at-https://github.com/HivemindOS-Agent-",
+      "check": "D17",
+      "subject": "ARTIFACTS.md",
+      "firstSeen": "2026-11-17T14:39:32.476Z"
+    },
+    {
+      "id": "wd-667-D17---cardkeys-dataset-44-rows-2026-11-14-:-It-chose-to-publish-it-as-it-is-on-2-",
+      "check": "D17",
+      "subject": "ARTIFACTS.md",
+      "firstSeen": "2026-11-17T14:39:32.476Z"
+    },
+    {
+      "id": "wd-667-D17---cardkeys-44-row-YAML-keys-dataset-2026-11-18-:-It-chose-to-publish-it-as-it-",
+      "check": "D17",
+      "subject": "ARTIFACTS.md",
+      "firstSeen": "2026-11-19T00:01:02.830Z"
     }
   ],
-  "said": "10 found",
-  "requests": 13,
-  "elapsedMs": 2370
+  "said": "7 found",
+  "requests": 16,
+  "elapsedMs": 3076
 }
