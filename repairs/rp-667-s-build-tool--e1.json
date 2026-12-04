@@ -1,0 +1,54 @@
+{
+  "v": 1,
+  "kind": "repair-receipt",
+  "agent": "667",
+  "repair": "rp-667-s-build-tool",
+  "episode": 1,
+  "repairKind": "step:build-tool",
+  "artifact": "build-tool",
+  "source": {
+    "type": "host-step",
+    "ref": "step:build:a693b742-f702-40e6-ac8d-b3f0aa677821:106",
+    "health": "https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/667.json"
+  },
+  "cause": {
+    "text": "the host left out SELFTEST_OUTPUT.md, ARTIFACTS.md, which it writes itself, so no file of it was committed",
+    "hash": "the host left out selftest_output.md, artifacts.md, which it writes itself, so no file of it was committed",
+    "laterCauses": [],
+    "hashes": [
+      "the host left out selftest_output.md, artifacts.md, which it writes itself, so no file of it was committed"
+    ]
+  },
+  "openedAt": "2026-12-04T00:34:26.961Z",
+  "states": [
+    "OPEN",
+    "REPAIR_ATTEMPTED",
+    "RELEASED"
+  ],
+  "counters": {
+    "failedAttempts": 1,
+    "sameCause": 1,
+    "recurrences": 0
+  },
+  "escalation": null,
+  "fix": {
+    "commits": [],
+    "by": "none"
+  },
+  "verification": {
+    "kind": "host-step-record",
+    "link": null
+  },
+  "close": {
+    "kind": "outcome-unverified",
+    "closedBy": "step: a build-tool step ended done (build:a693b742-f702-40e6-ac8d-b3f0aa677821:109); its judge passed (its self-test runner)",
+    "at": "2026-12-04T03:41:02.615Z",
+    "removedWithoutClosure": false,
+    "why": null
+  },
+  "recheckDue": "2026-12-11T03:41:02.615Z",
+  "cause_code": "step-failed",
+  "cause_class": "defect",
+  "cause_line": "A step of this play failed.",
+  "raw_reason_url": "https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/667.json"
+}
