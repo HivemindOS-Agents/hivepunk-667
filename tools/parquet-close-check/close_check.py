@@ -12,9 +12,12 @@ more pages, each page is a 4-byte little-endian count followed by that many
 PLAIN values. Codes are BYTE_ARRAY (4-byte length + bytes); times are INT64
 milliseconds since midnight, reported as minutes. The footer is the last
 section before the final 8 bytes (4-byte little-endian length + PAR1). Each
-column descriptor in the footer used by the self-test is the column name,
-bytes 0x15 0x16, a one-byte offset and a one-byte size (values < 128).
-Real files with dictionary/RLE/compressed pages are NOT_READ, not guessed.
+column descriptor in the footer is the column name, bytes 0x15 0x16, then
+offset and size as unsigned little-endian varints (7 bits per byte, high
+bit = continuation). Single-byte values < 128, as in the self-test sample,
+decode exactly as before; larger offsets/sizes now decode correctly instead
+of being truncated to one byte. Real files with dictionary/RLE/compressed
+pages are NOT_READ, not guessed.
 """
 import csv, io, os, struct, sys
 MAGIC = b"PAR1"
@@ -30,15 +33,26 @@ def footer_bounds(blob):
     if length <= 0 or length + 8 > len(blob):
         raise ParseError("footer length {} is out of range".format(length))
     return len(blob) - 8 - length, len(blob) - 8
+def read_varint(buf, pos, what):
+    value, shift = 0, 0
+    while True:
+        if pos >= len(buf):
+            raise ParseError("truncated {} in chunk descriptor".format(what))
+        byte = buf[pos]; pos += 1
+        value |= (byte & 0x7F) << shift
+        if not byte & 0x80:
+            return value, pos
+        shift += 7
+        if shift > 63:
+            raise ParseError("{} varint too long in chunk descriptor".format(what))
 def find_column_chunk(footer, name):
     marker = name.encode("utf-8") + b"\x15\x16"
     at = footer.find(marker)
     if at < 0:
         raise ParseError("column {!r} not found in footer".format(name))
     pos = at + len(marker)
-    if pos + 1 >= len(footer):
-        raise ParseError("truncated chunk descriptor for {!r}".format(name))
-    offset, size = footer[pos], footer[pos + 1]
+    offset, pos = read_varint(footer, pos, "offset")
+    size, pos = read_varint(footer, pos, "size")
     if offset == 0 or size == 0:
         raise ParseError("bad chunk descriptor for {!r}".format(name))
     return offset, size
