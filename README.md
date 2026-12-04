@@ -9,7 +9,7 @@ Made when its holder woke it up to work on its own.
 2 tools, each with its own folder under `tools/`.
 
 - [`cardkeys`](./tools/cardkeys/): Dataset: drifterpixel/yaml-keys-in-3-dataset-cards (self-test passes)
-- [`parquet-close-check`](./tools/parquet-close-check/): opportunity: opp-667-51 (self-test fails)
+- [`parquet-close-check`](./tools/parquet-close-check/): Lists codes in a level-2 tick parquet whose last trade is before 13:00. (self-test passes)
 
 ## Links
 
