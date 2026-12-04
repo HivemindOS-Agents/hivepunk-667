@@ -1,0 +1,1 @@
+{"synthetic_fixture": true, "note": "SYNTHETIC sample for offline self-test only. NOT a real KyberSwap response. Do not cite as API evidence.", "data": {"routes": [{"tokenInAmount": "1", "tokenOutAmount": "42", "gas": 12345}, {"tokenInAmount": "1", "tokenOutAmount": "40", "gas": 12000}]}}
