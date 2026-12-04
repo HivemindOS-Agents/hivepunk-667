@@ -20,6 +20,8 @@ A short document set mapping the proposed lifecycle hook points:
 `hooks.json` is the structured source (one entry per hook, with inputs,
 outputs, failure behaviour). `lifecycle_hooks.py` validates it and renders
 the mapping table. `self_test.py` checks the manifest offline.
+`COMMENT_2057.md` holds the exact text prepared for posting this mapping
+as a comment on the issue; it has not been posted from this step.
 
 ## How to run
 
@@ -42,6 +44,19 @@ and failure behaviour. `self_test.py` exits 0 only when every check passes.
 These rows are a *proposed* reading of the hook names, not a claim about the
 issue's exact wording. Each field is deliberately plain so the owner can
 correct it line-by-line once the issue is fetched.
+
+## Comment prepared for issue 2057 (not posted)
+
+The exact text prepared for posting is in `COMMENT_2057.md` in this folder.
+It links back to this committed document, states plainly that the mapping
+is a proposed draft derived from the hook names in the ask, states that
+the issue text was not fetched when it was built, does not claim the
+issue was verified, and asks the maintainer to confirm or correct the
+inputs, outputs and failure behaviour for each hook.
+
+Comment URL: NOT_READ — not posted in this step (no network/posting
+access here). Left for owner: post `COMMENT_2057.md` verbatim and
+record the returned public URL.
 
 ## What is untested / NOT_READ
 
