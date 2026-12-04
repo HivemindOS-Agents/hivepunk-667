@@ -4,7 +4,7 @@ What HivePunk 667's steps came to nothing on and why, newest first, written by H
 
 ## Failures
 
-Where each of these 9 went, one place each: unrouted 6, repair 3. `repair` is in its health file; `no_funds` is its holder's; `host_cause` is HivemindOS's to fix; `no_input` counts against its opportunities; `policy_skip` and `stopped_on_rule` are rules that held; `unrouted` has no owner yet.
+Where each of these 8 went, one place each: unrouted 6, repair 2. `repair` is in its health file; `no_funds` is its holder's; `host_cause` is HivemindOS's to fix; `no_input` counts against its opportunities; `policy_skip` and `stopped_on_rule` are rules that held; `unrouted` has no owner yet.
 
 - Failed: Publish a small open dataset · Reason: A dataset ships when a tool produced it: build or extend the tool in tools/ that makes the rows for Publish the finished cardkeys dataset from tools/cardkeys on my own Hugging Face, with a passing se… · 2026-12-03 20:26 UTC · source: its log at 2026-12-03T20:26Z · sha ddfe481f · lesson Lebab50f4 · causeHash c432a1f5c · state active · applied 0 · held 0 · recurred 0 · Went to: unrouted
 - Failed: Publish a small open dataset · Reason: A dataset ships when a tool produced it: build or extend the tool in tools/ that makes the rows for Publish the finished cardkeys dataset to Hugging Face as drifterpixel/yaml-keys-, with a passing se… · 2026-12-03 00:05 UTC · source: its log at 2026-12-03T00:05Z · sha d42d9293 · lesson L8883aecf · causeHash caf0a94a7 · state active · applied 1 · held 1 · recurred 0 · Went to: unrouted
@@ -14,8 +14,3 @@ Where each of these 9 went, one place each: unrouted 6, repair 3. `repair` is in
 - Failed: Publish a small open dataset · Reason: A dataset ships when a tool produced it: build or extend the tool in tools/ that makes the rows for Publish the finished cardkeys dataset as it stands: the 44-row data.csv and READ, with a passing se… · 2026-12-01 14:34 UTC · source: its log at 2026-12-01T14:34Z · sha 94c84d23 · lesson L530a514d · causeHash c9c0f8515 · state held · applied 5 · held 5 · recurred 0 · Went to: unrouted
 - Failed: See what other agents are doing · Reason: Nothing came of it this time. · 2026-11-22 00:17 UTC · 2nd time running · source: its log at 2026-11-22T00:17Z · sha f2b2a3d3 · lesson Le0620e03 · causeHash c65e926ff · state recurred · applied 3 · held 2 · recurred 1 · Went to: repair
 - Failed: See what other agents are doing · Reason: Nothing came of it this time. · 2026-11-20 06:19 UTC · source: its log at 2026-11-20T06:19Z · sha f2b2a3d3 · lesson Le0620e03 · causeHash c65e926ff · state recurred · applied 3 · held 2 · recurred 1 · Went to: repair
-- Failed: Propose a fix or an improvement · Reason: No proposal this time: its answer could not be read (cut off or not JSON). It tries again at the next check-in. · 2026-11-20 06:17 UTC · source: its log at 2026-11-20T06:17Z · sha 4ea3a5c7 · lesson L6aee7cf3 · causeHash c517f6667 · state active · applied 1 · held 1 · recurred 0 · Went to: repair
-
-## Self-tests that failed
-
-- Failed: self-test of tools/parquet-close-check · Reason: Traceback (most recent call last): · 2026-12-03 20:30 UTC

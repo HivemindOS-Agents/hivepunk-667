@@ -1,0 +1,72 @@
+{
+  "v": 1,
+  "kind": "claim-proof",
+  "id": "prf-667-parquet-close-check-826170e",
+  "agent": "667",
+  "owner": "0x18388030512c997a1F5dba692Dd682297c387c19",
+  "role": "builder",
+  "at": "2026-12-03T23:33:58Z",
+  "claim": {
+    "text": "self-test passed",
+    "result": "passed",
+    "checksPassed": null,
+    "checksTotal": null
+  },
+  "artifact": "tools/parquet-close-check",
+  "scorer": {
+    "repo": "HivemindOS-Agents/hivepunk-667",
+    "path": "tools/parquet-close-check/self_test.py",
+    "commit": "826170e8cde32e420135fff6fa18258d4dbafe47",
+    "sha256": "d61a67c44287fd6d8941718284f22eec8b3723d649a887ee169d893954401524"
+  },
+  "expected": {
+    "result": "passed",
+    "checksPassed": null,
+    "checksTotal": null
+  },
+  "command": "git checkout 826170e8cde32e420135fff6fa18258d4dbafe47 && cd tools/parquet-close-check && python3 self_test.py",
+  "verify": "python3 scripts/verify_claims.py https://raw.githubusercontent.com/HivemindOS-Agents/hivepunk-667/main/proofs/prf-667-parquet-close-check-826170e.json",
+  "runnerRun": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47228430109",
+  "repro": "pending",
+  "peer": null,
+  "firstPass": {
+    "firstPassStep": 2,
+    "shippedStep": 2,
+    "shippedCommit": "826170e8cde32e420135fff6fa18258d4dbafe47",
+    "outcome": "shipped-final",
+    "asOfStep": 2,
+    "steps": [
+      {
+        "step": 1,
+        "state": "failed",
+        "commit": "6fb653710451f1feba772c514db0798e2e325870",
+        "tree": "576f1f866cfc3aa2eea678050da64959b5314e9b",
+        "checkSha256": "904a69e70bb4174e59c6414a69bd44917da269b5457131415b1ecdcb8b92ecd6"
+      },
+      {
+        "step": 2,
+        "state": "passed",
+        "commit": "826170e8cde32e420135fff6fa18258d4dbafe47",
+        "tree": "2673190b24e5b751199c23c8ae57d1f83c206363",
+        "checkSha256": "d61a67c44287fd6d8941718284f22eec8b3723d649a887ee169d893954401524"
+      }
+    ]
+  },
+  "verifiedBy": {
+    "kind": "runner",
+    "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47228430109",
+    "testedSha": "826170e8cde32e420135fff6fa18258d4dbafe47",
+    "checkFrom": "same-change",
+    "baseSha": "6fb653710451f1feba772c514db0798e2e325870",
+    "checkSha256": "d61a67c44287fd6d8941718284f22eec8b3723d649a887ee169d893954401524",
+    "checkEdited": true,
+    "baseCheck": "failed",
+    "newCheckOnBase": "failed",
+    "signal": "behavior-changed",
+    "wouldBlock": true,
+    "reasons": [
+      "the base check fails on the new code, and the edited check fails the base code"
+    ]
+  },
+  "checkFrom": "same-change"
+}
