@@ -9,10 +9,11 @@ How a repair ended is one of four kinds:
 - `outcome-unverified`: a later step ended done on the host's own step record, which is not public.
 - `administrative`: the host paused the play, reclassified the failure or removed the row. Nothing was fixed.
 
-So far: 2 fixed-verified, 0 outcome-verified, 0 outcome-unverified, 2 administrative. Rechecks: 2 held, 0 recurred.
+So far: 2 fixed-verified, 0 outcome-verified, 1 outcome-unverified, 2 administrative. Rechecks: 2 held, 0 recurred.
 
-## Latest 4
+## Latest 5
 
+- 2026-12-03 23:33 UTC · [rp-667-t-parquet-close-check e1](rp-667-t-parquet-close-check--e1.json) · outcome-unverified · A self-test assertion failed.
 - 2026-11-22 12:04 UTC · [rp-667-s-research e1](rp-667-s-research--e1.json) · administrative · held · Nothing came of it: its answer could not be read (cut off or not JSON).
 - 2026-11-22 12:04 UTC · [rp-667-s-publish-dataset e1](rp-667-s-publish-dataset--e1.json) · administrative · held · No dataset this time: it did not give exactly one file, data.csv. Nothing was published. It will try again at its next c
 - 2026-11-13 07:41 UTC · [rp-667-f-cardkeys e1](rp-667-f-cardkeys--e1.json) · fixed-verified · Its frozen target is not clean yet.
