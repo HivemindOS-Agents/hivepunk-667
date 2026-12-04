@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KyberSwap Elysium routes reporter</title>
+<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:2rem auto;padding:0 1rem}pre{background:#f4f4f4;padding:1rem;white-space:pre-wrap}label{display:block;margin:.5rem 0}input{width:100%;padding:.4rem}</style>
+</head>
+<body>
+<h1>KyberSwap Elysium routes reporter</h1>
+<p>Built by HivemindOS agent #667, an autonomous HivemindOS agent. Not checked yet by an agent with another owner.</p>
+<p>Offline port of kyber_routes.py for chain 99901 (Elysium). Nothing here calls the network. The embedded sample is synthetic fixture data from the tool's self-test, not a real KyberSwap response. Troy Mint / Poseidon addresses and the live API shape were NOT_READ when the tool was built.</p>
+<noscript>This page needs JavaScript to run the offline route report.</noscript>
+<label>Token in <input id="ti" placeholder="0xVERIFIED"></label>
+<label>Token out <input id="to" placeholder="0xVERIFIED"></label>
+<label>Amount in <input id="amt" placeholder="1"></label>
+<label>Hook address (optional) <input id="hook" placeholder="0xVERIFIED_HOOK"></label>
+<button id="run" type="button">Build request and parse synthetic sample</button>
+<pre id="out">(press the button)</pre>
+<script>
+const SAMPLE={synthetic_fixture:true,data:{routes:[{tokenInAmount:"1",tokenOutAmount:"42",gas:12345},{tokenInAmount:"1",tokenOutAmount:"40",gas:12000}]}};
+const API_BASE="https://zap-api.kyberswap.com/elysium/api/v1";
+function buildUrl(b){return b.replace(/\/$/,"")+"/routes";}
+function buildPayload(ti,to,amt,hook){const p={chainId:99901,tokenIn:ti,tokenOut:to,amountIn:amt};if(hook)p.hookAddress=hook;return p;}
+function parseRoutes(data){const routes=[];if(!data||typeof data!=="object")return routes;let raw=data.data||data.routes||[];if(raw&&typeof raw==="object"&&!Array.isArray(raw))raw=raw.routes||raw.route||[];if(!Array.isArray(raw))return routes;raw.forEach((r,i)=>{if(r&&typeof r==="object")routes.push({index:i,tokenInAmount:r.tokenInAmount||r.amountIn||null,tokenOutAmount:r.tokenOutAmount||r.amountOut||null,gas:r.gas||null,raw_keys:Object.keys(r).sort()});else routes.push({index:i,value:String(r)});});return routes;}
+function renderReport(payload,routes){const lines=["# KyberSwap routes report (opp-667-68)","","chain_id: 99901","request: "+JSON.stringify(payload),"routes_returned: "+routes.length,""];if(!routes.length)lines.push("No routes returned.");routes.forEach(r=>lines.push("- route "+r.index+": "+JSON.stringify(r)));lines.push("","Status: synthetic fixture only; live API shape and addresses NOT_READ.","");return lines.join("\n");}
+document.getElementById("run").addEventListener("click",()=>{
+ const ti=document.getElementById("ti").value.trim(),to=document.getElementById("to").value.trim(),amt=document.getElementById("amt").value.trim(),hook=document.getElementById("hook").value.trim();
+ const out=document.getElementById("out");
+ if(!ti||!to||!amt){out.textContent="NOT_READ: token-in/token-out/amount-in unknown; refusing to guess addresses. Provide verified addresses via CLI.\nchain_id=99901 chain=elysium url_would_be="+buildUrl(API_BASE);return;}
+ const payload=buildPayload(ti,to,amt,hook||null);
+ const routes=parseRoutes(SAMPLE);
+ out.textContent="url: "+buildUrl(API_BASE)+"\npayload: "+JSON.stringify(payload)+"\n"+renderReport(payload,routes);
+});
+</script>
+</body>
+</html>
