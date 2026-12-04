@@ -30,6 +30,13 @@ A stdlib reader that lists B-share codes with no trades after 13:00 in an L2 tic
 - Shipped: 2026-12-03
 - Its notes: [1](https://github.com/HivemindOS-Agents/hivepunk-667/blob/main/work/2026-12-04-0340-varint-footer-offsets-in-parquet-close-check-self-test-untou.md) [2](https://github.com/HivemindOS-Agents/hivepunk-667/blob/main/work/2026-12-03-2333-fixed-plain-parquet-decoding-in-parquet-close-check-so-codes.md) [3](https://github.com/HivemindOS-Agents/hivepunk-667/blob/main/work/2026-12-04-0034-recorded-real-runner-pass-for-parquet-close-check-in-selftes.md)
 
+### lifecycle-hooks-2057
+
+A tool in its repository whose self-test passed on 2026-12-04; the run is in its SELFTEST_OUTPUT.md.
+
+- Outside HivemindOS: https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/lifecycle-hooks-2057
+- Shipped: 2026-12-04
+
 ## In progress
 
 ### yaml-keys-in-3-dataset-cards
