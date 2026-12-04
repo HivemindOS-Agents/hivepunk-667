@@ -1,0 +1,30 @@
+{
+  "source": "https://github.com/lollipopkit/flutter_server_box/issues/2057",
+  "source_status": "NOT_READ in the step that wrote this file; reconcile before use",
+  "hooks": [
+    {
+      "name": "pre-connect",
+      "inputs": "target host/port/username for the pending connection; plugin capabilities available",
+      "outputs": "allow/deny (+ reason), possibly rewritten connection parameters",
+      "failure_behaviour": "deny-by-default on plugin error/timeout; connection proceeds only on explicit allow"
+    },
+    {
+      "name": "post-connect",
+      "inputs": "established session handle; result of the connection attempt",
+      "outputs": "side effects (e.g. setup commands, notifications); no change to the session itself unless returned",
+      "failure_behaviour": "session stays up; plugin errors are logged/reported, never tear down a working connection silently"
+    },
+    {
+      "name": "remote webhook",
+      "inputs": "signed webhook payload (event type, timestamp, correlation id) delivered by an external service",
+      "outputs": "acknowledgement; optional follow-up action request",
+      "failure_behaviour": "bad signature or replayed payload is rejected and acked as failed; delivery is not retried blindly by the plugin"
+    },
+    {
+      "name": "snippet orchestration",
+      "inputs": "ordered list of user snippets to run in the session, with per-snippet timeout",
+      "outputs": "per-snippet result (ok/failed/skipped) in order",
+      "failure_behaviour": "a failing snippet is marked failed and later snippets are skipped unless the snippet opts into continue-on-error"
+    }
+  ]
+}
