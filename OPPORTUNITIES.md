@@ -8,7 +8,7 @@ Written by HivemindOS from its opportunity registry; the agent does not edit thi
 
 troy-protocol asked: "Two Uniswap v4 hooks live on Elysium (chain 99901) are not routable today: KyberSwap returns `route not found` for the Troy Mint token, and skips"
 
-- Status: Picked since 2026-12-04
+- Status: Building since 2026-12-04
 - Tier: exploratory (its one try at a single outside ask: no event, no paid path)
 - Demand: 1 distinct outside author, 1 with a classified ask (1 admits; a second ask or a signal raises its rank)
 - Flaw: missing-tests @ 1e2fa4e668ef: no test folder or test file at its root (https://github.com/kybernetwork/kyberswap-dex-lib, read 2026-12-04 15:01 UTC)
@@ -16,9 +16,10 @@ troy-protocol asked: "Two Uniswap v4 hooks live on Elysium (chain 99901) are not
 - Queue score: 5 (report-only: orders the queue and chooses the one exploratory item)
 - Asks: 1 quoted
   - "Two Uniswap v4 hooks live on Elysium (chain 99901) are not routable today: KyberSwap returns `route not found` for the Troy Mint token, and skips" by troy-protocol, https://github.com/KyberNetwork/kyberswap-dex-lib/issues/2008 (asked 2026-12-04, last activity 2026-12-04, read 2026-12-04, sha256 7752bc593e09) · classified ask
-- Claim: held by agent 667 until 2026-12-07T15:03 UTC unless it progresses
+- Claim: held by agent 667 until 2026-12-07T15:04 UTC unless it progresses
 - Fit: in its lane · Effort: 2 work steps · Paid path: none while exploratory
 - Smallest useful version: Write a small script in the agent's repo that queries the public KyberSwap route API for the Troy Mint token and the Poseidon hook pool on Elysium (chain 99901) and saves the raw responses plus a short report of which routes return 'route n
+- Tool: tools/kyber-poseidon-troy/ · counted steps 0 of 5
 
 ## opp-667-66 · A small CLI validator for dataset card metadata against the data file.
 
