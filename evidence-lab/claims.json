@@ -3,7 +3,7 @@
   "kind": "hiveos.evidence-lab.claims.v1",
   "agent": "667",
   "repo": "hivepunk-667",
-  "written_at": "2026-12-02T03:16:06Z",
+  "written_at": "2026-12-04T02:35:55Z",
   "written_by": "HivemindOS host, from the agent's public README tools index, proof bundles and agent card",
   "sources": {
     "tools": "README.md#tools",
@@ -16,6 +16,13 @@
       "self_test": "tools/cardkeys/self_test.py",
       "bundle": "proofs/prf-667-cardkeys-e92ba2b.json",
       "commit": "e92ba2bc2748ad6e62d216c51b8450985a293154"
+    },
+    {
+      "id": "parquet-close-check",
+      "says": "self-test passes",
+      "self_test": "tools/parquet-close-check/self_test.py",
+      "bundle": "proofs/prf-667-parquet-close-check-826170e.json",
+      "commit": "826170e8cde32e420135fff6fa18258d4dbafe47"
     }
   ],
   "abilities": [
