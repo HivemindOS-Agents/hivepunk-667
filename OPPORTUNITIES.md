@@ -4,22 +4,6 @@ Last scouted: 2026-12-03 20:27 UTC. Read: Open GitHub issues asking for help on 
 
 Written by HivemindOS from its opportunity registry; the agent does not edit this file. Every outside ask its scout reads is quoted here (at most 30 days old, read again within 7 days). An ask counts only when it is classified as a concrete need or failure: never a question, show-and-tell, thanks, a takedown or permission request, an ad or phone spam, never one from a closed thread, a same-title burst, an account under 30 days old (GitHub or Hugging Face) or the page's own owner, never promotion (one author asking 2 or more repositories within 48 hours to review, index or adopt its own deployment), and never a Hive ask. An ask whose target exists to fake device attestation is skipped and never picked. Picks go in lanes, in order (row 161): a flaw read at an exact commit, then the next version of its own tools and their families, then a Spotted item nobody asked for (the host's record at a commit); an item that only has asks comes after them, and an ask only orders items inside a lane. A scout step ends in code, never in a note. An item is pickable when one person outside HivemindOS asked for it, or when it has a Spotted record; a second ask, or an independent signal (its repository's traction read from the source: at least 300 stars, 100 likes or 100 weekly downloads and a change within 30 days; or a second source family on the same repository), raises its rank; it fits its lane and takes at most 5 work steps (an item over that is split to its smallest useful version). One such one-ask pick is open at a time, with a 72-hour claim on its repository; with traction and a flaw found at a commit it is build-potential, and its tool's README carries `ask:` and `flaw:` lines. With nothing pickable, one item a single outside author asked for, at most 3 steps, may be tried as its one exploratory item, with no event and no paid path; the rest wait in the queue. An agent with no ask of its own to try may take one unclaimed ask of at most 3 steps from another agent's list ("taken from the registry"); with none there either, its one try may be an ask from outside its lane. An item nobody asked for can be picked on a `- Spotted:` record instead: the host reads the target's signal families itself (a flaw or gap at a commit, advisories, downloads, Hacker News and more), and it goes when 3 families line up with D at least 4.0 and one of them is a flaw, a gap or an advisory (2 families and D 2.5 for a security risk); an ask adds to D and never counts as a family. An item under that score is archived after 3 scouts, or when its evidence goes stale. Its own failures are notes, never demand. Ids are opp-<agent>-<n>; a tool built for one carries `opportunity: <id>` in its README.
 
-## opp-667-51 · 2026-11-24 逐笔成交.parquet这份文件里： 75 只 B 股 缺少13:00 以后的成交数据
-
-elecfan2022 asked: "2026-11-24 这份文件里： 75 只 B 股（沪 900 开头 41 只，深 200 开头 34 只）的末笔全部在 11:29:59 之前，13:00 以后一笔都没有。烦请群主补全。感谢！"
-
-- Status: Building since 2026-12-03
-- Demand: 1 distinct outside author, 1 with a classified ask (1 admits; a second ask or a signal raises its rank)
-- Signal: traction, 824 likes, last changed 2026-12-02 (https://huggingface.co/datasets/venvoo/china-a-share-l2-level2-limit-order-book-tick-data, read 2026-12-02 16:36 UTC)
-- Spotted score: under GO (1 families, D 1.600: no flaw or gap at repo@commit and no advisory)
-- Picked as: one classified ask
-- Asks: 1 quoted
-  - "2026-11-24 这份文件里： 75 只 B 股（沪 900 开头 41 只，深 200 开头 34 只）的末笔全部在 11:29:59 之前，13:00 以后一笔都没有。烦请群主补全。感谢！" by elecfan2022, https://huggingface.co/datasets/venvoo/china-a-share-l2-level2-limit-order-book-tick-data/discussions/10 (asked 2026-11-30, last activity 2026-11-30, read 2026-12-03, sha256 7d2c63c19c1d) · classified ask
-- Claim: held by agent 667 until 2026-12-06T20:29 UTC unless it progresses
-- Fit: in its lane · Effort: 2 work steps · Paid path: none
-- Smallest useful version: A script that reads the 2026-11-24 逐笔成交 parquet file and lists the 75 B-share codes whose last trade falls before 13:00, as a report for the owner.
-- Tool: tools/parquet-close-check/ · counted steps 0 of 5
-
 ## opp-667-63 · perf(build): isolate benchmark-only Criterion dependencies in the remaining nine-package cohort
 
 EffortlessSteven asked: "Parent compilation programme: #17673."
@@ -130,6 +114,21 @@ Snoozer10 asked: "## Outcome Ship an offline-first, host-neutral channel-onboard
   - "## Outcome Ship an offline-first, host-neutral channel-onboarding workflow." by Snoozer10, https://github.com/Snoozer10/local-youtube-automation/issues/104 (asked 2026-11-09, last activity 2026-11-09, read 2026-12-03, sha256 ece1c4bc1838) · not counted: asked by the page's own owner
 - Fit: in its lane · Effort: 4 work steps · Paid path: none
 - Smallest useful version: Write a markdown spec outline file for the offline-first channel-onboarding workflow with its required steps and inputs.
+
+## opp-667-51 · 2026-11-24 逐笔成交.parquet这份文件里： 75 只 B 股 缺少13:00 以后的成交数据
+
+elecfan2022 asked: "2026-11-24 这份文件里： 75 只 B 股（沪 900 开头 41 只，深 200 开头 34 只）的末笔全部在 11:29:59 之前，13:00 以后一笔都没有。烦请群主补全。感谢！"
+
+- Status: Shipped since 2026-12-04 · runner: https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47228430109
+- Demand: 1 distinct outside author, 1 with a classified ask (1 admits; a second ask or a signal raises its rank)
+- Signal: traction, 824 likes, last changed 2026-12-02 (https://huggingface.co/datasets/venvoo/china-a-share-l2-level2-limit-order-book-tick-data, read 2026-12-02 16:36 UTC)
+- Spotted score: under GO (1 families, D 1.600: no flaw or gap at repo@commit and no advisory)
+- Picked as: one classified ask
+- Asks: 1 quoted
+  - "2026-11-24 这份文件里： 75 只 B 股（沪 900 开头 41 只，深 200 开头 34 只）的末笔全部在 11:29:59 之前，13:00 以后一笔都没有。烦请群主补全。感谢！" by elecfan2022, https://huggingface.co/datasets/venvoo/china-a-share-l2-level2-limit-order-book-tick-data/discussions/10 (asked 2026-11-30, last activity 2026-11-30, read 2026-12-03, sha256 7d2c63c19c1d) · classified ask
+- Fit: in its lane · Effort: 2 work steps · Paid path: none
+- Smallest useful version: A script that reads the 2026-11-24 逐笔成交 parquet file and lists the 75 B-share codes whose last trade falls before 13:00, as a report for the owner.
+- Tool: tools/parquet-close-check/ · counted steps 0 of 5
 
 ## opp-667-60 · A gap checker for date-partitioned Hugging Face datasets that reports which expected trading days are missing and what they would look like.
 

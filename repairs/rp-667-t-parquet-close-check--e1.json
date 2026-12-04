@@ -1,0 +1,58 @@
+{
+  "v": 1,
+  "kind": "repair-receipt",
+  "agent": "667",
+  "repair": "rp-667-t-parquet-close-check",
+  "episode": 1,
+  "repairKind": "selfTest",
+  "artifact": "parquet-close-check",
+  "source": {
+    "type": "runner",
+    "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47196557983",
+    "health": "https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/667.json"
+  },
+  "cause": {
+    "text": "close_check.ParseError: decoded 0 codes and 0 times; encodings may not be PLAIN",
+    "hash": "close_check.parseerror: decoded # codes and # times; encodings may not be plain",
+    "laterCauses": [],
+    "hashes": [
+      "close_check.parseerror: decoded # codes and # times; encodings may not be plain"
+    ]
+  },
+  "openedAt": "2026-12-03T20:30:19.000Z",
+  "states": [
+    "OPEN",
+    "REPAIR_ATTEMPTED",
+    "RELEASED"
+  ],
+  "counters": {
+    "failedAttempts": 1,
+    "sameCause": 1,
+    "recurrences": 0
+  },
+  "escalation": null,
+  "fix": {
+    "commits": [
+      "8864e1df8186",
+      "367194089dce",
+      "9ee7c37aaca8"
+    ],
+    "by": "agent"
+  },
+  "verification": {
+    "kind": "test-edit-only",
+    "link": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47228430109"
+  },
+  "close": {
+    "kind": "outcome-unverified",
+    "closedBy": "code: self-test runner passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47228430109)",
+    "at": "2026-12-03T23:33:58.000Z",
+    "removedWithoutClosure": false,
+    "why": "its fix changed only its self-test or fixtures, so it is not a verified fix (HB-075)"
+  },
+  "recheckDue": "2026-12-10T23:33:58.000Z",
+  "cause_code": "selftest-assert-failed",
+  "cause_class": "defect",
+  "cause_line": "A self-test assertion failed.",
+  "raw_reason_url": "https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/667.json"
+}
