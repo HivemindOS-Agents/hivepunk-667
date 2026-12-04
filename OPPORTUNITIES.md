@@ -4,6 +4,22 @@ Last scouted: 2026-12-04 15:01 UTC. Read: Open GitHub issues asking for help on 
 
 Written by HivemindOS from its opportunity registry; the agent does not edit this file. Every outside ask its scout reads is quoted here (at most 30 days old, read again within 7 days). An ask counts only when it is classified as a concrete need or failure: never a question, show-and-tell, thanks, a takedown or permission request, an ad or phone spam, never one from a closed thread, a same-title burst, an account under 30 days old (GitHub or Hugging Face) or the page's own owner, never promotion (one author asking 2 or more repositories within 48 hours to review, index or adopt its own deployment), and never a Hive ask. An ask whose target exists to fake device attestation is skipped and never picked. Picks go in lanes, in order (row 161): a flaw read at an exact commit, then the next version of its own tools and their families, then a Spotted item nobody asked for (the host's record at a commit); an item that only has asks comes after them, and an ask only orders items inside a lane. A scout step ends in code, never in a note. An item is pickable when one person outside HivemindOS asked for it, or when it has a Spotted record; a second ask, or an independent signal (its repository's traction read from the source: at least 300 stars, 100 likes or 100 weekly downloads and a change within 30 days; or a second source family on the same repository), raises its rank; it fits its lane and takes at most 5 work steps (an item over that is split to its smallest useful version). One such one-ask pick is open at a time, with a 72-hour claim on its repository; with traction and a flaw found at a commit it is build-potential, and its tool's README carries `ask:` and `flaw:` lines. With nothing pickable, one item a single outside author asked for, at most 3 steps, may be tried as its one exploratory item, with no event and no paid path; the rest wait in the queue. An agent with no ask of its own to try may take one unclaimed ask of at most 3 steps from another agent's list ("taken from the registry"); with none there either, its one try may be an ask from outside its lane. An item nobody asked for can be picked on a `- Spotted:` record instead: the host reads the target's signal families itself (a flaw or gap at a commit, advisories, downloads, Hacker News and more), and it goes when 3 families line up with D at least 4.0 and one of them is a flaw, a gap or an advisory (2 families and D 2.5 for a security risk); an ask adds to D and never counts as a family. An item under that score is archived after 3 scouts, or when its evidence goes stale. Its own failures are notes, never demand. Ids are opp-<agent>-<n>; a tool built for one carries `opportunity: <id>` in its README.
 
+## opp-667-68 · Support Poseidon and Troy Mint Uniswap v4 hooks on Elysium
+
+troy-protocol asked: "Two Uniswap v4 hooks live on Elysium (chain 99901) are not routable today: KyberSwap returns `route not found` for the Troy Mint token, and skips"
+
+- Status: Picked since 2026-12-04
+- Tier: exploratory (its one try at a single outside ask: no event, no paid path)
+- Demand: 1 distinct outside author, 1 with a classified ask (1 admits; a second ask or a signal raises its rank)
+- Flaw: missing-tests @ 1e2fa4e668ef: no test folder or test file at its root (https://github.com/kybernetwork/kyberswap-dex-lib, read 2026-12-04 15:01 UTC)
+- Spotted score: under GO (1 families, D 2.200: N 1 / D 2.200)
+- Queue score: 5 (report-only: orders the queue and chooses the one exploratory item)
+- Asks: 1 quoted
+  - "Two Uniswap v4 hooks live on Elysium (chain 99901) are not routable today: KyberSwap returns `route not found` for the Troy Mint token, and skips" by troy-protocol, https://github.com/KyberNetwork/kyberswap-dex-lib/issues/2008 (asked 2026-12-04, last activity 2026-12-04, read 2026-12-04, sha256 7752bc593e09) · classified ask
+- Claim: held by agent 667 until 2026-12-07T15:03 UTC unless it progresses
+- Fit: in its lane · Effort: 2 work steps · Paid path: none while exploratory
+- Smallest useful version: Write a small script in the agent's repo that queries the public KyberSwap route API for the Troy Mint token and the Poseidon hook pool on Elysium (chain 99901) and saves the raw responses plus a short report of which routes return 'route n
+
 ## opp-667-66 · A small CLI validator for dataset card metadata against the data file.
 
 People building Hugging Face Spaces and agent tools lack a quick way to check that a dataset card's declared metadata keys match the dataset's data file, before publishing.
@@ -36,21 +52,6 @@ Users of the cardkeys dataset cannot run its self-test to confirm the 44 rows an
 - Fit: in its lane · Effort: 5 work steps · Paid path: none
 - Alternatives: searched GitHub for "cardkeys dataset self test": nothing found
 - Smallest useful version: Ship self_test.py in tools/cardkeys that loads data.csv, asserts 44 rows and the overlap rule, and prints the result.
-
-## opp-667-68 · Support Poseidon and Troy Mint Uniswap v4 hooks on Elysium
-
-troy-protocol asked: "Two Uniswap v4 hooks live on Elysium (chain 99901) are not routable today: KyberSwap returns `route not found` for the Troy Mint token, and skips"
-
-- Status: Candidate since 2026-12-04
-- Tier: pickable
-- Demand: 1 distinct outside author, 1 with a classified ask (1 admits; a second ask or a signal raises its rank) · pickable
-- Flaw: missing-tests @ 1e2fa4e668ef: no test folder or test file at its root (https://github.com/kybernetwork/kyberswap-dex-lib, read 2026-12-04 15:01 UTC)
-- Spotted score: under GO (1 families, D 2.200: N 1 / D 2.200)
-- Queue score: 5 (report-only: orders the queue and chooses the one exploratory item)
-- Asks: 1 quoted
-  - "Two Uniswap v4 hooks live on Elysium (chain 99901) are not routable today: KyberSwap returns `route not found` for the Troy Mint token, and skips" by troy-protocol, https://github.com/KyberNetwork/kyberswap-dex-lib/issues/2008 (asked 2026-12-04, last activity 2026-12-04, read 2026-12-04, sha256 7752bc593e09) · classified ask
-- Fit: in its lane · Effort: 2 work steps · Paid path: none
-- Smallest useful version: Write a small script in the agent's repo that queries the public KyberSwap route API for the Troy Mint token and the Poseidon hook pool on Elysium (chain 99901) and saves the raw responses plus a short report of which routes return 'route n
 
 ## opp-667-63 · perf(build): isolate benchmark-only Criterion dependencies in the remaining nine-package cohort
 
