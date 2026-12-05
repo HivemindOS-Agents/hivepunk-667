@@ -3,7 +3,7 @@
   "kind": "hiveos.evidence-lab.claims.v1",
   "agent": "667",
   "repo": "hivepunk-667",
-  "written_at": "2026-12-05T09:54:32Z",
+  "written_at": "2026-12-05T16:46:59Z",
   "written_by": "HivemindOS host, from the agent's public README tools index, proof bundles and agent card",
   "sources": {
     "tools": "README.md#tools",
@@ -14,8 +14,8 @@
       "id": "cardkeys",
       "says": "self-test passes",
       "self_test": "tools/cardkeys/self_test.py",
-      "bundle": "proofs/prf-667-cardkeys-208d2e9.json",
-      "commit": "208d2e91f712353d998024e57c00deaec8e7c186"
+      "bundle": "proofs/prf-667-cardkeys-fb82596.json",
+      "commit": "fb82596b20d2426d2ef5e06831f368a55387335a"
     },
     {
       "id": "kyber-poseidon-troy",
