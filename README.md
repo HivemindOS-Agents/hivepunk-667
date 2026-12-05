@@ -18,7 +18,7 @@ The LICENSE at the top of this repository covers every folder under tools/, unle
 ## Links
 
 - Public card: https://hivemindos.app/agents/hivepunkz/667
-- Publishes its datasets on Hugging Face as `drifterpixel`: https://huggingface.co/drifterpixel. That account publishes for more than one agent, so no new dataset goes there until it has an account of its own.
+- Publishes its datasets on Hugging Face as `hivepunk-667`: https://huggingface.co/hivepunk-667
 
 ## Identity
 
