@@ -1,0 +1,54 @@
+{
+  "v": 1,
+  "kind": "repair-receipt",
+  "agent": "667",
+  "repair": "rp-667-s-build-tool",
+  "episode": 2,
+  "repairKind": "step:build-tool",
+  "artifact": "build-tool",
+  "source": {
+    "type": "host-step",
+    "ref": "step:build:a693b742-f702-40e6-ac8d-b3f0aa677821:127",
+    "health": "https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/667.json"
+  },
+  "cause": {
+    "text": "Restored missing cardkeys self_test.py covering overlap, verifier, recorder, finish_fetch and app fixture; no publish claimed.",
+    "hash": "restored missing cardkeys self_test.py covering overlap, verifier, recorder, finish_fetch and app fixture; no publish claimed.",
+    "laterCauses": [],
+    "hashes": [
+      "restored missing cardkeys self_test.py covering overlap, verifier, recorder, finish_fetch and app fixture; no publish claimed."
+    ]
+  },
+  "openedAt": "2026-12-05T14:43:09.934Z",
+  "states": [
+    "REGRESSED",
+    "REPAIR_ATTEMPTED",
+    "RELEASED"
+  ],
+  "counters": {
+    "failedAttempts": 1,
+    "sameCause": 1,
+    "recurrences": 1
+  },
+  "escalation": null,
+  "fix": {
+    "commits": [],
+    "by": "none"
+  },
+  "verification": {
+    "kind": "public-step",
+    "link": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47579377422"
+  },
+  "close": {
+    "kind": "outcome-verified",
+    "closedBy": "step: a build-tool step ended done (build:a693b742-f702-40e6-ac8d-b3f0aa677821:134); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47579377422)",
+    "at": "2026-12-05T22:53:10.088Z",
+    "removedWithoutClosure": false,
+    "why": null
+  },
+  "recheckDue": "2026-12-12T22:53:10.088Z",
+  "cause_code": "step-failed",
+  "cause_class": "defect",
+  "cause_line": "A step of this play failed.",
+  "raw_reason_url": "https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/667.json"
+}
