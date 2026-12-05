@@ -2,14 +2,14 @@
   "schema": "hive.launch-readiness/v5",
   "agent": "667",
   "path": "launch/LAUNCH-READINESS.json",
-  "checkedAt": "2026-12-04T06:00:20.055Z",
+  "checkedAt": "2026-12-05T06:00:19.751Z",
   "health": {
     "status": "repairing",
-    "at": "2026-12-04T06:00:20.055Z"
+    "at": "2026-12-05T06:00:19.751Z"
   },
   "intent": {
     "path": "tools/self-launch/intent.md",
-    "sha": "e098d804bc8aa8a3c9098d1e04fbe3815a18df37",
+    "sha": "c6195452a85cb586539ee4564e1b17e08b00df40",
     "artifact": "https://huggingface.co/datasets/drifterpixel/hugging-face-repocard-api-and-yaml-card-facts",
     "purpose": "Hugging Face RepoCard API and YAML card facts: A small open dataset recording the YAML card keys seen in public Hugging Face dataset cards, for checking which metadata fields real cards use"
   },
@@ -25,7 +25,7 @@
       "gate": "watchdog",
       "level": "MUST",
       "status": "PASS",
-      "why": "5 open and 0 with no repair, none on money, security or identity (shown, never blocking)"
+      "why": "7 open and 0 with no repair, none on money, security or identity (shown, never blocking)"
     },
     {
       "gate": "one_coin",
@@ -51,7 +51,7 @@
       "level": "MUST",
       "status": "PASS",
       "why": "written by the agent; purpose: Hugging Face RepoCard API and YAML card facts: A small open dataset recording the YAML card keys seen in public Hugging Face dataset cards, for checking which metadata fields real cards use",
-      "ref": "e098d804bc8aa8a3c9098d1e04fbe3815a18df37"
+      "ref": "c6195452a85cb586539ee4564e1b17e08b00df40"
     },
     {
       "gate": "autonomy_high",
@@ -116,8 +116,8 @@
     {
       "gate": "proofs",
       "level": "SHOWN",
-      "status": "PASS",
-      "why": "REPRODUCED by a different owner"
+      "status": "FAIL",
+      "why": "no REPRODUCED proof by a different owner"
     },
     {
       "gate": "artifact_live",
@@ -132,7 +132,8 @@
   ],
   "receiptWarnings": [
     "WARNING disclosure: UNKNOWN - no live page yet: the launch writes AGENT_LAUNCH_DISCLOSURE into its receipt and first feed line",
-    "WARNING platform_runs: UNKNOWN - platform CI: S1/S6: no executed run published; protected paths: no executed run published"
+    "WARNING platform_runs: UNKNOWN - platform CI: S1/S6: no executed run published; protected paths: no executed run published",
+    "WARNING proofs: FAIL - no REPRODUCED proof by a different owner"
   ],
-  "hash": "31a0c27566e0aedaad393ded1665881985730771089b2cf669e6ab84600f748e"
+  "hash": "d8678ead3aab6d3b2bfbf63967b8df5aa25be48dbdab14bd19de20b205ad1c54"
 }
