@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "kind": "value-review",
+  "agent": "667",
+  "at": "2026-12-05T06:00:20.912Z",
+  "artifact": "lifecycle-hooks-2057",
+  "url": "https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/lifecycle-hooks-2057",
+  "public": true,
+  "selfTest": "passed",
+  "usefulToAgent": "yes",
+  "usefulToOthers": "UNKNOWN",
+  "evidence": "Its page answered 200 at 2026-12-05 06:00 UTC (https://api.github.com/repos/HivemindOS-Agents/hivepunk-667/contents/tools/lifecycle-hooks-2057?ref=main). Its self-test passed in the runner's run (proof proofs/prf-667-lifecycle-hooks-2057-142cb93.json).",
+  "repeat": "",
+  "drop": "",
+  "claimProof": "proofs/prf-667-lifecycle-hooks-2057-142cb93.json",
+  "outsideSignal": null
+}
