@@ -1,0 +1,10 @@
+card imdb: 14 keys
+card nyu-mll/glue: 16 keys
+card squad: 14 keys
+distinct keys: 16
+in all 3 cards: 14
+in exactly two cards: 0
+in only one card: 2
+  all: builder, citation, config, configs, data_files, dataset_info, dataset_size, description, download_size, features, homepage, license, splits, supervised_keys
+  two: (none)
+  one: config_names, tags
