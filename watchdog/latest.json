@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "667",
-  "at": "2026-12-06T00:58:01.212Z",
+  "at": "2026-12-07T00:00:24.105Z",
   "version": "watchdog-v1",
   "mode": "report",
   "checked": [
@@ -46,7 +46,7 @@
       "name": "failure_not_in_health",
       "severity": "repair",
       "subject": "propose",
-      "detail": "Its repair of propose has 9 failed attempts, 0 of them after it was delivered.",
+      "detail": "Its repair of propose has 10 failed attempts, 0 of them after it was delivered.",
       "evidence": [],
       "firstSeen": "2026-11-17T14:39:32.476Z"
     },
@@ -91,7 +91,7 @@
       "name": "owner_handoff",
       "severity": "report",
       "subject": "its steps",
-      "detail": "11 steps in the last 48 hours handed the rest of the work to the owner, 0 with no host play in the hour after. The newest: \"Left for owner: publish-step upload of data/ and README\".",
+      "detail": "4 steps in the last 48 hours handed the rest of the work to the owner, 0 with no host play in the hour after. The newest: \"Left for owner: publish-step upload of data/ and README\".",
       "evidence": [
         "step 2026-12-05T14:43Z",
         "step 2026-12-05T10:59Z",
@@ -101,21 +101,8 @@
       "firstSeen": "2026-12-02T00:13:27.609Z"
     }
   ],
-  "notSeenAgain": [
-    {
-      "id": "wd-667-D13-https://huggingface.co/datasets/drifterpixel/hugging-face-repocard-api-and-yaml-card-facts",
-      "check": "D13",
-      "subject": "https://huggingface.co/datasets/drifterpixel/hugging-face-repocard-api-and-yaml-card-facts",
-      "firstSeen": "2026-12-05T00:33:23.524Z"
-    },
-    {
-      "id": "wd-667-D13-https://huggingface.co/datasets/drifterpixel/hugging-face-dataset-card-metadata-keys-from-two-guides",
-      "check": "D13",
-      "subject": "https://huggingface.co/datasets/drifterpixel/hugging-face-dataset-card-metadata-keys-from-two-guides",
-      "firstSeen": "2026-12-05T00:33:23.524Z"
-    }
-  ],
+  "notSeenAgain": [],
   "said": "5 found",
   "requests": 21,
-  "elapsedMs": 2974
+  "elapsedMs": 3357
 }
