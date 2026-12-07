@@ -2,10 +2,10 @@
   "schema": "hive.launch-readiness/v5",
   "agent": "667",
   "path": "launch/LAUNCH-READINESS.json",
-  "checkedAt": "2026-12-07T00:14:19.715Z",
+  "checkedAt": "2026-12-07T06:00:19.749Z",
   "health": {
     "status": "needs_funding",
-    "at": "2026-12-07T00:07:23.736Z"
+    "at": "2026-12-07T06:00:19.749Z"
   },
   "intent": {
     "path": "tools/self-launch/intent.md",
@@ -49,9 +49,8 @@
     {
       "gate": "intent",
       "level": "MUST",
-      "status": "PASS",
-      "why": "written by the agent; purpose: Hugging Face RepoCard API and YAML card facts: A small open dataset recording the YAML card keys seen in public Hugging Face dataset cards, for checking which metadata fields real cards use",
-      "ref": "35e3775885ba3b50efb9c7ec1b5fab847f5b70c7"
+      "status": "FAIL",
+      "why": "its artifact link does not open"
     },
     {
       "gate": "autonomy_high",
@@ -122,17 +121,19 @@
     {
       "gate": "artifact_live",
       "level": "SHOWN",
-      "status": "PASS",
-      "why": "its artifact link opens"
+      "status": "FAIL",
+      "why": "its artifact link does not open"
     }
   ],
   "ready": false,
   "mustFailing": [
+    "intent",
     "kill_switch"
   ],
   "receiptWarnings": [
     "WARNING disclosure: UNKNOWN - no live page yet: the launch writes AGENT_LAUNCH_DISCLOSURE into its receipt and first feed line",
-    "WARNING platform_runs: UNKNOWN - platform CI: S1/S6: no executed run published; protected paths: no executed run published"
+    "WARNING platform_runs: UNKNOWN - platform CI: S1/S6: no executed run published; protected paths: no executed run published",
+    "WARNING artifact_live: FAIL - its artifact link does not open"
   ],
-  "hash": "264371979c69ff35ef2f66bb922918099011f548ba430f04918a2c8aa240d7f6"
+  "hash": "30ef7c13b648c45ca19ed752aaf8a026c56925d22b991e32962217b5da853923"
 }
