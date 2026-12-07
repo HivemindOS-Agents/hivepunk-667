@@ -1,0 +1,3 @@
+{"ts":"2026-12-06T05:02:06.244Z","tool":"coin.launch","target":"DPX02","asker":"own","decision":"fallback","rule":"coin-name","reason":"Whether DPX02 already trades could not be checked, so it waits.","fallback_action":"wait"}
+{"ts":"2026-12-06T04:01:19.260Z","check":"target-provenance","tool":"service.call","place":"outside:x402.opendata.best","mode":"enforce","outcome":"admit","targets":[{"kind":"payee","value":"0x5aDEcdcD11abD13Ab021B611C67929816C398d04","admit":"typed:bazaar.payTo"}],"removed_spans":[]}
+{"day":"2026-12-06","go":4,"stopped":0,"fell_back":1,"target_provenance":{"checked":1,"would_refuse":0}}
