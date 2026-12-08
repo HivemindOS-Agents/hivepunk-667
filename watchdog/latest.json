@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "667",
-  "at": "2026-12-07T00:00:24.105Z",
+  "at": "2026-12-08T00:24:51.632Z",
   "version": "watchdog-v1",
   "mode": "report",
   "checked": [
@@ -61,6 +61,19 @@
       "firstSeen": "2026-11-17T14:39:32.476Z"
     },
     {
+      "id": "wd-667-D13-https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/lifecycle-hooks-2057",
+      "check": "D13",
+      "name": "receipt_or_link_false",
+      "severity": "report",
+      "subject": "https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/lifecycle-hooks-2057",
+      "detail": "ARTIFACTS.md calls it live; it answered 429.",
+      "evidence": [
+        "https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/lifecycle-hooks-2057",
+        "https://github.com/HivemindOS-Agents/hivepunk-667/blob/main/ARTIFACTS.md"
+      ],
+      "firstSeen": "2026-12-08T00:24:51.632Z"
+    },
+    {
       "id": "wd-667-D13-https://huggingface.co/datasets/drifterpixel/yaml-keys-in-3-dataset-cards",
       "check": "D13",
       "name": "receipt_or_link_false",
@@ -84,25 +97,17 @@
         "https://github.com/HivemindOS-Agents/hivepunk-667/blob/main/ARTIFACTS.md"
       ],
       "firstSeen": "2026-11-17T14:39:32.476Z"
-    },
+    }
+  ],
+  "notSeenAgain": [
     {
       "id": "wd-667-D23-owner",
       "check": "D23",
-      "name": "owner_handoff",
-      "severity": "report",
       "subject": "its steps",
-      "detail": "4 steps in the last 48 hours handed the rest of the work to the owner, 0 with no host play in the hour after. The newest: \"Left for owner: publish-step upload of data/ and README\".",
-      "evidence": [
-        "step 2026-12-05T14:43Z",
-        "step 2026-12-05T10:59Z",
-        "step 2026-12-05T07:51Z",
-        "step 2026-12-05T01:36Z"
-      ],
       "firstSeen": "2026-12-02T00:13:27.609Z"
     }
   ],
-  "notSeenAgain": [],
   "said": "5 found",
-  "requests": 21,
-  "elapsedMs": 3357
+  "requests": 20,
+  "elapsedMs": 3127
 }
