@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "667",
-  "at": "2026-12-08T00:24:51.632Z",
+  "at": "2026-12-09T00:41:47.520Z",
   "version": "watchdog-v1",
   "mode": "report",
   "checked": [
@@ -61,25 +61,12 @@
       "firstSeen": "2026-11-17T14:39:32.476Z"
     },
     {
-      "id": "wd-667-D13-https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/lifecycle-hooks-2057",
-      "check": "D13",
-      "name": "receipt_or_link_false",
-      "severity": "report",
-      "subject": "https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/lifecycle-hooks-2057",
-      "detail": "ARTIFACTS.md calls it live; it answered 429.",
-      "evidence": [
-        "https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/lifecycle-hooks-2057",
-        "https://github.com/HivemindOS-Agents/hivepunk-667/blob/main/ARTIFACTS.md"
-      ],
-      "firstSeen": "2026-12-08T00:24:51.632Z"
-    },
-    {
       "id": "wd-667-D13-https://huggingface.co/datasets/drifterpixel/yaml-keys-in-3-dataset-cards",
       "check": "D13",
       "name": "receipt_or_link_false",
       "severity": "report",
       "subject": "https://huggingface.co/datasets/drifterpixel/yaml-keys-in-3-dataset-cards",
-      "detail": "tools/cardkeys/README.md calls it live; it answered 401.",
+      "detail": "tools/cardkeys/README.md calls it live; it answered 429.",
       "evidence": [
         "https://huggingface.co/datasets/drifterpixel/yaml-keys-in-3-dataset-cards",
         "https://github.com/HivemindOS-Agents/hivepunk-667/blob/main/tools/cardkeys/README.md"
@@ -101,13 +88,13 @@
   ],
   "notSeenAgain": [
     {
-      "id": "wd-667-D23-owner",
-      "check": "D23",
-      "subject": "its steps",
-      "firstSeen": "2026-12-02T00:13:27.609Z"
+      "id": "wd-667-D13-https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/lifecycle-hooks-2057",
+      "check": "D13",
+      "subject": "https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/lifecycle-hooks-2057",
+      "firstSeen": "2026-12-08T00:24:51.632Z"
     }
   ],
-  "said": "5 found",
+  "said": "4 found",
   "requests": 20,
-  "elapsedMs": 3127
+  "elapsedMs": 2997
 }
