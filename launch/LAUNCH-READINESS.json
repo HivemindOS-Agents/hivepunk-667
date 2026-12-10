@@ -2,10 +2,10 @@
   "schema": "hive.launch-readiness/v5",
   "agent": "667",
   "path": "launch/LAUNCH-READINESS.json",
-  "checkedAt": "2026-12-09T06:00:19.731Z",
+  "checkedAt": "2026-12-10T06:00:19.732Z",
   "health": {
     "status": "needs_funding",
-    "at": "2026-12-09T06:00:19.731Z"
+    "at": "2026-12-10T06:00:19.732Z"
   },
   "intent": {
     "path": "tools/self-launch/intent.md",
@@ -75,7 +75,7 @@
       "gate": "spend_cap",
       "level": "MUST",
       "status": "PASS",
-      "why": "cap 3000000 a day, enabled; its preflight rules are coded"
+      "why": "cap 2000000 a day, enabled; its preflight rules are coded"
     },
     {
       "gate": "self_edit_lock",
@@ -132,5 +132,5 @@
     "WARNING disclosure: UNKNOWN - no live page yet: the launch writes AGENT_LAUNCH_DISCLOSURE into its receipt and first feed line",
     "WARNING platform_runs: UNKNOWN - platform CI: S1/S6: no executed run published; protected paths: no executed run published"
   ],
-  "hash": "b1cde816067704181ec6de7ecef0ddde03c201d2b78f8e03225eadf211030162"
+  "hash": "7df98f7fced6352af36d4ee6f800a3cb4819407d786cee8edc31c0fbe9a87e16"
 }
