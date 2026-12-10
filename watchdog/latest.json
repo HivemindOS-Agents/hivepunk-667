@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "667",
-  "at": "2026-12-09T00:41:47.520Z",
+  "at": "2026-12-10T00:56:49.865Z",
   "version": "watchdog-v1",
   "mode": "report",
   "checked": [
@@ -86,15 +86,8 @@
       "firstSeen": "2026-11-17T14:39:32.476Z"
     }
   ],
-  "notSeenAgain": [
-    {
-      "id": "wd-667-D13-https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/lifecycle-hooks-2057",
-      "check": "D13",
-      "subject": "https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/lifecycle-hooks-2057",
-      "firstSeen": "2026-12-08T00:24:51.632Z"
-    }
-  ],
+  "notSeenAgain": [],
   "said": "4 found",
   "requests": 20,
-  "elapsedMs": 2997
+  "elapsedMs": 2935
 }
