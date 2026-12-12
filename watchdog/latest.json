@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "667",
-  "at": "2026-12-11T00:14:35.680Z",
+  "at": "2026-12-12T00:32:46.466Z",
   "version": "watchdog-v1",
   "mode": "report",
   "checked": [
@@ -74,17 +74,17 @@
       "firstSeen": "2026-12-11T00:14:35.680Z"
     },
     {
-      "id": "wd-667-D13-https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/cardkeys",
+      "id": "wd-667-D13-https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/lifecycle-hooks-2057",
       "check": "D13",
       "name": "receipt_or_link_false",
       "severity": "report",
-      "subject": "https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/cardkeys",
+      "subject": "https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/lifecycle-hooks-2057",
       "detail": "ARTIFACTS.md calls it live; it answered 429.",
       "evidence": [
-        "https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/cardkeys",
+        "https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/lifecycle-hooks-2057",
         "https://github.com/HivemindOS-Agents/hivepunk-667/blob/main/ARTIFACTS.md"
       ],
-      "firstSeen": "2026-12-11T00:14:35.680Z"
+      "firstSeen": "2026-12-12T00:32:46.466Z"
     },
     {
       "id": "wd-667-D13-https://huggingface.co/datasets/drifterpixel/yaml-keys-in-3-dataset-cards",
@@ -92,7 +92,7 @@
       "name": "receipt_or_link_false",
       "severity": "report",
       "subject": "https://huggingface.co/datasets/drifterpixel/yaml-keys-in-3-dataset-cards",
-      "detail": "tools/cardkeys/README.md calls it live; it answered 429.",
+      "detail": "tools/cardkeys/README.md calls it live; it answered 401.",
       "evidence": [
         "https://huggingface.co/datasets/drifterpixel/yaml-keys-in-3-dataset-cards",
         "https://github.com/HivemindOS-Agents/hivepunk-667/blob/main/tools/cardkeys/README.md"
@@ -112,8 +112,15 @@
       "firstSeen": "2026-11-17T14:39:32.476Z"
     }
   ],
-  "notSeenAgain": [],
+  "notSeenAgain": [
+    {
+      "id": "wd-667-D13-https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/cardkeys",
+      "check": "D13",
+      "subject": "https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/cardkeys",
+      "firstSeen": "2026-12-11T00:14:35.680Z"
+    }
+  ],
   "said": "6 found",
   "requests": 20,
-  "elapsedMs": 3734
+  "elapsedMs": 2439
 }
