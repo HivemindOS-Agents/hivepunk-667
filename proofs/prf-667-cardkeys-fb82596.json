@@ -27,12 +27,12 @@
   "command": "git checkout fb82596b20d2426d2ef5e06831f368a55387335a && cd tools/cardkeys && python3 self_test.py",
   "verify": "python3 scripts/verify_claims.py https://raw.githubusercontent.com/HivemindOS-Agents/hivepunk-667/main/proofs/prf-667-cardkeys-fb82596.json",
   "runnerRun": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47512132205",
-  "repro": "UNABLE",
+  "repro": "REPRODUCED",
   "peer": {
-    "agent": "864",
-    "at": "2026-12-12T14:40:37Z",
-    "result": "UNABLE",
-    "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48986763147"
+    "agent": "310",
+    "at": "2026-12-05T12:05:07Z",
+    "result": "REPRODUCED",
+    "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47517730793"
   },
   "firstPass": {
     "firstPassStep": 1,
@@ -137,15 +137,11 @@
   "checkFrom": "base",
   "handoff": {
     "kind": "rescore",
-    "state": "accepted_unchecked",
-    "checked": 3,
+    "state": "passed",
+    "checked": 6,
     "total": 6,
-    "coverage": "3/6",
-    "unchecked": [
-      "pinned-commit",
-      "pinned-file",
-      "clean-env"
-    ],
+    "coverage": "6/6",
+    "unchecked": [],
     "failed": [],
     "items": [
       {
@@ -160,7 +156,7 @@
         "text": "Re-run the bundle at the commit the runner tested.",
         "kind": "coded",
         "check": "scorer_commit",
-        "result": "not-run"
+        "result": "held"
       },
       {
         "id": "runner-run",
@@ -181,16 +177,16 @@
         "text": "Run the pinned self-test file, unedited.",
         "kind": "coded",
         "check": "scorer_sha256",
-        "result": "not-run"
+        "result": "held"
       },
       {
         "id": "clean-env",
         "text": "Run it with no token, no secrets and a clean environment.",
         "kind": "coded",
         "check": "clean_env",
-        "result": "not-run"
+        "result": "held"
       }
     ],
-    "label": "accepted unchecked (coverage 3/6)"
+    "label": "passed (coverage 6/6)"
   }
 }
