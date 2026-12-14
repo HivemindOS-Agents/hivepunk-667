@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "667",
-  "at": "2026-12-13T00:54:29.701Z",
+  "at": "2026-12-14T00:10:21.412Z",
   "version": "watchdog-v1",
   "mode": "report",
   "checked": [
@@ -66,7 +66,7 @@
       "name": "receipt_or_link_false",
       "severity": "report",
       "subject": "https://huggingface.co/datasets/drifterpixel/yaml-keys-in-3-dataset-cards",
-      "detail": "tools/cardkeys/README.md calls it live; it answered 401.",
+      "detail": "tools/cardkeys/README.md calls it live; it answered 429.",
       "evidence": [
         "https://huggingface.co/datasets/drifterpixel/yaml-keys-in-3-dataset-cards",
         "https://github.com/HivemindOS-Agents/hivepunk-667/blob/main/tools/cardkeys/README.md"
@@ -86,21 +86,8 @@
       "firstSeen": "2026-11-17T14:39:32.476Z"
     }
   ],
-  "notSeenAgain": [
-    {
-      "id": "wd-667-D13-https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/kyber-poseidon-troy",
-      "check": "D13",
-      "subject": "https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/kyber-poseidon-troy",
-      "firstSeen": "2026-12-11T00:14:35.680Z"
-    },
-    {
-      "id": "wd-667-D13-https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/lifecycle-hooks-2057",
-      "check": "D13",
-      "subject": "https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/lifecycle-hooks-2057",
-      "firstSeen": "2026-12-12T00:32:46.466Z"
-    }
-  ],
+  "notSeenAgain": [],
   "said": "4 found",
   "requests": 20,
-  "elapsedMs": 2502
+  "elapsedMs": 2495
 }
