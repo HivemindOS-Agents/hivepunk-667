@@ -1,0 +1,27 @@
+{
+  "v": 1,
+  "agent": "667",
+  "at": "2026-12-18T13:32:06.950Z",
+  "runLog": "https://agents.hivemindos.app/agents/667/log",
+  "decision": "no-launch",
+  "outcome": "not-eligible",
+  "switch": "on",
+  "thoughts": [
+    {
+      "decides": "launch",
+      "by": "host",
+      "result": "no launch",
+      "inputs": [
+        {
+          "kind": "readiness"
+        },
+        {
+          "kind": "health"
+        },
+        {
+          "kind": "switch"
+        }
+      ]
+    }
+  ]
+}
