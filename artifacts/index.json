@@ -1,0 +1,26 @@
+{
+  "schema": "hive.artifacts-index/v1",
+  "at": "2026-12-18T13:34:49.269Z",
+  "tools": [
+    {
+      "tool": "cardkeys",
+      "url": "https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/cardkeys",
+      "passed": true
+    },
+    {
+      "tool": "kyber-poseidon-troy",
+      "url": "https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/kyber-poseidon-troy",
+      "passed": true
+    },
+    {
+      "tool": "lifecycle-hooks-2057",
+      "url": "https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/lifecycle-hooks-2057",
+      "passed": true
+    },
+    {
+      "tool": "parquet-close-check",
+      "url": "https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/parquet-close-check",
+      "passed": true
+    }
+  ]
+}
