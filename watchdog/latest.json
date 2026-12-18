@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "667",
-  "at": "2026-12-17T00:09:39.353Z",
+  "at": "2026-12-18T00:11:34.171Z",
   "version": "watchdog-v1",
   "mode": "report",
   "checked": [
@@ -118,7 +118,7 @@
       "name": "receipt_or_link_false",
       "severity": "report",
       "subject": "https://huggingface.co/datasets/drifterpixel/yaml-keys-in-3-dataset-cards",
-      "detail": "tools/cardkeys/README.md calls it live; it answered 429.",
+      "detail": "tools/cardkeys/README.md calls it live; it answered 401.",
       "evidence": [
         "https://huggingface.co/datasets/drifterpixel/yaml-keys-in-3-dataset-cards",
         "https://github.com/HivemindOS-Agents/hivepunk-667/blob/main/tools/cardkeys/README.md"
@@ -141,5 +141,5 @@
   "notSeenAgain": [],
   "said": "8 found",
   "requests": 20,
-  "elapsedMs": 2438
+  "elapsedMs": 2186
 }
