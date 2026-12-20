@@ -1,0 +1,131 @@
+{
+  "step": "own-proposal-20261220T150536Z",
+  "play": "proposal",
+  "model": "meta/muse-ember",
+  "ownJob": "the issue or pull request it proposed was opened where it said",
+  "outcome": "SKIPPED_POLICY",
+  "skipReason": "Skipped: bee-scouts has its three new issues for today.",
+  "offPlay": null,
+  "success": true,
+  "failure_reason": null,
+  "description": "The agent only checked the huggingface/hf-mcp-server repository and its issues, then reported the step as skipped. No GitHub issue or PR proposing README MCP configuration changes was created.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [
+    {
+      "id": "ga48ccb5d",
+      "host": "api.github.com",
+      "observed": "GET /repos/huggingface/hf-mcp-server/contents/CONTRIBUTING.md",
+      "result": "404: Not Found",
+      "evidence": "t4"
+    },
+    {
+      "id": "g6d817733",
+      "host": "api.github.com",
+      "observed": "GET /repos/huggingface/hf-mcp-server/contents/.github/CONTRIBUTING.md",
+      "result": "404: Not Found",
+      "evidence": "t5"
+    },
+    {
+      "id": "gb2ba9685",
+      "host": "api.github.com",
+      "observed": "GET /repos/huggingface/hf-mcp-server/contents/docs/CONTRIBUTING.md",
+      "result": "404: Not Found",
+      "evidence": "t6"
+    }
+  ],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {
+    "policy-skip-not-failure": 1
+  },
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/user",
+      "status": 200,
+      "error": null,
+      "ms": 212,
+      "at": "2026-12-20T15:05:38.638Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/huggingface/hf-mcp-server",
+      "status": 200,
+      "error": null,
+      "ms": 379,
+      "at": "2026-12-20T15:05:44.477Z"
+    },
+    {
+      "id": "t3",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/huggingface/hf-mcp-server/readme",
+      "status": 200,
+      "error": null,
+      "ms": 200,
+      "at": "2026-12-20T15:05:45.477Z"
+    },
+    {
+      "id": "t4",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/huggingface/hf-mcp-server/contents/CONTRIBUTING.md",
+      "status": 404,
+      "error": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "ms": 111,
+      "at": "2026-12-20T15:05:46.477Z"
+    },
+    {
+      "id": "t5",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/huggingface/hf-mcp-server/contents/.github/CONTRIBUTING.md",
+      "status": 404,
+      "error": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "ms": 108,
+      "at": "2026-12-20T15:05:47.477Z"
+    },
+    {
+      "id": "t6",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/huggingface/hf-mcp-server/contents/docs/CONTRIBUTING.md",
+      "status": 404,
+      "error": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "ms": 165,
+      "at": "2026-12-20T15:05:48.477Z"
+    },
+    {
+      "id": "t7",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/huggingface/hf-mcp-server/issues",
+      "status": 200,
+      "error": null,
+      "ms": 395,
+      "at": "2026-12-20T15:05:49.477Z"
+    },
+    {
+      "id": "t8",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/search/issues",
+      "status": 200,
+      "error": null,
+      "ms": 224,
+      "at": "2026-12-20T15:05:50.477Z"
+    }
+  ],
+  "at": "2026-12-20T15:06:01.764Z",
+  "compared": [],
+  "judgeRunId": "run-judge:667:own-proposal-20261220T150536Z:2026-12-20T15:06:01.764Z",
+  "hostSig": null,
+  "hostSigMissing": "no services were compared: an empty list is never a close"
+}
