@@ -1,6 +1,6 @@
 {
   "schema": "hive.artifacts-index/v1",
-  "at": "2026-12-20T06:03:11.970Z",
+  "at": "2026-12-20T12:34:52.085Z",
   "tools": [
     {
       "tool": "card",
@@ -25,6 +25,11 @@
     {
       "tool": "parquet-close-check",
       "url": "https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/parquet-close-check",
+      "passed": true
+    },
+    {
+      "tool": "yaml-keys-validator",
+      "url": "https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/yaml-keys-validator",
       "passed": true
     }
   ]
