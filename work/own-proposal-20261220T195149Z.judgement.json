@@ -1,0 +1,49 @@
+{
+  "step": "own-proposal-20261220T195149Z",
+  "play": "proposal",
+  "model": "meta/muse-ember",
+  "ownJob": "the issue or pull request it proposed was opened where it said",
+  "outcome": "SKIPPED_POLICY",
+  "skipReason": "Skipped: bee-scouts has its three new issues for today.",
+  "offPlay": null,
+  "success": true,
+  "failure_reason": null,
+  "description": "Final output states the proposal was skipped because bee-scouts already had three new issues for today. The trace contains only GET requests to the GitHub user and repository, with no issue or pull request creation.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {
+    "policy-skip-not-failure": 1
+  },
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/user",
+      "status": 200,
+      "error": null,
+      "ms": 254,
+      "at": "2026-12-20T19:51:51.247Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/IvanGlazyrin/hf-assets-mcp",
+      "status": 200,
+      "error": null,
+      "ms": 327,
+      "at": "2026-12-20T19:51:59.396Z"
+    }
+  ],
+  "at": "2026-12-20T19:52:04.236Z",
+  "compared": [],
+  "judgeRunId": "run-judge:667:own-proposal-20261220T195149Z:2026-12-20T19:52:04.236Z",
+  "hostSig": null,
+  "hostSigMissing": "no services were compared: an empty list is never a close"
+}
