@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "667",
-  "at": "2026-12-19T00:04:04.941Z",
+  "at": "2026-12-20T00:04:13.445Z",
   "version": "watchdog-v1",
   "mode": "dispatch",
   "linksUnchecked": [],
@@ -55,16 +55,6 @@
       "firstSeen": "2026-11-17T14:39:32.476Z"
     },
     {
-      "id": "wd-667-D2-undelivered:agents",
-      "check": "D2",
-      "name": "failure_not_in_health",
-      "severity": "repair",
-      "subject": "agents",
-      "detail": "Its repair of agents has 6 failed attempts, 0 of them after it was delivered.",
-      "evidence": [],
-      "firstSeen": "2026-11-17T14:39:32.476Z"
-    },
-    {
       "id": "wd-667-D13-https://huggingface.co/datasets/drifterpixel/yaml-keys-in-3-dataset-cards",
       "check": "D13",
       "name": "receipt_or_link_false",
@@ -90,14 +80,59 @@
       "firstSeen": "2026-11-17T14:39:32.476Z"
     },
     {
+      "id": "wd-667-D29-variety",
+      "check": "D29",
+      "name": "output_variety_drop",
+      "severity": "report",
+      "subject": "its outputs",
+      "detail": "Its output variety fell from 88% to 29% of its lines saying something new (the 7 days to 2026-12-12, then the 7 to 2026-12-19).",
+      "evidence": [
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16"
+      ],
+      "firstSeen": "2026-12-20T00:04:13.445Z"
+    },
+    {
+      "id": "wd-667-D32-tools/cardkeys-dataset-verify/",
+      "check": "D32",
+      "name": "zero_output_ceiling",
+      "severity": "repair",
+      "subject": "tools/cardkeys-dataset-verify/",
+      "detail": "1 build step stopped by the zero-output ceiling, newest 2026-12-19T02:29:10.314Z: stopped: no output: 91 model calls on this build step with no file written (the ceiling is 15 calls or $0.25); it moves on to its next step",
+      "evidence": [],
+      "firstSeen": "2026-12-20T00:04:13.445Z"
+    },
+    {
       "id": "wd-667-D32-tools/",
       "check": "D32",
       "name": "zero_output_ceiling",
       "severity": "repair",
       "subject": "tools/",
-      "detail": "6 build steps stopped by the zero-output ceiling, newest 2026-12-18T20:36:22.934Z: stopped: no output: 31 model calls on this build step with no file written (the ceiling is 15 calls or $0.25); it moves on to its next step",
+      "detail": "31 build steps stopped by the zero-output ceiling, newest 2026-12-19T04:24:36.237Z: stopped: no output: 141 model calls on this build step with no file written (the ceiling is 15 calls or $0.25); it moves on to its next step",
       "evidence": [],
       "firstSeen": "2026-12-19T00:04:04.941Z"
+    },
+    {
+      "id": "wd-667-D32-tools/opp-667-76-checker/",
+      "check": "D32",
+      "name": "zero_output_ceiling",
+      "severity": "repair",
+      "subject": "tools/opp-667-76-checker/",
+      "detail": "11 build steps stopped by the zero-output ceiling, newest 2026-12-19T05:15:25.061Z: stopped: no output: 152 model calls on this build step with no file written (the ceiling is 15 calls or $0.25); it moves on to its next step",
+      "evidence": [],
+      "firstSeen": "2026-12-20T00:04:13.445Z"
+    },
+    {
+      "id": "wd-667-D32-tools/opp-667-76/",
+      "check": "D32",
+      "name": "zero_output_ceiling",
+      "severity": "repair",
+      "subject": "tools/opp-667-76/",
+      "detail": "11 build steps stopped by the zero-output ceiling, newest 2026-12-19T04:02:15.195Z: stopped: no output: 130 model calls on this build step with no file written (the ceiling is 15 calls or $0.25); it moves on to its next step",
+      "evidence": [],
+      "firstSeen": "2026-12-20T00:04:13.445Z"
     },
     {
       "id": "wd-667-D32-tools/yaml-keys-check/",
@@ -105,48 +140,36 @@
       "name": "zero_output_ceiling",
       "severity": "repair",
       "subject": "tools/yaml-keys-check/",
-      "detail": "3 build steps stopped by the zero-output ceiling, newest 2026-12-18T20:31:13.852Z: stopped: no output: 28 model calls on this build step with no file written (the ceiling is 15 calls or $0.25); it moves on to its next step",
+      "detail": "1 build step stopped by the zero-output ceiling, newest 2026-12-19T03:19:34.754Z: stopped: no output: 108 model calls on this build step with no file written (the ceiling is 15 calls or $0.25); it moves on to its next step",
       "evidence": [],
       "firstSeen": "2026-12-19T00:04:04.941Z"
     },
     {
-      "id": "wd-667-D32-tools/yaml-keys-check-min/",
+      "id": "wd-667-D32-tools/readme-lint/",
       "check": "D32",
       "name": "zero_output_ceiling",
       "severity": "repair",
-      "subject": "tools/yaml-keys-check-min/",
-      "detail": "7 build steps stopped by the zero-output ceiling, newest 2026-12-18T20:56:12.675Z: stopped: no output: 43 model calls on this build step with no file written (the ceiling is 15 calls or $0.25); it moves on to its next step",
+      "subject": "tools/readme-lint/",
+      "detail": "1 build step stopped by the zero-output ceiling, newest 2026-12-19T04:20:54.431Z: stopped: no output: 139 model calls on this build step with no file written (the ceiling is 15 calls or $0.25); it moves on to its next step",
       "evidence": [],
-      "firstSeen": "2026-12-19T00:04:04.941Z"
+      "firstSeen": "2026-12-20T00:04:13.445Z"
     }
   ],
   "notSeenAgain": [
     {
-      "id": "wd-667-D13-https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/parquet-close-check",
-      "check": "D13",
-      "subject": "https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/parquet-close-check",
-      "firstSeen": "2026-12-17T00:09:39.353Z"
+      "id": "wd-667-D2-undelivered:agents",
+      "check": "D2",
+      "subject": "agents",
+      "firstSeen": "2026-11-17T14:39:32.476Z"
     },
     {
-      "id": "wd-667-D13-https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/kyber-poseidon-troy",
-      "check": "D13",
-      "subject": "https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/kyber-poseidon-troy",
-      "firstSeen": "2026-12-17T00:09:39.353Z"
-    },
-    {
-      "id": "wd-667-D13-https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/lifecycle-hooks-2057",
-      "check": "D13",
-      "subject": "https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/lifecycle-hooks-2057",
-      "firstSeen": "2026-12-17T00:09:39.353Z"
-    },
-    {
-      "id": "wd-667-D13-https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/cardkeys",
-      "check": "D13",
-      "subject": "https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/cardkeys",
-      "firstSeen": "2026-12-15T00:10:57.340Z"
+      "id": "wd-667-D32-tools/yaml-keys-check-min/",
+      "check": "D32",
+      "subject": "tools/yaml-keys-check-min/",
+      "firstSeen": "2026-12-19T00:04:04.941Z"
     }
   ],
-  "said": "7 found",
-  "requests": 25,
-  "elapsedMs": 10972
+  "said": "10 found",
+  "requests": 24,
+  "elapsedMs": 5029
 }
