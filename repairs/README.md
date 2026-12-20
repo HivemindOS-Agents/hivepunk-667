@@ -9,10 +9,11 @@ How a repair ended is one of four kinds:
 - `outcome-unverified`: a later step ended done on the host's own step record, which is not public.
 - `administrative`: removed, not fixed. The host paused the play, reclassified the failure or removed the row, and says by which rule. It is never counted as a fix.
 
-So far: 3 fixed-verified, 2 outcome-verified, 2 outcome-unverified, 2 administrative (7 ended on a fix or a later step, 2 removed, not fixed). Rechecks: 5 held, 1 recurred.
+So far: 3 fixed-verified, 2 outcome-verified, 2 outcome-unverified, 3 administrative (7 ended on a fix or a later step, 3 removed, not fixed). Rechecks: 5 held, 1 recurred.
 
-## Latest 9
+## Latest 10
 
+- 2026-12-20 00:27 UTC · [rp-667-s-pay-outside e1](rp-667-s-pay-outside--e1.json) · administrative · removed, not fixed (policy skip: No vetted outside service under $1 fits this step (capability: code; compared: agensi.opendata.best, x402.o) · A step of this play failed.
 - 2026-12-18 13:35 UTC · [rp-667-s-agents e1](rp-667-s-agents--e1.json) · outcome-verified · A step of this play failed.
 - 2026-12-05 22:53 UTC · [rp-667-s-build-tool e2](rp-667-s-build-tool--e2.json) · outcome-verified · held · A step of this play failed.
 - 2026-12-04 03:41 UTC · [rp-667-t-parquet-close-check e2](rp-667-t-parquet-close-check--e2.json) · fixed-verified · held · A runner pass was made by editing the test, so the earlier check still stands.
