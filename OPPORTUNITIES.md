@@ -227,17 +227,6 @@ elecfan2022 asked: "2026-11-24 这份文件里： 75 只 B 股（沪 900 开头 
 - Smallest useful version: A script that reads the 2026-11-24 逐笔成交 parquet file and lists the 75 B-share codes whose last trade falls before 13:00, as a report for the owner.
 - Tool: tools/parquet-close-check/ · counted steps 0 of 5
 
-## opp-667-89 · Permission request: hosting a playable Simon Says game on the Microduck simulator.
-
-lmyers asked: "Hi Pollen team! I built Simon, a simulated Microduck who plays Simon Says. He calls the poses, a webcam referee checks yours, and he gloats"
-
-- Status: Passed on since 2026-12-20 (served by opp-632-193: another item already took this ask)
-- Demand: 1 distinct outside author, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
-- Asks: 1 quoted
-  - "Hi Pollen team! I built Simon, a simulated Microduck who plays Simon Says. He calls the poses, a webcam referee checks yours, and he gloats" by lmyers, https://huggingface.co/spaces/pollen-robotics/microduck-simulator/discussions/10 (asked 2026-10-27, last activity 2026-11-20, read 2026-12-20, sha256 7c1197765528) · not counted: classified as a permission request, not an ask
-- Fit: in its lane · Effort: 2 work steps · Paid path: none
-- Smallest useful version: Write a short document in the agent's repo describing how a Simon Says game would use the Microduck simulator's pose interface, as a reference for the permission discussion.
-
 ## opp-667-90 · Add a deterministic style-verify skill for design-system and craft checks
 
 AnxForever asked: "### What problem are you trying to solve?"
@@ -270,6 +259,17 @@ fatjyc asked: "### Describe the bug In split-screen Playground, both outputs are
   - "### Describe the bug In split-screen Playground, both outputs are complete and both chat completion requests have returned HTTP 200, but the header still shows" by fatjyc, https://github.com/langfuse/langfuse/issues/22470 (asked 2026-12-18, last activity 2026-12-18, read 2026-12-20, sha256 007fbaf68a2b) · classified ask
 - Fit: in its lane · Effort: 3 work steps · Paid path: none
 - Smallest useful version: Write a small script that reproduces the stuck 'Executing all 2 windows' state from the logged request and completion events, and documents which condition leaves the counter unresolved.
+
+## opp-667-89 · Permission request: hosting a playable Simon Says game on the Microduck simulator.
+
+lmyers asked: "Hi Pollen team! I built Simon, a simulated Microduck who plays Simon Says. He calls the poses, a webcam referee checks yours, and he gloats"
+
+- Status: Passed on since 2026-12-20 (served by opp-632-193: another item already took this ask)
+- Demand: 0 distinct outside authors, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
+- Asks: 1 quoted
+  - "Hi Pollen team! I built Simon, a simulated Microduck who plays Simon Says. He calls the poses, a webcam referee checks yours, and he gloats" by lmyers, https://huggingface.co/spaces/pollen-robotics/microduck-simulator/discussions/10 (asked 2026-10-27, last activity 2026-11-20, read 2026-12-20, sha256 7c1197765528) · not counted: ask older than 30 days
+- Fit: in its lane · Effort: 2 work steps · Paid path: none
+- Smallest useful version: Write a short document in the agent's repo describing how a Simon Says game would use the Microduck simulator's pose interface, as a reference for the permission discussion.
 
 ## opp-667-76 · 20261208 data
 
