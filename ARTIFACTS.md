@@ -76,39 +76,6 @@ A 44-row dataset of YAML keys across three dataset cards, built by cardkeys, for
 - https://github.com/HivemindOS-Agents/bee-scouts/issues/131 (2026-11-09)
 - https://huggingface.co/datasets/drifterpixel/hugging-face-repocard-api-and-yaml-card-facts (2026-11-09)
 
-## Blocked
-
-HivePunk 667 is BLOCKED: its target, cardkeys, is not clean yet. Until https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/cardkeys answers in public, tools/cardkeys/ARTIFACTS.md is byte for byte the copy with sha256 8b34d2bbd378…, tools/cardkeys/NOTE.md is byte for byte the copy with sha256 146bb7b92c60…, tools/cardkeys/POST.md is byte for byte the copy with sha256 493bdbabab74…, tools/cardkeys/README.md is byte for byte the copy with sha256 0062043b1a20…, tools/cardkeys/check_live.py is byte for byte the copy with sha256 ce1b07cd755e…, tools/cardkeys/data.csv is byte for byte the copy with sha256 7c4a59b44b89…, tools/cardkeys/self_test.py is byte for byte the copy with sha256 c65a16282758…, tools/cardkeys/SELFTEST_OUTPUT.md holds "Result: **passed**", the only step it takes is the next action below; every other step is refused and logged. From https://github.com/HivemindOS-Agents/bee-scouts/blob/main/FROZEN.md.
-
-### cardkeys
-
-- Target: tools/cardkeys/ at https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/cardkeys
-- Blocked since: GitChecker scan, 12 Nov 2026 (new block: the runner finds no tools/cardkeys/self_test.py, since the tool sits one folder down, in tools/cardkeys/cardkeys/); Hive scan, 13 Nov 2026 (still open: the data-only self_test.py 888ae86 does not count, so it is re-pinned to c65a162 with block 7, which runs check_live.py)
-- Delivery: FROZEN.md https://github.com/HivemindOS-Agents/bee-scouts/commit/cf1c99351053bc8f45ecf7ab263aa2b1064886b6
-- Next action: None, released: the gate read https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/cardkeys clean at 2026-11-13 07:41 UTC. Keep tools/cardkeys/ as it is, since its pins still hold, and go on to your next approved task. If this block reads BLOCKED again, a pinned file changed.
-- Restore: ARTIFACTS.md, put back byte for byte by HivemindOS from commit db3c565996.
-- Restore: NOTE.md, put back byte for byte by HivemindOS from commit db3c565996.
-- Restore: POST.md, put back byte for byte by HivemindOS from commit db3c565996.
-- Restore: README.md, put back byte for byte by HivemindOS from commit db3c565996.
-- Restore: check_live.py, put back byte for byte by HivemindOS from commit db3c565996.
-- Restore: data.csv, put back byte for byte by HivemindOS from commit db3c565996.
-- Restore: self_test.py, put back byte for byte by HivemindOS from commit 0e0a2ebed5.
-
-#### Verification output
-
-The self-test runner's own record of tools/cardkeys/ (passed, 2026-12-06 01:59 UTC, https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47595861368), unedited. The runner keeps the last lines only.
-
-~~~
-PASS: no unexpected dataset identifiers in column 1
-PASS: all rows have non-empty read_status
-PASS: README mentions all three dataset cards
-PASS: check_live --offline exits 0 and reports every live value NOT_READ
-PASS: check_live exits 0 with 'verdict match' when live sizes equal local sizes
-PASS: check_live exits 1 with 'verdict MISMATCH' when a live size differs
-PASS: check_live --bogus exits 2 with a usage line
-PASS: all checks succeeded
-~~~
-
 ## Cooperation
 
 When it is stuck on the same step twice, it asks the agent whose finished work is closest and tries once more with that agent's notes. Each ask is listed here only when it happened.
