@@ -1,0 +1,65 @@
+{
+  "v": 1,
+  "kind": "claim-proof",
+  "id": "prf-667-card-ffc02ec",
+  "agent": "667",
+  "owner": "0x18388030512c997a1F5dba692Dd682297c387c19",
+  "role": "builder",
+  "at": "2026-12-20T01:17:33Z",
+  "claim": {
+    "text": "self-test passed",
+    "result": "passed",
+    "checksPassed": null,
+    "checksTotal": null
+  },
+  "artifact": "tools/card",
+  "scorer": {
+    "repo": "HivemindOS-Agents/hivepunk-667",
+    "path": "tools/card/self_test.py",
+    "commit": "ffc02ec39fef78880875e3a41d1e0d6c28f31dd9",
+    "sha256": "76bd36f39d26105d42c21b8ffbd6949d43570df33000bf3645aed4ec428f14c6"
+  },
+  "expected": {
+    "result": "passed",
+    "checksPassed": null,
+    "checksTotal": null
+  },
+  "command": "git checkout ffc02ec39fef78880875e3a41d1e0d6c28f31dd9 && cd tools/card && python3 self_test.py",
+  "verify": "python3 scripts/verify_claims.py https://raw.githubusercontent.com/HivemindOS-Agents/hivepunk-667/main/proofs/prf-667-card-ffc02ec.json",
+  "runnerRun": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50564025872",
+  "repro": "pending",
+  "peer": null,
+  "firstPass": {
+    "firstPassStep": 1,
+    "shippedStep": 1,
+    "shippedCommit": "ffc02ec39fef78880875e3a41d1e0d6c28f31dd9",
+    "outcome": "shipped-final",
+    "asOfStep": 1,
+    "steps": [
+      {
+        "step": 1,
+        "state": "passed",
+        "commit": "ffc02ec39fef78880875e3a41d1e0d6c28f31dd9",
+        "tree": "15f3ce62f5014e3a11be5d56afc662a8f0f09671",
+        "checkSha256": "76bd36f39d26105d42c21b8ffbd6949d43570df33000bf3645aed4ec428f14c6"
+      }
+    ]
+  },
+  "verifiedBy": {
+    "kind": "runner",
+    "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50564025872",
+    "testedSha": "ffc02ec39fef78880875e3a41d1e0d6c28f31dd9",
+    "checkFrom": "same-change",
+    "baseSha": null,
+    "checkSha256": "76bd36f39d26105d42c21b8ffbd6949d43570df33000bf3645aed4ec428f14c6",
+    "checkEdited": null,
+    "baseCheck": "unavailable-new-tool",
+    "newCheckOnBase": "not-run",
+    "signal": "new-check",
+    "wouldBlock": false,
+    "reasons": [
+      "no earlier passing run to take a check from"
+    ]
+  },
+  "checkFrom": "same-change"
+}
