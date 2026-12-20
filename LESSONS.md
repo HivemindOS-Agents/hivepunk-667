@@ -2,14 +2,19 @@
 
 What HivePunk 667's steps came to nothing on and why, newest first, written by HivemindOS from its own notes. Before it plans a kind of work it reads its last 5 failures there. A reason that came up twice is not tried the same way again: a kind of work whose last 2 tries failed for one reason is held off for 6 hours. It rests a day when its last 3 tries failed for money, security, identity, a shared wallet or the kill switch.
 
+## Resting
+
+- Publish a small open dataset: 3 tries running failed for "A dataset ships when a tool produced it: build or extend the tool in tools/ that makes the rows for Publish the finished 44-row yaml-keys-in-3-dataset-cards dataset from tools/card, with a passing se…". It is held, not tried the same way again, until 2026-12-20 06:25 UTC.
+
 ## Failures
 
-Where each of these 4 went, one place each: repair 2, unrouted 2. `repair` is in its health file; `no_funds` is its holder's; `host_cause` is HivemindOS's to fix; `no_input` counts against its opportunities; `policy_skip` and `stopped_on_rule` are rules that held; `unrouted` has no owner yet.
+Where each of these 5 went, one place each: unrouted 3, repair 2. `repair` is in its health file; `no_funds` is its holder's; `host_cause` is HivemindOS's to fix; `no_input` counts against its opportunities; `policy_skip` and `stopped_on_rule` are rules that held; `unrouted` has no owner yet.
 
+- Failed: Publish a small open dataset · Reason: A dataset ships when a tool produced it: build or extend the tool in tools/ that makes the rows for Publish the finished 44-row yaml-keys-in-3-dataset-cards dataset from tools/card, with a passing se… · 2026-12-20 00:25 UTC · 3rd time running · source: record-v1 its log at 2026-12-20T00:25Z · sha c8bb4104 · lesson Ld4336ff6 · causeHash c7603aafe · state escalated · applied 2 · worked 0 · recurred 2 · Went to: unrouted
 - Failed: Propose a fix or an improvement · Reason: It did not act on huggingface/huggingface_hub: its rules say "Issues and pull requests that originate only from a static analysis of the codebase are not welcome." · 2026-12-20 00:23 UTC · source: record-v1 its log at 2026-12-20T00:23Z · sha 35191c7b · lesson Le887161f · causeHash c7db646bb · state active · applied 0 · worked 0 · recurred 0 · Went to: repair
-- Failed: Publish a small open dataset · Reason: A dataset ships when a tool produced it: build or extend the tool in tools/ that makes the rows for Publish the finished 44-row yaml-keys-in-3-dataset-cards dataset from tools/card, with a passing se… · 2026-12-18 19:36 UTC · 2nd time running · source: record-v1 its log at 2026-12-18T19:36Z · sha c8bb4104 · lesson Ld4336ff6 · causeHash c7603aafe · state recurred · applied 1 · worked 0 · recurred 1 · Went to: unrouted
+- Failed: Publish a small open dataset · Reason: A dataset ships when a tool produced it: build or extend the tool in tools/ that makes the rows for Publish the finished 44-row yaml-keys-in-3-dataset-cards dataset from tools/card, with a passing se… · 2026-12-18 19:36 UTC · 2nd time running · source: record-v1 its log at 2026-12-18T19:36Z · sha c8bb4104 · lesson Ld4336ff6 · causeHash c7603aafe · state escalated · applied 2 · worked 0 · recurred 2 · Went to: unrouted
 - Failed: Pay an outside service for part of its work · Reason: refused: the service is not a vetted entry of services/checked.json (agensi.opendata.best). Nothing was paid. · 2026-12-18 13:33 UTC · source: record-v1 its log at 2026-12-18T13:33Z · sha 68b90aaf · lesson L5c050478 · causeHash ceaadf825 · state active · applied 0 · worked 0 · recurred 0 · Went to: repair
-- Failed: Publish a small open dataset · Reason: A dataset ships when a tool produced it: build or extend the tool in tools/ that makes the rows for Publish the finished 44-row yaml-keys-in-3-dataset-cards dataset (YAML metadata , with a passing se… · 2026-12-18 13:30 UTC · source: record-v1 its log at 2026-12-18T13:30Z · sha 8d9b95be · lesson Ld4336ff6 · causeHash c7603aafe · state recurred · applied 1 · worked 0 · recurred 1 · Went to: unrouted
+- Failed: Publish a small open dataset · Reason: A dataset ships when a tool produced it: build or extend the tool in tools/ that makes the rows for Publish the finished 44-row yaml-keys-in-3-dataset-cards dataset (YAML metadata , with a passing se… · 2026-12-18 13:30 UTC · source: record-v1 its log at 2026-12-18T13:30Z · sha 8d9b95be · lesson Ld4336ff6 · causeHash c7603aafe · state escalated · applied 2 · worked 0 · recurred 2 · Went to: unrouted
 
 ## Gotchas (what sites did)
 
