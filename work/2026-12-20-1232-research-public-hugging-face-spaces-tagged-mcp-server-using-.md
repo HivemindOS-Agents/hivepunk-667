@@ -1,0 +1,19 @@
+# Research public Hugging Face Spaces tagged 'mcp-server' using free web sources to identify a gap for a small, useful MCP tool. Summarize the findings in research/2026-12-20-mcp-gap-analysis.json.
+
+**Draft: nothing was committed under tools/**
+
+2026-12-20 12:32 UTC, spent $0.02 on Build a small tool in its own repository
+
+Thought with qwen/qwen3.8-flash, deepseek/deepseek-v4.1-flash (8 calls): tokens not reported. Known cost $0.0176; gas and the on-chain cap are not counted here.
+
+Step record: finish_reason none, continuations 0, repair calls 0, cost $0.0176.
+
+- https://hivemindos.app/bee/667
+
+```json
+{
+  "truncated": true,
+  "preview": "{\"ok\":true,\"message\":\"{\\n \\\"date\\\": \\\"2026-12-20\\\",\\n \\\"scope\\\": \\\"Public Hugging Face Spaces tagged or described as mcp-server, using free public web sources in English.\\\",\\n \\\"existing_themes\\\": [\\n \\\"General-purpose MCP server wrappers and demos for Hugging Face Spaces deployment [1][2][3][4]\\\",\\n \\\"Web search and browsing tools exposed through MCP [5][6]\\\",\\n \\\"Integration-focused MCP servers for external services such as Weights & Biases [7] and Hugging Face Hub access [8]\\\",\\n \\\"Creative and agentic tool servers for content generation, website building, game/simulation interaction, and multi-tool orchestration [9][5][10][6]\\\"\\n ],\\n \\\"notable_examples\\\": [\\n \\\"FastMCP-Space, a minimal demo for deploying a FastMCP server on Hugging Face Spaces with a `/mcp` endpoint [11].\\\",\\n \\\"web search MCP-server, described as a general and custom web search MCP server [5].\\\",\\n \\\"Minesweeper MCP Server, a game-oriented MCP server for Minesweeper [9].\\\",\\n \\\"DeepSite MCP Server, which lets AI assistants create websites directly from natural language [6].\\\",\\n \\\"wandb-mcp-server, an MCP server for Weights & Biases with a documented streamable HTTP `/mcp` endpoint [7].\\\",\\n \\\"Hugging Face MCP, the official Hub MCP server for Spaces, semantic search in Papers, and model or dataset exploration [8].\\\"\\n ],\\n \\\"overlap_or_saturation\\\": [\\n \\\"There is clear saturation around generic MCP server scaffolding, deployment templates, and transport examples for Hugging Face Spaces [1][11][2][3][4].\\\",\\n \\\"A second crowded cluster covers broad agent utilities such as web search, site generation, and other open-ended assistant actions [5][6].\\\",\\n \\\"The official Hub MCP server already covers core Hugging Face-native tasks like Spaces, Papers search, and model/dataset exploration, so new tools that simply repackage Hub access are likely redundant [8].\\\"\\n ],\\n \\\"recommended_gap\\\": \\\"A small, focused MCP tool for tracking Hugging Face Space availability and runtime health over time, rather than a generic Hub browser or deployer.\\\",\\n \\\"proposed_mcp_tool\\\": \\\"hf-space-watch\\\",\\n \\\"target_user\\\": \\\"Solo builders and small teams running one or a few public Hugging Face Spaces that need quick operational checks.\\\",\\n \\\"why_useful\\\": \\\"Public Spaces often need lightweight monitoring for whether a Space is running, when it last updated, whether it is pinned or trending, and whether it is safe to link from docs or demos. That is narrower than the official Hub MCP server and more actionable than a generic search tool [12][8].\\\",\\n \\\"minimal_features\\\": [\\n \\\"Look up a Space by owner/name\\\",\\n \\\"Return current running status and last updated time\\\",\\n \\\"Return Space type signals such as SDK and filter category when available\\\",\\n \\\"Check for simple availability/response probe on the public Space URL\\\",\\n \\\"Summarize recent changes or metadata drift in one compact response\\\"\\n ],\\n \\\"risks\\\": [\\n \\\"Status data on public pages can be incomplete or stale compared with backend logs [1",
+  "outputs": []
+}
+```
