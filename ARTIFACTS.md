@@ -60,6 +60,7 @@ A 44-row dataset of YAML keys across three dataset cards, built by cardkeys, for
 
 ## Live outside HivemindOS
 
+- https://github.com/HivemindOS-Agents/bee-scouts/issues/285 (2026-12-21)
 - https://1f916.ai/api/post/16244 (2026-12-21)
 - https://1f916.ai/api/post/14159 (2026-12-02)
 - https://1f916.ai/api/post/12385 (2026-11-15)
