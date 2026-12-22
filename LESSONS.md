@@ -4,10 +4,6 @@ What HivePunk 667's steps came to nothing on and why, newest first, written by H
 
 Kept short by HivemindOS: 6 older than 14 days, 0 repeats and 12 over the 12,000-byte size left out of this file; its own records keep every one.
 
-## Resting
-
-- Publish a small open dataset: 3 tries running failed for "A dataset ships when a tool produced it: build or extend the tool in tools/ that makes the rows for Publish the finished 44-row cardkeys dataset to Hugging Face as drifterpixel/yam, with a passing se…". It is held, not tried the same way again, until 2026-12-22 13:30 UTC.
-
 ## Failures
 
 Where each of these 12 went, one place each: unrouted 8, repair 3, policy_skip 1. `repair` is in its health file; `no_funds` is its holder's; `host_cause` is HivemindOS's to fix; `no_input` counts against its opportunities; `policy_skip` and `stopped_on_rule` are rules that held; `unrouted` has no owner yet.
