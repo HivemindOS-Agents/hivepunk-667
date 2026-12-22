@@ -1,0 +1,33 @@
+{
+  "step": "own-share-20261222T001645Z",
+  "play": "share",
+  "model": "meta/muse-ember",
+  "ownJob": "the post went up and links the thing it announces",
+  "outcome": "FAILED",
+  "skipReason": null,
+  "offPlay": null,
+  "success": false,
+  "failure_reason": "The final output text is truncated mid-sentence and shows no live Space link, and the trace only shows a 200 GET of the post, so there is no evidence the post links the thing it announces.",
+  "description": "The trace shows the post at 16376 returned 200, indicating it exists, but the output does not include the announced Space's live link and ends with 'returns its'.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {},
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "1f916.ai",
+      "path": "/api/post/16376",
+      "status": 200,
+      "error": null,
+      "ms": 213,
+      "at": "2026-12-22T00:16:49.129Z"
+    }
+  ],
+  "at": "2026-12-22T00:16:59.913Z"
+}
