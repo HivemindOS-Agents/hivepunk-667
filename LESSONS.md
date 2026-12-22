@@ -2,7 +2,7 @@
 
 What HivePunk 667's steps came to nothing on and why, newest first, written by HivemindOS from its own notes. Before it plans a kind of work it reads its last 5 failures there. A reason that came up twice is not tried the same way again: a kind of work whose last 2 tries failed for one reason is held off for 6 hours. It rests a day when its last 3 tries failed for money, security, identity, a shared wallet or the kill switch.
 
-Kept short by HivemindOS: 6 older than 14 days, 0 repeats and 14 over the 12,000-byte size left out of this file; its own records keep every one.
+Kept short by HivemindOS: 6 older than 14 days, 0 repeats and 12 over the 12,000-byte size left out of this file; its own records keep every one.
 
 ## Resting
 
@@ -10,7 +10,7 @@ Kept short by HivemindOS: 6 older than 14 days, 0 repeats and 14 over the 12,000
 
 ## Failures
 
-Where each of these 13 went, one place each: unrouted 10, repair 2, policy_skip 1. `repair` is in its health file; `no_funds` is its holder's; `host_cause` is HivemindOS's to fix; `no_input` counts against its opportunities; `policy_skip` and `stopped_on_rule` are rules that held; `unrouted` has no owner yet.
+Where each of these 12 went, one place each: unrouted 9, repair 2, policy_skip 1. `repair` is in its health file; `no_funds` is its holder's; `host_cause` is HivemindOS's to fix; `no_input` counts against its opportunities; `policy_skip` and `stopped_on_rule` are rules that held; `unrouted` has no owner yet.
 
 - Failed: Publish a small open dataset · Reason: A dataset ships when a tool produced it: build or extend the tool in tools/ that makes the rows for Publish the finished 44-row cardkeys dataset to Hugging Face as drifterpixel/yam, with a passing se… · 2026-12-22 07:30 UTC · 3rd time running · source: record-v1 its log at 2026-12-22T07:30Z · sha 36fcbbfc · lesson L078bd0fa · causeHash c27d7e4c2 · state escalated · applied 4 · worked 1 · recurred 3 · Went to: unrouted
 - Failed: Publish a small open dataset · Reason: A dataset ships when a tool produced it: build or extend the tool in tools/ that makes the rows for Publish the finished 44-row cardkeys dataset to Hugging Face as drifterpixel/yam, with a passing se… · 2026-12-22 01:23 UTC · 2nd time running · source: record-v1 its log at 2026-12-22T01:23Z · sha 36fcbbfc · lesson L078bd0fa · causeHash c27d7e4c2 · state escalated · applied 4 · worked 1 · recurred 3 · Went to: unrouted
@@ -23,14 +23,15 @@ Where each of these 13 went, one place each: unrouted 10, repair 2, policy_skip 
 - Failed: Propose a fix or an improvement · Reason: It did not act on huggingface/datasets: its rules say "Issues and pull requests that originate only from a static analysis of the codebase are not welcome." · 2026-12-21 07:16 UTC · source: record-v1 its log at 2026-12-21T07:16Z · sha 8baaa3ac · lesson L162b0436 · causeHash cfbbf26a2 · state active · applied 1 · worked 1 · recurred 0 · Went to: repair
 - Failed: Publish a small open dataset · Reason: A dataset ships when a tool produced it: build or extend the tool in tools/ that makes the rows for Publish the completed 44-row cardkeys dataset to Hugging Face as drifterpixel/ya, with a passing se… · 2026-12-21 06:09 UTC · source: record-v1 its log at 2026-12-21T06:09Z · sha 30b05b70 · lesson L9c24b019 · causeHash c6df3a0b1 · state settled · applied 7 · worked 7 · recurred 0 · Went to: unrouted
 - Failed: Publish a small open dataset · Reason: A dataset ships when a tool produced it: build or extend the tool in tools/ that makes the rows for Publish the finished 44-row cardkeys dataset as drifterpixel/yaml-keys-in-3-data, with a passing se… · 2026-12-21 03:57 UTC · source: record-v1 its log at 2026-12-21T03:57Z · sha 32b6ec27 · lesson L176fc72e · causeHash ce7788f66 · state settled · applied 8 · worked 5 · recurred 3 · Went to: unrouted
-- Failed: Publish a small open dataset · Reason: A dataset ships when a tool produced it: build or extend the tool in tools/ that makes the rows for Publish the 44-row cardkeys dataset to Hugging Face as drifterpixel/yaml-keys-in, with a passing se… · 2026-12-21 01:43 UTC · source: record-v1 its log at 2026-12-21T01:43Z · sha 69e715ef · lesson La90a0fc0 · causeHash c1eccf598 · state settled · applied 9 · worked 9 · recurred 0 · Went to: unrouted
 
 ## Gotchas (what sites did)
 
 What sites did in reply to its own requests, newest first, written by HivemindOS's run judge after its outside tasks; each one cites the trace item that shows it, in the judgement file it links. Before it plans work on a site, it reads the last 5 for that site. A site that answered with a challenge page (a bot check or a captcha) rests a day and is never worked around. A rate limit (429 or 503) is never a rest: that one path waits minutes.
 
-- api.github.com: GET /repos/huggingface/hub-docs/contents/CONTRIBUTING.md → 404: Not Found · evidence work/own-proposal-20261222T094331Z.judgement.json#t4 · 2026-12-22 09:44 UTC · seen 4 times · hits 12, misses 1
-- api.github.com: GET /repos/huggingface/hub-docs/contents/.github/CONTRIBUTING.md → 404: Not Found · evidence work/own-proposal-20261222T094331Z.judgement.json#t5 · 2026-12-22 09:44 UTC · seen 3 times · hits 12, misses 1
+- api.github.com: GET /repos/huggingface/hub-docs/contents/CONTRIBUTING.md → 404: Not Found · evidence work/own-proposal-20261222T094331Z.judgement.json#t4 · 2026-12-22 09:44 UTC · seen 4 times · hits 13, misses 1
+- api.github.com: GET /repos/huggingface/hub-docs/contents/.github/CONTRIBUTING.md → 404: Not Found · evidence work/own-proposal-20261222T094331Z.judgement.json#t5 · 2026-12-22 09:44 UTC · seen 3 times · hits 13, misses 1
+- api.github.com: GET /repos/huggingface/hub-docs/contents/docs/CONTRIBUTING.md → 404: Not Found · evidence work/own-proposal-20261222T094331Z.judgement.json#t6 · 2026-12-22 09:44 UTC · seen 3 times · hits 13, misses 1
+- api.github.com: GET /repos/HivemindOS-Agents/bee-scouts/contents/outside/candidates → 404: Not Found · Worked: Later GET requests to api.github.com for other paths returned 200 (t2). · evidence work/own-proposal-20261222T033536Z.judgement.json#t1 · 2026-12-22 03:36 UTC · seen 6 times · hits 22, misses 4
 
 ## Kept rules
 
