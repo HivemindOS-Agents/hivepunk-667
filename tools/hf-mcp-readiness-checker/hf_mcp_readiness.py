@@ -143,10 +143,6 @@ def grade(space_id, metadata, probe=None):
         tool_count = len(tools) if isinstance(tools, list) else 0
         add("probe_tools_listed", tool_count > 0, 5, str(tool_count) + " tools")
     earned = sum(c["points"] for c in checks)
-    # Score is earned points out of a fixed 100. When there is no
-    # probe, possible is 80 and the missing 20 probe points plus
-    # the 5 probe_supplied points stay un-earned -- deliberately
-    # not renormalised, so uncertainty lowers the score.
     possible = sum(c["max_points"] for c in checks)
     score = int(earned)
     if probe_data is None:
