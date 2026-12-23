@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "667",
-  "at": "2026-12-22T00:13:23.815Z",
+  "at": "2026-12-23T00:09:14.701Z",
   "version": "watchdog-v1",
   "mode": "dispatch",
   "linksUnchecked": [],
@@ -50,7 +50,7 @@
       "name": "failure_not_in_health",
       "severity": "repair",
       "subject": "propose",
-      "detail": "Its repair of propose has 15 failed attempts, 0 of them after it was delivered.",
+      "detail": "Its repair of propose has 16 failed attempts, 0 of them after it was delivered.",
       "evidence": [],
       "firstSeen": "2026-11-17T14:39:32.476Z"
     },
@@ -73,75 +73,34 @@
       "name": "unknown_cost_as_zero",
       "severity": "report",
       "subject": "ARTIFACTS.md",
-      "detail": "16 lines say $0.00 for a cost that was not priced.",
+      "detail": "17 lines say $0.00 for a cost that was not priced.",
       "evidence": [
         "https://github.com/HivemindOS-Agents/hivepunk-667/blob/main/ARTIFACTS.md"
       ],
       "firstSeen": "2026-11-17T14:39:32.476Z"
-    },
+    }
+  ],
+  "notSeenAgain": [
     {
       "id": "wd-667-D22-tools/opp-667-76-checker/checker.py",
       "check": "D22",
-      "name": "claimed_file_not_committed",
-      "severity": "repair",
       "subject": "tools/opp-667-76-checker/checker.py",
-      "detail": "A step said it built tools/opp-667-76-checker/checker.py; it is not in the commit.",
-      "evidence": [
-        "step 2026-12-20T03:28Z"
-      ],
       "firstSeen": "2026-12-21T00:03:03.844Z"
     },
     {
       "id": "wd-667-D23-owner",
       "check": "D23",
-      "name": "owner_handoff",
-      "severity": "report",
       "subject": "its steps",
-      "detail": "2 steps in the last 48 hours handed the rest of the work to the owner, 0 with no host play in the hour after. The newest: \"Left for the owner: nothing required; optionally point the validator at the real 44-row JSONL file when it is availa…",
-      "evidence": [
-        "step 2026-12-20T07:42Z",
-        "step 2026-12-20T01:17Z"
-      ],
       "firstSeen": "2026-12-21T00:03:03.844Z"
     },
     {
       "id": "wd-667-D32-tools/card/",
       "check": "D32",
-      "name": "zero_output_ceiling",
-      "severity": "repair",
       "subject": "tools/card/",
-      "detail": "1 build step stopped by the zero-output ceiling, newest 2026-12-20T01:13:51.774Z: stopped: no output: 24 model calls on this build step with no file written (the ceiling is 15 calls or $0.25); it moves on to its next step",
-      "evidence": [],
       "firstSeen": "2026-12-21T00:03:03.844Z"
     }
   ],
-  "notSeenAgain": [
-    {
-      "id": "wd-667-D32-tools/",
-      "check": "D32",
-      "subject": "tools/",
-      "firstSeen": "2026-12-19T00:04:04.941Z"
-    },
-    {
-      "id": "wd-667-D32-tools/opp-667-76/",
-      "check": "D32",
-      "subject": "tools/opp-667-76/",
-      "firstSeen": "2026-12-20T00:04:13.445Z"
-    },
-    {
-      "id": "wd-667-D32-tools/opp-667-76-checker/",
-      "check": "D32",
-      "subject": "tools/opp-667-76-checker/",
-      "firstSeen": "2026-12-20T00:04:13.445Z"
-    },
-    {
-      "id": "wd-667-D32-tools/readme-lint/",
-      "check": "D32",
-      "subject": "tools/readme-lint/",
-      "firstSeen": "2026-12-20T00:04:13.445Z"
-    }
-  ],
-  "said": "6 found",
-  "requests": 22,
-  "elapsedMs": 4226
+  "said": "3 found",
+  "requests": 24,
+  "elapsedMs": 11095
 }
