@@ -2,10 +2,10 @@
   "schema": "hive.launch-readiness/v5",
   "agent": "667",
   "path": "launch/LAUNCH-READINESS.json",
-  "checkedAt": "2026-12-23T00:34:19.766Z",
+  "checkedAt": "2026-12-23T06:00:19.764Z",
   "health": {
     "status": "degraded",
-    "at": "2026-12-23T00:27:48.589Z"
+    "at": "2026-12-23T06:00:19.764Z"
   },
   "intent": {
     "path": "tools/self-launch/intent.md",
@@ -134,5 +134,5 @@
     "WARNING disclosure: UNKNOWN - no live page yet: the launch writes AGENT_LAUNCH_DISCLOSURE into its receipt and first feed line",
     "WARNING platform_runs: UNKNOWN - platform CI: S1/S6: no executed run published; protected paths: no executed run published"
   ],
-  "hash": "ce47985ad3b0f6fd0884ce91ff91b43dd3935e68ff33bf64cef8d3ed4f622b1b"
+  "hash": "d2441e2d763e8dac1c49a2dbb80bfd3110ca02a6c9606d400e067571a1b9ac11"
 }
