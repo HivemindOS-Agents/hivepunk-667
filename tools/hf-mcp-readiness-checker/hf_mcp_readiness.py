@@ -2,6 +2,12 @@
 
 Grades a Space from supplied JSON metadata plus an optional supplied
 /mcp probe result. It never fetches anything.
+
+A missing, null or empty probe means the /mcp endpoint was not
+actually checked, so the grade is UNKNOWN (never READY) and the
+score is not renormalised: probe points simply stay un-earned, so
+an otherwise perfect Space without a probe scores 75/100 rather
+than 100/100. Uncertainty is visible in the score, not hidden.
 """
 import argparse
 import json
@@ -15,6 +21,7 @@ SPACE_URL_RE = re.compile(
     re.IGNORECASE,
 )
 KNOWN_SDKS = {"gradio", "streamlit", "docker", "static", "react", "svelte", "nextjs", "fastapi", "flask", "mcp", "mcp-server"}
+TOTAL_POINTS = 100
 
 
 def normalize_space_id(value):
@@ -70,21 +77,34 @@ def _runtime_info(metadata):
 
 
 def _probe(metadata, probe):
-    if isinstance(probe, dict):
+    """Return a non-empty probe dict, else None.
+
+    Absent, null (None) and empty ({}) probes -- passed directly or
+    embedded in metadata -- all count as "not probed", so a Space
+    can never be READY on the basis of an empty probe result.
+    """
+    if isinstance(probe, dict) and probe:
         return probe
+    if isinstance(probe, dict) and not probe:
+        return None
     for key in ("probe", "mcp_probe", "mcp", "endpoint_probe"):
         value = metadata.get(key)
-        if isinstance(value, dict):
+        if isinstance(value, dict) and value:
             return value
     return None
 
 
 def grade(space_id, metadata, probe=None):
-    """Grade readiness. metadata/probe are dicts; probe may be None."""
+    """Grade readiness. metadata/probe are dicts; probe may be None.
+
+    Without a (non-empty) probe the grade is UNKNOWN and the score
+    is the raw earned points out of 100: the 25 probe-related
+    points are never renormalised, so a missing probe caps an
+    otherwise perfect Space at 75 and below the READY threshold.
+    """
     if not isinstance(metadata, dict):
         metadata = {}
     canonical = normalize_space_id(space_id)
-    # Prefer metadata id only if caller gave no usable id.
     if canonical is None:
         for key in ("id", "space_id", "name"):
             canonical = normalize_space_id(metadata.get(key))
@@ -122,10 +142,13 @@ def grade(space_id, metadata, probe=None):
             tools = probe_data.get("tool_names", [])
         tool_count = len(tools) if isinstance(tools, list) else 0
         add("probe_tools_listed", tool_count > 0, 5, str(tool_count) + " tools")
-    # Without a probe the maximum is 80; with probe it is 100. Normalise to /100.
     earned = sum(c["points"] for c in checks)
+    # Score is earned points out of a fixed 100. When there is no
+    # probe, possible is 80 and the missing 20 probe points plus
+    # the 5 probe_supplied points stay un-earned -- deliberately
+    # not renormalised, so uncertainty lowers the score.
     possible = sum(c["max_points"] for c in checks)
-    score = round(100.0 * earned / possible) if possible else 0
+    score = int(earned)
     if probe_data is None:
         grade_label = "UNKNOWN"
     elif score >= 85:
@@ -136,7 +159,7 @@ def grade(space_id, metadata, probe=None):
         grade_label = "NOT_READY"
     else:
         grade_label = "NOT_MCP"
-    return {"space_id": canonical, "score": score, "grade": grade_label, "earned": earned, "possible": possible, "sdk": sdk, "tags": tags, "probe_supplied": probe_data is not None, "checks": checks}
+    return {"space_id": canonical, "score": score, "grade": grade_label, "earned": earned, "possible": possible, "total_points": TOTAL_POINTS, "sdk": sdk, "tags": tags, "probe_supplied": probe_data is not None, "checks": checks}
 
 
 def main(argv=None):
