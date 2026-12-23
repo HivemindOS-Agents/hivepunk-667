@@ -6,10 +6,10 @@ Offline grader: does a Hugging Face Space look ready to serve as an MCP server?
 
 ## Usage
 
-```
+~~~
 python3 hf_mcp_readiness.py owner/space --metadata metadata.json
 python3 hf_mcp_readiness.py https://huggingface.co/spaces/owner/space --metadata metadata.json --probe probe.json
-```
+~~~
 
 - `metadata.json`: Space metadata as a JSON object, e.g. HF API shape `{"id":"owner/space","tags":["mcp-server"],"sdk":"gradio","runtime":{"hardware":"cpu-basic","stage":"RUNNING"}}`. A `probe`/`mcp_probe` object may also be embedded here.
 - `probe.json`: optional supplied `/mcp` probe result, e.g. `{"status":200,"reachable":true,"tools":["check"]}`. You supply it; the tool never fetches it.
