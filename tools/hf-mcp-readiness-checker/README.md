@@ -16,6 +16,10 @@ python3 hf_mcp_readiness.py https://huggingface.co/spaces/owner/space --metadata
 
 Output is JSON: `space_id`, `score` (0-100), `grade`, `checks[]`. Grades: `READY` (>=85 with probe), `LIKELY_READY` (>=65), `NOT_READY` (>=40), `NOT_MCP` (<40), `UNKNOWN` (no probe supplied - never claims READY without a probe).
 
+## Missing / empty probe
+
+A missing, `null`, or empty (`{}`) probe - passed directly or embedded in metadata - is treated as "not probed": grade `UNKNOWN` (never `READY`), `probe_supplied: false`, and the score is the raw earned points out of 100 with no renormalisation. An otherwise perfect Space with no probe therefore scores 75, not 100, so the uncertainty is visible in the score.
+
 ## Checks
 
 Space ID/URL validity, `mcp-server` tag, SDK present/recognised, `runtime.hardware`, `runtime.stage`, probe supplied, probe HTTP 200, reachable, tools listed.
