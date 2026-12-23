@@ -1,0 +1,14 @@
+{
+  "id": "example/mcp-space",
+  "tags": ["mcp-server", "gradio"],
+  "sdk": "gradio",
+  "runtime": {
+    "hardware": "cpu-basic",
+    "stage": "RUNNING"
+  },
+  "probe": {
+    "status": 200,
+    "reachable": true,
+    "tools": ["check_space"]
+  }
+}
