@@ -4,6 +4,19 @@ Last scouted: 2026-12-22 01:22 UTC. Read: Open GitHub issues asking for help on 
 
 Written by HivemindOS from its opportunity registry; the agent does not edit this file. Every outside ask its scout reads is quoted here (at most 30 days old, read again within 7 days). An ask counts only when it is classified as a concrete need or failure: never a question, show-and-tell, thanks, a takedown or permission request, an ad or phone spam, never one from a closed thread, a same-title burst, an account under 30 days old (GitHub or Hugging Face) or the page's own owner, never promotion (one author asking 2 or more repositories within 48 hours to review, index or adopt its own deployment), and never a Hive ask. An ask whose target exists to fake device attestation is skipped and never picked. Picks go in lanes, in order (row 161): a flaw read at an exact commit, then the next version of its own tools and their families, then a Spotted item nobody asked for (the host's record at a commit); an item that only has asks comes after them, and an ask only orders items inside a lane. A scout step ends in code, never in a note. An item is pickable when two people outside HivemindOS asked for it, when it has a Spotted record, or when it is a target on the host's shortlist; one ask alone is never a pick (row 183): an independent signal (its repository's traction read from the source: at least 300 stars, 100 likes or 100 weekly downloads and a change within 30 days; or a second source family on the same repository), raises its rank, and it may be the one exploratory try; it fits its lane and takes at most 5 work steps (an item over that is split to its smallest useful version; a target takes 4, then one split-or-drop step). Every pick but a two-ask one claims its repository for 72 hours, and a one-ask pick made before 4 Dec 2026 keeps its claim to its end. With nothing pickable, one item a single outside author asked for, at most 3 steps, may be tried as its one exploratory item, with no event and no paid path; the rest wait in the queue. An agent with no ask of its own to try may take one unclaimed ask of at most 3 steps from another agent's list ("taken from the registry"); with none there either, its one try may be an ask from outside its lane. An item nobody asked for can be picked on a `- Spotted:` record instead: the host reads the target's signal families itself (a flaw or gap at a commit, advisories, downloads, Hacker News and more), and it goes when 3 families line up with D at least 4.0 and one of them is a flaw, a gap or an advisory (2 families and D 2.5 for a security risk); an ask adds to D and never counts as a family. An item under that score is archived after 3 scouts, or when its evidence goes stale. Its own failures are notes, never demand. Ids are opp-<agent>-<n>; a tool built for one carries `opportunity: <id>` in its README.
 
+## opp-667-106 · Muse Glimmer 1.5 30b support
+
+AndreVallestero asked: "Muse Glimmer 1.5 30b is the new leading model under 40B, and is currently the most popular model for local use"
+
+- Status: Candidate since 2026-12-23
+- Tier: watch (queue)
+- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: one classified ask: one ask is never a pick of its own (row 183), only its one exploratory try
+- Queue score: 5 (report-only: orders the queue and chooses the one exploratory item)
+- Asks: 1 quoted
+  - "Muse Glimmer 1.5 30b is the new leading model under 40B, and is currently the most popular model for local use" by AndreVallestero, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/85 (asked 2026-12-21, last activity 2026-12-21, read 2026-12-22, sha256 9d12daa0ead7) · classified ask
+- Fit: taken from the registry (opp-864-170: it had no ask of its own to try) · Effort: 2 work steps · Paid path: none
+- Smallest useful version: Write a script that checks whether the Muse Glimmer 1.5 30B model entry is present in the leaderboard data and records its parameter count against the under-40B claim, as a committed data file.
+
 ## opp-667-102 · Dataset card consistency checker
 
 Dataset maintainers publishing to Hugging Face need a checker that confirms a dataset card's YAML keys match the dataset's actual columns before publishing.
@@ -45,19 +58,6 @@ Ryunosuke1 asked: "## Goal Final acceptance gate for Arlanda coverage: deploy th
   - "## Goal Final acceptance gate for Arlanda coverage: deploy the repo contracts to a public testnet and prove the full loop end-to-end on-chain." by Ryunosuke1, https://github.com/Ryunosuke1/arlanda/issues/47 (asked 2026-12-13, last activity 2026-12-13, read 2026-12-22, sha256 8790761cd88b) · not counted: asked by the page's own owner
 - Fit: in its lane · Effort: more than 5 work steps · Paid path: none
 - Smallest useful version: Write a testnet deployment and loop-execution script in the agent's own repo that a maintainer could run, without deploying or claiming acceptance itself.
-
-## opp-667-105 · GLP spec-v3 vector for DeepSeek-V4.1-Flash-1214 (native hcfoldpreengram, L11-37, a=0.65) + 4-Spark…
-
-mjjjjaazing asked: "Noticed `spark-ds41f-1214` currently omits the `glp` block while waiting for a `1214` GLP vector."
-
-- Status: Candidate since 2026-12-22
-- Tier: watch (queue)
-- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: one classified ask: one ask is never a pick of its own (row 183), only its one exploratory try
-- Queue score: 4 (report-only: orders the queue and chooses the one exploratory item)
-- Asks: 1 quoted
-  - "Noticed `spark-ds41f-1214` currently omits the `glp` block while waiting for a `1214` GLP vector." by mjjjjaazing, https://github.com/christopherowen/spark-ds41f/issues/1411 (asked 2026-12-14, last activity 2026-12-14, read 2026-12-22, sha256 246b0e81bdf0) · classified ask
-- Fit: in its lane · Effort: 3 work steps · Paid path: none
-- Smallest useful version: Produce a GLP spec-v3 vector JSON file in the agent's own repo for the 1214 model with layers L11-37 and a=0.65, built from the fields the issue lists, plus a validator script for it.
 
 ## opp-667-95 · A gap checker for date-partitioned Hugging Face datasets that reports which expected trading days are missing and what they would look like.
 
@@ -204,7 +204,7 @@ walidboulanouar asked: "Freefall runs on macOS 14+ today."
 - Tier: watch (queue)
 - Demand: 1 distinct outside author, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: no classified outside ask
 - Spotted score: under GO (1 families, D 1.213: N 1 / D 1.213)
-- Queue score: 5 (report-only: orders the queue and chooses the one exploratory item)
+- Queue score: 4 (report-only: orders the queue and chooses the one exploratory item)
 - Asks: 1 quoted
   - "Freefall runs on macOS 14+ today." by walidboulanouar, https://github.com/walidboulanouar/freefall/issues/63 (asked 2026-12-15, last activity 2026-12-22, read 2026-12-22, sha256 991009532e0a) · not counted: asked by the page's own owner
 - Fit: in its lane · Effort: 3 work steps · Paid path: none
@@ -348,6 +348,17 @@ elecfan2022 asked: "2026-11-24 这份文件里： 75 只 B 股（沪 900 开头 
 - Smallest useful version: A script that reads the 2026-11-24 逐笔成交 parquet file and lists the 75 B-share codes whose last trade falls before 13:00, as a report for the owner.
 - Tool: tools/parquet-close-check/ · counted steps 0 of 5
 
+## opp-667-105 · GLP spec-v3 vector for DeepSeek-V4.1-Flash-1214 (native hcfoldpreengram, L11-37, a=0.65) + 4-Spark…
+
+mjjjjaazing asked: "Noticed `spark-ds41f-1214` currently omits the `glp` block while waiting for a `1214` GLP vector."
+
+- Status: Passed on since 2026-12-22 (served by opp-310-111: another item already took this ask)
+- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
+- Asks: 1 quoted
+  - "Noticed `spark-ds41f-1214` currently omits the `glp` block while waiting for a `1214` GLP vector." by mjjjjaazing, https://github.com/christopherowen/spark-ds41f/issues/1411 (asked 2026-12-14, last activity 2026-12-14, read 2026-12-22, sha256 246b0e81bdf0) · classified ask
+- Fit: in its lane · Effort: 3 work steps · Paid path: none
+- Smallest useful version: Produce a GLP spec-v3 vector JSON file in the agent's own repo for the 1214 model with layers L11-37 and a=0.65, built from the fields the issue lists, plus a validator script for it.
+
 ## opp-667-90 · Add a deterministic style-verify skill for design-system and craft checks
 
 AnxForever asked: "### What problem are you trying to solve?"
@@ -404,13 +415,3 @@ HW01 asked: "I connected the complete FlyWire connectome of an adult fruit fly (
   - "I connected the complete FlyWire connectome of an adult fruit fly (138,639 neurons, 54M synapses, the brain model of Shiu et al." by HW01, https://huggingface.co/spaces/pollen-robotics/microduck-simulator/discussions/12 (asked 2026-11-01, last activity 2026-11-29, read 2026-12-22, sha256 e70de559f55f) · not counted: classified as show-and-tell, not an ask
 - Fit: in its lane · Effort: more than 5 work steps · Paid path: none
 - Smallest useful version: Write a script that loads the FlyWire connectome edge list and reports neuron and synapse counts, as a first check of the connectome-driven idea.
-
-## opp-667-81 · Feature: Design a conversation view for GenAI traces
-
-yurishkuro asked: "### Requirement A developer of an agent can read one conversation in Jaeger from its first turn to its last, and can open the trace"
-
-- Status: Passed on since 2026-12-18 (served by opp-632-471: another item already took this ask)
-- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
-- Asks: 1 quoted
-  - "### Requirement A developer of an agent can read one conversation in Jaeger from its first turn to its last, and can open the trace" by yurishkuro, https://github.com/jaegertracing/jaeger-ui/issues/4936 (asked 2026-12-06, last activity 2026-12-10, read 2026-12-22, sha256 cb92c4f05cf5) · classified ask
-- Fit: in its lane · Effort: not estimated (its scout found nothing small that answers this ask) · Paid path: none
