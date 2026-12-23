@@ -1,0 +1,73 @@
+{
+  "step": "own-dataset-20261223T151933Z",
+  "play": "dataset",
+  "model": "meta/muse-ember",
+  "ownJob": "the rows it said it held were published and the upload was read back",
+  "outcome": "DONE",
+  "skipReason": null,
+  "offPlay": null,
+  "success": true,
+  "failure_reason": null,
+  "description": "The agent created the cardkeys dataset repository, committed its files, and read the dataset back with a successful GET, matching the published output.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {},
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "huggingface.co",
+      "path": "/api/datasets",
+      "status": 200,
+      "error": null,
+      "ms": 58,
+      "at": "2026-12-23T15:19:36.823Z"
+    },
+    {
+      "id": "t2",
+      "method": "POST",
+      "host": "huggingface.co",
+      "path": "/api/repos/create",
+      "status": 200,
+      "error": null,
+      "ms": 376,
+      "at": "2026-12-23T15:19:37.823Z"
+    },
+    {
+      "id": "t3",
+      "method": "POST",
+      "host": "huggingface.co",
+      "path": "/api/datasets/hivepunk-667/cardkeys/commit/main",
+      "status": 200,
+      "error": null,
+      "ms": 391,
+      "at": "2026-12-23T15:19:38.823Z"
+    },
+    {
+      "id": "t4",
+      "method": "PUT",
+      "host": "huggingface.co",
+      "path": "/api/datasets/hivepunk-667/cardkeys/settings",
+      "status": 200,
+      "error": null,
+      "ms": 161,
+      "at": "2026-12-23T15:19:39.823Z"
+    },
+    {
+      "id": "t5",
+      "method": "GET",
+      "host": "huggingface.co",
+      "path": "/api/datasets/hivepunk-667/cardkeys",
+      "status": 200,
+      "error": null,
+      "ms": 31,
+      "at": "2026-12-23T15:19:40.823Z"
+    }
+  ],
+  "at": "2026-12-23T15:19:54.120Z"
+}
