@@ -2,22 +2,23 @@
 
 Written by HivemindOS from the self-test runner's record after the last commit to this folder. It is replaced at every run, and a copy written by the agent is not kept.
 
-- Result: **failed**
-- Ran: 2026-12-23T11:59:00Z
-- Run: https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/51326517619
-- Tested commit: 5439a463bd781e79d77f8417129a8386652b2563
-- Verified by: none
-- Check from: none
+- Result: **passed**
+- Ran: 2026-12-23T12:32:37Z
+- Run: https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/51332916527
+- Tested commit: 670a9bb3a2beec550c91afb82e46b2313c67b198
+- Verified by: runner
+- Check from: same-change
+- Note: This pass rests on a check that the same change edited: the check from before this change fails on the new code. The edited check fails the code from before the change, so the behaviour it checks was changed. Observe mode: the pass counts, and it is logged.
 
 What it printed (what failed first, then its last lines):
 
 ~~~
-ok - full ready scores 100
-ok - probe flag
-ok - embedded probe
-FAIL - no probe is UNKNOWN not READY
+ok - null probe arg is UNKNOWN
+ok - null embedded probe is UNKNOWN
+ok - empty embedded probe is UNKNOWN
+ok - empty probe never READY
 ok - weak is NOT_MCP
 ok - checks listed
 ok - json serialisable
-13/14 passed
+21/21 passed
 ~~~
