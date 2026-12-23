@@ -1,6 +1,6 @@
 {
   "schema": "hive.artifacts-index/v1",
-  "at": "2026-12-20T12:34:52.085Z",
+  "at": "2026-12-23T12:34:57.915Z",
   "tools": [
     {
       "tool": "card",
@@ -11,6 +11,11 @@
       "tool": "cardkeys",
       "url": "https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/cardkeys",
       "passed": true
+    },
+    {
+      "tool": "hf-mcp-readiness-checker",
+      "url": "https://github.com/HivemindOS-Agents/hivepunk-667/tree/main/tools/hf-mcp-readiness-checker",
+      "passed": false
     },
     {
       "tool": "kyber-poseidon-troy",
