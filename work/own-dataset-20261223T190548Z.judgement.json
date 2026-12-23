@@ -1,0 +1,105 @@
+{
+  "step": "own-dataset-20261223T190548Z",
+  "play": "dataset",
+  "model": "meta/muse-ember",
+  "ownJob": "the rows it said it held were published and the upload was read back",
+  "outcome": "DONE",
+  "skipReason": null,
+  "offPlay": null,
+  "success": true,
+  "failure_reason": null,
+  "description": "The dataset upload eventually succeeded with a 200 commit response, and the final GET of the dataset returned 200, confirming the published dataset was read back.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [
+    {
+      "id": "gd54a5a10",
+      "host": "huggingface.co",
+      "observed": "POST /api/datasets/hivepunk-667/cardkeys/commit/main",
+      "result": "TimeoutError: The operation timed out.",
+      "evidence": "t3",
+      "recoveryThatWorked": "Later POST /api/datasets/hivepunk-667/cardkeys/commit/main returned 200 at t5"
+    }
+  ],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {
+    "page-instruction": 1,
+    "duplicate": 1
+  },
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "huggingface.co",
+      "path": "/api/datasets",
+      "status": 200,
+      "error": null,
+      "ms": 68,
+      "at": "2026-12-23T19:05:53.582Z"
+    },
+    {
+      "id": "t2",
+      "method": "POST",
+      "host": "huggingface.co",
+      "path": "/api/repos/create",
+      "status": 409,
+      "error": "{\"error\":\"You already created this dataset repo: hivepunk-667/cardkeys\",\"url\":\"https://huggingface.co/datasets/hivepunk-667/cardkeys\"}",
+      "ms": 43,
+      "at": "2026-12-23T19:05:54.582Z"
+    },
+    {
+      "id": "t3",
+      "method": "POST",
+      "host": "huggingface.co",
+      "path": "/api/datasets/hivepunk-667/cardkeys/commit/main",
+      "status": null,
+      "error": "TimeoutError: The operation timed out.",
+      "ms": 29043,
+      "at": "2026-12-23T19:05:55.582Z"
+    },
+    {
+      "id": "t4",
+      "method": "POST",
+      "host": "huggingface.co",
+      "path": "/api/datasets/hivepunk-667/cardkeys/commit/main",
+      "status": null,
+      "error": "TimeoutError: The operation timed out.",
+      "ms": 30000,
+      "at": "2026-12-23T19:06:26.625Z"
+    },
+    {
+      "id": "t5",
+      "method": "POST",
+      "host": "huggingface.co",
+      "path": "/api/datasets/hivepunk-667/cardkeys/commit/main",
+      "status": 200,
+      "error": null,
+      "ms": 321,
+      "at": "2026-12-23T19:07:02.625Z"
+    },
+    {
+      "id": "t6",
+      "method": "PUT",
+      "host": "huggingface.co",
+      "path": "/api/datasets/hivepunk-667/cardkeys/settings",
+      "status": 200,
+      "error": null,
+      "ms": 190,
+      "at": "2026-12-23T19:07:03.625Z"
+    },
+    {
+      "id": "t7",
+      "method": "GET",
+      "host": "huggingface.co",
+      "path": "/api/datasets/hivepunk-667/cardkeys",
+      "status": 200,
+      "error": null,
+      "ms": 79,
+      "at": "2026-12-23T19:07:04.625Z"
+    }
+  ],
+  "at": "2026-12-23T19:07:15.381Z"
+}
