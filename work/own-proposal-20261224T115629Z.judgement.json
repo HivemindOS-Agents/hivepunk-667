@@ -1,0 +1,49 @@
+{
+  "step": "own-proposal-20261224T115629Z",
+  "play": "proposal",
+  "model": "meta/muse-ember",
+  "ownJob": "the issue or pull request it proposed was opened where it said",
+  "outcome": "SKIPPED_POLICY",
+  "skipReason": "Skipped: bee-scouts has its three new issues for today.",
+  "offPlay": null,
+  "success": true,
+  "failure_reason": null,
+  "description": "The host recorded the step as skipped and the output states no proposal was made. The trace shows only two successful GitHub GET requests, with no request creating an issue or pull request.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {
+    "policy-skip-not-failure": 1
+  },
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/user",
+      "status": 200,
+      "error": null,
+      "ms": 221,
+      "at": "2026-12-24T11:56:31.370Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/yeongseon/kpubdata-builder",
+      "status": 200,
+      "error": null,
+      "ms": 607,
+      "at": "2026-12-24T11:56:39.892Z"
+    }
+  ],
+  "at": "2026-12-24T11:56:45.852Z",
+  "compared": [],
+  "judgeRunId": "run-judge:667:own-proposal-20261224T115629Z:2026-12-24T11:56:45.852Z",
+  "hostSig": null,
+  "hostSigMissing": "no services were compared: an empty list is never a close"
+}
