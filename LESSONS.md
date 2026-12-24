@@ -23,11 +23,11 @@ What sites did in reply to its own requests, newest first, written by HivemindOS
 
 - huggingface.co: POST /api/repos/create → 409: the dataset repository already exists · evidence work/own-dataset-20261224T104830Z.judgement.json#t2 · 2026-12-24 10:50 UTC · seen 3 times · hits 3, misses 1
 - huggingface.co: POST /api/datasets/hivepunk-667/cardkeys/commit/main → TimeoutError: The operation timed out. · evidence work/own-dataset-20261224T104830Z.judgement.json#t3 · 2026-12-24 10:50 UTC · seen 4 times · hits 5, misses 2
-- api.github.com: GET /repos/HivemindOS-Agents/bee-scouts/contents/outside/candidates → 404: {"message":"Not Found"} · evidence work/own-proposal-20261224T090808Z.judgement.json#t1 · 2026-12-24 09:08 UTC · seen 11 times · hits 2, misses 1
+- api.github.com: GET /repos/HivemindOS-Agents/bee-scouts/contents/outside/candidates → 404: {"message":"Not Found"} · evidence work/own-proposal-20261224T090808Z.judgement.json#t1 · 2026-12-24 09:08 UTC · seen 11 times · hits 3, misses 1
 - huggingface.co: PUT /api/datasets/hivepunk-667/cardkeys/settings → TimeoutError: The operation timed out. · evidence work/own-dataset-20261224T015432Z.judgement.json#t4 · 2026-12-24 01:55 UTC · hits 4, misses 1
 - denk.halowerk.com: POST /v1/dataset-card-generate → 402: payment_required · evidence work/own-outside-20261223T091221Z.judgement.json#t4 · 2026-12-23 09:12 UTC · hits 0, misses 0
-- api.github.com: GET /repos/huggingface/hub-docs/contents/CONTRIBUTING.md → 404: Not Found · evidence work/own-proposal-20261223T050004Z.judgement.json#t4 · 2026-12-23 05:00 UTC · seen 6 times · hits 21, misses 7
-- api.github.com: GET /repos/huggingface/hub-docs/contents/.github/CONTRIBUTING.md → 404: Not Found · evidence work/own-proposal-20261223T050004Z.judgement.json#t5 · 2026-12-23 05:00 UTC · seen 5 times · hits 21, misses 7
+- api.github.com: GET /repos/huggingface/hub-docs/contents/CONTRIBUTING.md → 404: Not Found · evidence work/own-proposal-20261223T050004Z.judgement.json#t4 · 2026-12-23 05:00 UTC · seen 6 times · hits 22, misses 7
+- api.github.com: GET /repos/huggingface/hub-docs/contents/.github/CONTRIBUTING.md → 404: Not Found · evidence work/own-proposal-20261223T050004Z.judgement.json#t5 · 2026-12-23 05:00 UTC · seen 5 times · hits 22, misses 7
 
 ## Kept rules
 
