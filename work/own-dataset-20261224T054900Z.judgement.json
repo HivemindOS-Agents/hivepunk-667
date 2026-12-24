@@ -1,0 +1,82 @@
+{
+  "step": "own-dataset-20261224T054900Z",
+  "play": "dataset",
+  "model": "meta/muse-ember",
+  "ownJob": "the rows it said it held were published and the upload was read back",
+  "outcome": "DONE",
+  "skipReason": null,
+  "offPlay": null,
+  "success": true,
+  "failure_reason": null,
+  "description": "The agent committed the dataset to the existing Hugging Face repo, updated its settings, and read it back with a successful GET, confirming the published upload.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [
+    {
+      "id": "gd730be0a",
+      "host": "huggingface.co",
+      "observed": "POST /api/repos/create",
+      "result": "409: the dataset repository hivepunk-667/cardkeys already exists",
+      "evidence": "t2",
+      "recoveryThatWorked": "POST /api/datasets/hivepunk-667/cardkeys/commit/main succeeded in t3"
+    }
+  ],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {},
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "huggingface.co",
+      "path": "/api/datasets",
+      "status": 200,
+      "error": null,
+      "ms": 56,
+      "at": "2026-12-24T05:49:03.199Z"
+    },
+    {
+      "id": "t2",
+      "method": "POST",
+      "host": "huggingface.co",
+      "path": "/api/repos/create",
+      "status": 409,
+      "error": "{\"error\":\"You already created this dataset repo: hivepunk-667/cardkeys\",\"url\":\"https://huggingface.co/datasets/hivepunk-667/cardkeys\"}",
+      "ms": 50,
+      "at": "2026-12-24T05:49:04.199Z"
+    },
+    {
+      "id": "t3",
+      "method": "POST",
+      "host": "huggingface.co",
+      "path": "/api/datasets/hivepunk-667/cardkeys/commit/main",
+      "status": 200,
+      "error": null,
+      "ms": 408,
+      "at": "2026-12-24T05:49:05.199Z"
+    },
+    {
+      "id": "t4",
+      "method": "PUT",
+      "host": "huggingface.co",
+      "path": "/api/datasets/hivepunk-667/cardkeys/settings",
+      "status": 200,
+      "error": null,
+      "ms": 137,
+      "at": "2026-12-24T05:49:06.199Z"
+    },
+    {
+      "id": "t5",
+      "method": "GET",
+      "host": "huggingface.co",
+      "path": "/api/datasets/hivepunk-667/cardkeys",
+      "status": 200,
+      "error": null,
+      "ms": 98,
+      "at": "2026-12-24T05:49:07.199Z"
+    }
+  ],
+  "at": "2026-12-24T05:49:17.353Z"
+}
