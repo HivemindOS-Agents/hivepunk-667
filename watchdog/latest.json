@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "667",
-  "at": "2026-12-23T00:09:14.701Z",
+  "at": "2026-12-24T00:12:40.507Z",
   "version": "watchdog-v1",
   "mode": "dispatch",
   "linksUnchecked": [],
@@ -50,7 +50,7 @@
       "name": "failure_not_in_health",
       "severity": "repair",
       "subject": "propose",
-      "detail": "Its repair of propose has 16 failed attempts, 0 of them after it was delivered.",
+      "detail": "Its repair of propose has 18 failed attempts, 0 of them after it was delivered.",
       "evidence": [],
       "firstSeen": "2026-11-17T14:39:32.476Z"
     },
@@ -73,34 +73,15 @@
       "name": "unknown_cost_as_zero",
       "severity": "report",
       "subject": "ARTIFACTS.md",
-      "detail": "17 lines say $0.00 for a cost that was not priced.",
+      "detail": "32 lines say $0.00 for a cost that was not priced.",
       "evidence": [
         "https://github.com/HivemindOS-Agents/hivepunk-667/blob/main/ARTIFACTS.md"
       ],
       "firstSeen": "2026-11-17T14:39:32.476Z"
     }
   ],
-  "notSeenAgain": [
-    {
-      "id": "wd-667-D22-tools/opp-667-76-checker/checker.py",
-      "check": "D22",
-      "subject": "tools/opp-667-76-checker/checker.py",
-      "firstSeen": "2026-12-21T00:03:03.844Z"
-    },
-    {
-      "id": "wd-667-D23-owner",
-      "check": "D23",
-      "subject": "its steps",
-      "firstSeen": "2026-12-21T00:03:03.844Z"
-    },
-    {
-      "id": "wd-667-D32-tools/card/",
-      "check": "D32",
-      "subject": "tools/card/",
-      "firstSeen": "2026-12-21T00:03:03.844Z"
-    }
-  ],
+  "notSeenAgain": [],
   "said": "3 found",
-  "requests": 24,
-  "elapsedMs": 11095
+  "requests": 25,
+  "elapsedMs": 11683
 }
