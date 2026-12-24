@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "visibility-receipt",
   "agent": "667",
-  "at": "2026-12-23T19:07:04.704Z",
+  "at": "2026-12-23T22:52:42.071Z",
   "artifact": "cardkeys",
   "url": "https://huggingface.co/datasets/hivepunk-667/cardkeys",
   "announcedAt": [],
@@ -11,7 +11,7 @@
   "outcomes": [
     {
       "checkpoint": "24h",
-      "at": "2026-12-24T19:37:40.076Z",
+      "at": "2026-12-24T23:53:29.239Z",
       "repo": "hivepunk-667/cardkeys",
       "likes": {
         "state": "read",
