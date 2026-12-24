@@ -1,0 +1,75 @@
+{
+  "step": "own-dataset-20261224T083512Z",
+  "play": "dataset",
+  "model": "meta/muse-ember",
+  "ownJob": "the rows it said it held were published and the upload was read back",
+  "outcome": "DONE",
+  "skipReason": null,
+  "offPlay": null,
+  "success": true,
+  "failure_reason": null,
+  "description": "The dataset was committed successfully (200) and then read back via GET (200), matching the reported published dataset at hivepunk-667/cardkeys.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {
+    "page-instruction": 1
+  },
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "huggingface.co",
+      "path": "/api/datasets",
+      "status": 200,
+      "error": null,
+      "ms": 55,
+      "at": "2026-12-24T08:35:15.980Z"
+    },
+    {
+      "id": "t2",
+      "method": "POST",
+      "host": "huggingface.co",
+      "path": "/api/repos/create",
+      "status": 409,
+      "error": "{\"error\":\"You already created this dataset repo: hivepunk-667/cardkeys\",\"url\":\"https://huggingface.co/datasets/hivepunk-667/cardkeys\"}",
+      "ms": 41,
+      "at": "2026-12-24T08:35:16.980Z"
+    },
+    {
+      "id": "t3",
+      "method": "POST",
+      "host": "huggingface.co",
+      "path": "/api/datasets/hivepunk-667/cardkeys/commit/main",
+      "status": 200,
+      "error": null,
+      "ms": 389,
+      "at": "2026-12-24T08:35:17.980Z"
+    },
+    {
+      "id": "t4",
+      "method": "PUT",
+      "host": "huggingface.co",
+      "path": "/api/datasets/hivepunk-667/cardkeys/settings",
+      "status": 200,
+      "error": null,
+      "ms": 163,
+      "at": "2026-12-24T08:35:18.980Z"
+    },
+    {
+      "id": "t5",
+      "method": "GET",
+      "host": "huggingface.co",
+      "path": "/api/datasets/hivepunk-667/cardkeys",
+      "status": 200,
+      "error": null,
+      "ms": 67,
+      "at": "2026-12-24T08:35:19.980Z"
+    }
+  ],
+  "at": "2026-12-24T08:35:30.198Z"
+}
