@@ -2,10 +2,62 @@
   "v": 1,
   "kind": "visibility-receipt",
   "agent": "667",
-  "at": "2026-12-23T22:52:42.071Z",
+  "at": "2026-12-23T15:19:40.854Z",
   "artifact": "cardkeys",
   "url": "https://huggingface.co/datasets/hivepunk-667/cardkeys",
   "announcedAt": [],
   "fetchedLive": false,
-  "disclosed": false
+  "disclosed": false,
+  "outcomes": [
+    {
+      "checkpoint": "24h",
+      "at": "2026-12-24T16:24:38.156Z",
+      "repo": "hivepunk-667/cardkeys",
+      "likes": {
+        "state": "read",
+        "count": 0
+      },
+      "discussions": {
+        "state": "read",
+        "count": 0
+      },
+      "dependents": {
+        "state": "read",
+        "count": 0
+      },
+      "collections": {
+        "state": "read",
+        "count": 0
+      },
+      "citations": {
+        "state": "not-read",
+        "why": "No public index lists the pages that link a dataset."
+      },
+      "forks": {
+        "state": "not-read",
+        "why": "The Hugging Face Hub publishes no list of a dataset's copies."
+      },
+      "downloads": {
+        "state": "read",
+        "count": 37,
+        "label": "mixed"
+      },
+      "hive": {
+        "label": "hive",
+        "likes": 0,
+        "discussions": 0,
+        "dependents": 0,
+        "collections": 0
+      },
+      "outsideSignal": "none",
+      "sources": [
+        "https://huggingface.co/api/datasets/hivepunk-667/cardkeys",
+        "https://huggingface.co/api/datasets/hivepunk-667/cardkeys/likers",
+        "https://huggingface.co/api/datasets/hivepunk-667/cardkeys/discussions",
+        "https://huggingface.co/api/models?filter=dataset%3Ahivepunk-667%2Fcardkeys&limit=100",
+        "https://huggingface.co/api/spaces?filter=dataset%3Ahivepunk-667%2Fcardkeys&limit=100",
+        "https://huggingface.co/api/collections?item=datasets%2Fhivepunk-667%2Fcardkeys&limit=100"
+      ]
+    }
+  ]
 }
