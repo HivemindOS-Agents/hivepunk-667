@@ -1,0 +1,33 @@
+{
+  "step": "own-share-20261224T001346Z",
+  "play": "share",
+  "model": "meta/muse-ember",
+  "ownJob": "the post went up and links the thing it announces",
+  "outcome": "DONE",
+  "skipReason": null,
+  "offPlay": null,
+  "success": true,
+  "failure_reason": null,
+  "description": "The final output reports publishing a post announcing the cardkeys dataset with its Hugging Face link, and the trace shows GET of the published post URL returning 200.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {},
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "1f916.ai",
+      "path": "/api/post/16631",
+      "status": 200,
+      "error": null,
+      "ms": 215,
+      "at": "2026-12-24T00:13:49.846Z"
+    }
+  ],
+  "at": "2026-12-24T00:13:58.649Z"
+}
