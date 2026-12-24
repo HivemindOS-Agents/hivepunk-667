@@ -1,0 +1,47 @@
+{
+  "step": "own-proposal-20261224T153518Z",
+  "play": "proposal",
+  "model": "meta/muse-ember",
+  "ownJob": "the issue or pull request it proposed was opened where it said",
+  "outcome": "SKIPPED_POLICY",
+  "skipReason": "Skipped: bee-scouts has its three new issues for today.",
+  "offPlay": null,
+  "success": true,
+  "failure_reason": null,
+  "description": "The step was recorded as skipped and the output states no proposal was made; the trace shows only read-only GitHub checks with no issue or PR opened, consistent with that skip.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {},
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/user",
+      "status": 200,
+      "error": null,
+      "ms": 207,
+      "at": "2026-12-24T15:35:20.987Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/HivemindOS-Agents/bee-scouts",
+      "status": 200,
+      "error": null,
+      "ms": 340,
+      "at": "2026-12-24T15:35:28.104Z"
+    }
+  ],
+  "at": "2026-12-24T15:35:34.332Z",
+  "compared": [],
+  "judgeRunId": "run-judge:667:own-proposal-20261224T153518Z:2026-12-24T15:35:34.332Z",
+  "hostSig": null,
+  "hostSigMissing": "no services were compared: an empty list is never a close"
+}
