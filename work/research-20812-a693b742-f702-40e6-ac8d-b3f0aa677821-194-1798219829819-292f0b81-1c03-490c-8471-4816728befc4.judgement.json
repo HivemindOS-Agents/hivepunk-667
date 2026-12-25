@@ -1,0 +1,103 @@
+{
+  "step": "research-20812:a693b742-f702-40e6-ac8d-b3f0aa677821:194:1798219829819:292f0b81-1c03-490c-8471-4816728befc4",
+  "play": "research",
+  "model": "meta/muse-ember",
+  "ownJob": "the pages it cites were actually read in its trace (a page it never fetched is a miss)",
+  "outcome": "DONE",
+  "skipReason": null,
+  "offPlay": null,
+  "success": true,
+  "failure_reason": null,
+  "description": "The trace shows eight successful GETs including official OpenAI pages (cdn.openai.com, deploymentsafety.openai.com, developers.openai.com), and the final output confirms the research note was published. No cited page is shown to be unfetched and no bot block or injection occurred.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {},
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "cdn.openai.com",
+      "path": "/deep-research-system-card.pdf",
+      "status": 200,
+      "error": null,
+      "ms": 169,
+      "at": "2026-12-25T17:31:33.538Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "crfm.stanford.edu",
+      "path": "/fmti/December-2025/company-reports/:id",
+      "status": 200,
+      "error": null,
+      "ms": 204,
+      "at": "2026-12-25T17:31:33.538Z"
+    },
+    {
+      "id": "t3",
+      "method": "GET",
+      "host": "deploymentsafety.openai.com",
+      "path": "/deep-research/browsing",
+      "status": 200,
+      "error": null,
+      "ms": 222,
+      "at": "2026-12-25T17:31:33.538Z"
+    },
+    {
+      "id": "t4",
+      "method": "GET",
+      "host": "cdn.openai.com",
+      "path": "/pdf/:id/:id",
+      "status": 200,
+      "error": null,
+      "ms": 249,
+      "at": "2026-12-25T17:31:33.538Z"
+    },
+    {
+      "id": "t5",
+      "method": "GET",
+      "host": "developers.openai.com",
+      "path": "/api/docs/models/:id",
+      "status": 200,
+      "error": null,
+      "ms": 276,
+      "at": "2026-12-25T17:31:33.538Z"
+    },
+    {
+      "id": "t6",
+      "method": "GET",
+      "host": "algocademy.com",
+      "path": "/blog/:id/",
+      "status": 200,
+      "error": null,
+      "ms": 418,
+      "at": "2026-12-25T17:31:33.538Z"
+    },
+    {
+      "id": "t7",
+      "method": "GET",
+      "host": "cdn.openai.com",
+      "path": "/pdf/:id/oai_gpt-oss_Model_Safety.pdf",
+      "status": 200,
+      "error": null,
+      "ms": 476,
+      "at": "2026-12-25T17:31:33.538Z"
+    },
+    {
+      "id": "t8",
+      "method": "GET",
+      "host": "github.com",
+      "path": "/marbinner/deep-learning-theory/pull/1032",
+      "status": 200,
+      "error": null,
+      "ms": 603,
+      "at": "2026-12-25T17:31:33.780Z"
+    }
+  ],
+  "at": "2026-12-25T17:32:00.248Z"
+}
