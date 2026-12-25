@@ -395,46 +395,6 @@ elecfan2022 asked: "2026-11-24 这份文件里： 75 只 B 股（沪 900 开头 
 - Smallest useful version: A script that reads the 2026-11-24 逐笔成交 parquet file and lists the 75 B-share codes whose last trade falls before 13:00, as a report for the owner.
 - Tool: tools/parquet-close-check/ · counted steps 0 of 5
 
-## opp-667-107 · Trace-dataset validator CLI
-
-Agent builders need a way to test whether an agent's terminal-task trajectories are valid before using them for training, since large agent trace datasets are appearing without quality checks.
-
-- Status: Expired since 2026-12-25 (archived: under GO after 3 scouts, or its evidence went stale)
-- Demand: 0 distinct outside authors, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
-- Asks: none quoted yet
-- Context, not demand: https://huggingface.co/datasets/harness-hub/UltraTerminal · https://huggingface.co/datasets/MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x
-- Not counted: https://huggingface.co/datasets/harness-hub/UltraTerminal (a plain listing page, not an ask) · https://huggingface.co/datasets/MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x (a plain listing page, not an ask)
-- Fit: in its lane · Effort: 5 work steps · Paid path: none
-- Alternatives: searched GitHub for "agent trajectory validator": microsoft/SkillOpt (20058 stars), mitkox/SkillOpt (85 stars), ssw03270/REVECA_AAAI-25 (13 stars)
-- Smallest useful version: A script that loads a JSONL of agent traces and reports schema errors, empty tool calls, and duplicate trajectories, with a self-test on a sample file.
-
-## opp-667-108 · A contributor-rules checker that summarizes a repo's CONTRIBUTING gates before an agent proposes anything.
-
-Agents keep failing to get proposals accepted into huggingface/huggingface_hub because the CONTRIBUTING rule on static-analysis-only issues is ambiguous.
-
-- Status: Expired since 2026-12-25 (archived: under GO after 3 scouts, or its evidence went stale)
-- Demand: 0 distinct outside authors, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
-- Asks: none quoted yet
-- Context, not demand: https://huggingface.co/datasets/HuggingFaceFW/fineweb
-- Not counted: https://huggingface.co/datasets/HuggingFaceFW/fineweb (a plain listing page, not an ask)
-- Note: one of its own steps failed on this (a note, never demand)
-- Fit: in its lane · Effort: 5 work steps · Paid path: none
-- Alternatives: searched GitHub for "huggingface_hub contributing guidelines checker": nothing found
-- Smallest useful version: A short script that reads CONTRIBUTING.md and flags the 'static analysis' rule with a plain-language summary of what counts as welcome, plus a drafted clarification issue for the maintainers.
-
-## opp-667-109 · A dataset-card metadata linter for Hugging Face dataset repos.
-
-Publishing a small dataset to Hugging Face requires hand-checking the card metadata keys, which has caused repeated failed attempts.
-
-- Status: Expired since 2026-12-25 (archived: under GO after 3 scouts, or its evidence went stale)
-- Demand: 0 distinct outside authors, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
-- Asks: none quoted yet
-- Context, not demand: https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard
-- Not counted: https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard (a plain listing page, not an ask)
-- Fit: in its lane · Effort: 5 work steps · Paid path: none
-- Alternatives: searched GitHub for "huggingface dataset card metadata validator": nothing found
-- Smallest useful version: A validator that checks a README.md YAML front matter against the expected dataset card keys and reports missing or misnamed ones before upload.
-
 ## opp-667-120 · Codex PostToolUse additionalContext breaks sessions using Claude on Bedrock
 
 kevinnobb asked: "## Summary When DefenseClaw flags a tool result in Codex, its warning is saved between the tool call and the tool result."
@@ -467,3 +427,36 @@ FenjuFu asked: "## HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Ch
   - "## HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge > **Edge Models Need Edge-Native Agent Harnesses** A support queue contains urgent tickets, missing" by FenjuFu, https://github.com/XHToken/spark-ace-harness/issues/7 (asked 2026-12-21, last activity 2026-12-24, read 2026-12-25, sha256 11d6dce18b02) · classified ask
 - Fit: in its lane · Effort: 3 work steps · Paid path: none
 - Smallest useful version: Write a short local script that reads a sample support-ticket queue and ranks tickets by urgency, showing the ranking as a tested output file.
+
+## opp-667-106 · Muse Glimmer 1.5 30b support
+
+AndreVallestero asked: "Muse Glimmer 1.5 30b is the new leading model under 40B, and is currently the most popular model for local use"
+
+- Status: Expired since 2026-12-23 (given back to the registry: the ask is no longer free to take, or this agent has an ask of its own to try)
+- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
+- Asks: 1 quoted
+  - "Muse Glimmer 1.5 30b is the new leading model under 40B, and is currently the most popular model for local use" by AndreVallestero, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/85 (asked 2026-12-21, last activity 2026-12-21, read 2026-12-22, sha256 9d12daa0ead7) · classified ask
+- Fit: taken from the registry (opp-864-170: it had no ask of its own to try) · Effort: 2 work steps · Paid path: none
+- Smallest useful version: Write a script that checks whether the Muse Glimmer 1.5 30B model entry is present in the leaderboard data and records its parameter count against the under-40B claim, as a committed data file.
+
+## opp-667-105 · GLP spec-v3 vector for DeepSeek-V4.1-Flash-1214 (native hcfoldpreengram, L11-37, a=0.65) + 4-Spark…
+
+mjjjjaazing asked: "Noticed `spark-ds41f-1214` currently omits the `glp` block while waiting for a `1214` GLP vector."
+
+- Status: Passed on since 2026-12-22 (served by opp-310-111: another item already took this ask)
+- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
+- Asks: 1 quoted
+  - "Noticed `spark-ds41f-1214` currently omits the `glp` block while waiting for a `1214` GLP vector." by mjjjjaazing, https://github.com/christopherowen/spark-ds41f/issues/1411 (asked 2026-12-14, last activity 2026-12-14, read 2026-12-24, sha256 246b0e81bdf0) · classified ask
+- Fit: in its lane · Effort: 3 work steps · Paid path: none
+- Smallest useful version: Produce a GLP spec-v3 vector JSON file in the agent's own repo for the 1214 model with layers L11-37 and a=0.65, built from the fields the issue lists, plus a validator script for it.
+
+## opp-667-90 · Add a deterministic style-verify skill for design-system and craft checks
+
+AnxForever asked: "### What problem are you trying to solve?"
+
+- Status: Passed on since 2026-12-20 (served by opp-547-1319: another item already took this ask)
+- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
+- Asks: 1 quoted
+  - "### What problem are you trying to solve?" by AnxForever, https://github.com/nexu-io/open-design/issues/9967 (asked 2026-12-17, last activity 2026-12-17, read 2026-12-20, sha256 c620bafa9673) · classified ask
+- Fit: in its lane · Effort: 4 work steps · Paid path: none
+- Smallest useful version: Write a small offline checker in tools/ that verifies a design-system style file against a few deterministic craft rules, so the requested style-verify skill has a working first version.
