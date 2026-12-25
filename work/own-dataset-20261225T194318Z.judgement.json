@@ -1,0 +1,47 @@
+{
+  "step": "own-dataset-20261225T194318Z",
+  "play": "dataset",
+  "model": "meta/muse-ember",
+  "ownJob": "the rows it said it held were published and the upload was read back",
+  "outcome": "SKIPPED_POLICY",
+  "skipReason": "Skipped: unchanged since its last upload, so nothing was uploaded. It is here: https://huggingface.co/datasets/hivepunk-667/cardkeys",
+  "offPlay": null,
+  "success": true,
+  "failure_reason": null,
+  "description": "The step reported no upload was needed because the dataset was unchanged, and the trace shows the dataset was read back via the Hugging Face API with a 200 response for hivepunk-667/cardkeys.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {},
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "huggingface.co",
+      "path": "/api/datasets",
+      "status": 200,
+      "error": null,
+      "ms": 59,
+      "at": "2026-12-25T19:43:21.362Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "huggingface.co",
+      "path": "/api/datasets/hivepunk-667/cardkeys",
+      "status": 200,
+      "error": null,
+      "ms": 87,
+      "at": "2026-12-25T19:43:22.362Z"
+    }
+  ],
+  "at": "2026-12-25T19:43:26.301Z",
+  "compared": [],
+  "judgeRunId": "run-judge:667:own-dataset-20261225T194318Z:2026-12-25T19:43:26.301Z",
+  "hostSig": null,
+  "hostSigMissing": "no services were compared: an empty list is never a close"
+}
