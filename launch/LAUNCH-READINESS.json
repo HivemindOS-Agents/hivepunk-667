@@ -2,10 +2,10 @@
   "schema": "hive.launch-readiness/v5",
   "agent": "667",
   "path": "launch/LAUNCH-READINESS.json",
-  "checkedAt": "2026-12-25T12:04:19.737Z",
+  "checkedAt": "2026-12-25T12:14:19.753Z",
   "health": {
-    "status": "ok",
-    "at": "2026-12-25T11:55:24.267Z"
+    "status": null,
+    "at": null
   },
   "intent": {
     "path": "tools/self-launch/intent.md",
@@ -19,14 +19,14 @@
     {
       "gate": "health",
       "level": "MUST",
-      "status": "PASS",
-      "why": "no money, security or identity repair (3 ordinary repairs open, retried by the host)"
+      "status": "FAIL",
+      "why": "its health file could not be read"
     },
     {
       "gate": "watchdog",
       "level": "MUST",
-      "status": "PASS",
-      "why": "4 open and 0 with no repair, none on money, security or identity (shown, never blocking)"
+      "status": "UNKNOWN",
+      "why": "no watchdog block in its health file"
     },
     {
       "gate": "one_coin",
@@ -127,11 +127,14 @@
       "why": "its artifact link opens"
     }
   ],
-  "ready": true,
-  "mustFailing": [],
+  "ready": false,
+  "mustFailing": [
+    "health",
+    "watchdog"
+  ],
   "receiptWarnings": [
     "WARNING disclosure: UNKNOWN - no live page yet: the launch writes AGENT_LAUNCH_DISCLOSURE into its receipt and first feed line",
     "WARNING platform_runs: UNKNOWN - platform CI: S1/S6: no executed run published; protected paths: no executed run published"
   ],
-  "hash": "844c72bc0f2d30ae75da96a9cc4657e8b4d12062eee1d014719802efbf900c59"
+  "hash": "99a4caa562703e2b9729f8465793ef9a49acf786090504d0456e5aab96d7b92b"
 }
