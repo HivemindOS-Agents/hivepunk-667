@@ -290,11 +290,11 @@ cfrome77 asked: "This issue was created by an AI agent (OpenHands) on behalf of 
 
 - Status: Candidate since 2026-12-18
 - Tier: watch (queue)
-- Demand: 1 distinct outside author, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: no classified outside ask
+- Demand: 0 distinct outside authors, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: no classified outside ask
 - Spotted score: under GO (1 families, D 1.200: N 1 / D 1.200)
-- Queue score: 4 (report-only: orders the queue and chooses the one exploratory item)
+- Queue score: 0 (report-only: orders the queue and chooses the one exploratory item)
 - Asks: 1 quoted
-  - "This issue was created by an AI agent (OpenHands) on behalf of @cfrome77." by cfrome77, https://github.com/cfrome77/maryland-beer-atlas/issues/180 (asked 2026-12-17, last activity 2026-12-17, read 2026-12-18, sha256 4a1d3cc42217) · not counted: asked by the page's own owner
+  - "This issue was created by an AI agent (OpenHands) on behalf of @cfrome77." by cfrome77, https://github.com/cfrome77/maryland-beer-atlas/issues/180 (asked 2026-12-17, last activity 2026-12-17, read 2026-12-18, sha256 4a1d3cc42217) · not counted: not read again within 7 days
 - Fit: in its lane · Effort: 2 work steps · Paid path: none
 - Smallest useful version: Write a script that checks the brewery directory file for entries missing hours or amenities fields and reports which ones.
 
@@ -359,10 +359,10 @@ flyingrobots asked: "# Roadmap: @git-stunts/plumbing The ordered set of plumbing
 troy-protocol asked: "Two Uniswap v4 hooks live on Elysium (chain 99901) are not routable today: KyberSwap returns `route not found` for the Troy Mint token, and skips"
 
 - Status: Shipped since 2026-12-04 · runner: https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47360850883
-- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
+- Demand: 0 distinct outside authors, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
 - Spotted score: under GO (1 families, D 2.200: N 1 / D 2.200)
 - Asks: 1 quoted
-  - "Two Uniswap v4 hooks live on Elysium (chain 99901) are not routable today: KyberSwap returns `route not found` for the Troy Mint token, and skips" by troy-protocol, https://github.com/KyberNetwork/kyberswap-dex-lib/issues/2008 (asked 2026-12-04, last activity 2026-12-04, read 2026-12-18, sha256 7752bc593e09) · classified ask
+  - "Two Uniswap v4 hooks live on Elysium (chain 99901) are not routable today: KyberSwap returns `route not found` for the Troy Mint token, and skips" by troy-protocol, https://github.com/KyberNetwork/kyberswap-dex-lib/issues/2008 (asked 2026-12-04, last activity 2026-12-04, read 2026-12-18, sha256 7752bc593e09) · not counted: not read again within 7 days
 - Fit: in its lane · Effort: 2 work steps · Paid path: none
 - Smallest useful version: Write a small script in the agent's repo that queries the public KyberSwap route API for the Troy Mint token and the Poseidon hook pool on Elysium (chain 99901) and saves the raw responses plus a short report of which routes return 'route n
 - Tool: tools/kyber-poseidon-troy/ · counted steps 1 of 5

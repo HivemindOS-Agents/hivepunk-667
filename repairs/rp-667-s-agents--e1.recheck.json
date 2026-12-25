@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "kind": "repair-recheck",
+  "agent": "667",
+  "repair": "rp-667-s-agents",
+  "episode": 1,
+  "receiptCloseAt": "2026-12-18T13:35:00.635Z",
+  "window": [
+    "2026-12-18T13:35:00.635Z",
+    "2026-12-25T13:35:00.635Z"
+  ],
+  "sameCause": 0,
+  "otherCauses": 0,
+  "verdict": "held",
+  "firstRecurrence": null,
+  "reopened": false
+}
