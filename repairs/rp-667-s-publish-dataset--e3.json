@@ -1,0 +1,68 @@
+{
+  "v": 1,
+  "kind": "repair-receipt",
+  "agent": "667",
+  "repair": "rp-667-s-publish-dataset",
+  "episode": 3,
+  "repairKind": "step:publish-dataset",
+  "artifact": "publish-dataset",
+  "source": {
+    "type": "host-step",
+    "ref": "step:own-dataset-20261224T015432Z",
+    "health": "https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/667.json"
+  },
+  "cause": {
+    "text": "The commit returned 200 but the settings request timed out and no read-back of the published upload occurred, and the agent itself reported failure.",
+    "hash": "the commit returned # but the settings request timed out and no read-back of the published upload occurred, and the agent itself reported failure.",
+    "laterCauses": [
+      "Upload to Hugging Face timed out and the dataset was not published or read back.",
+      "The upload commit succeeded but there is no read-back in the trace and the settings update timed out, so the published rows were not verified as this step required."
+    ],
+    "hashes": [
+      "the commit returned # but the settings request timed out and no read-back of the published upload occurred, and the agent itself reported failure.",
+      "upload to hugging face timed out and the dataset was not published or read back.",
+      "the upload commit succeeded but there is no read-back in the trace and the settings update timed out, so the published rows were not verified as this step requi"
+    ]
+  },
+  "openedAt": "2026-12-24T01:54:59.383Z",
+  "states": [
+    "REGRESSED",
+    "REPAIR_ATTEMPTED",
+    "RELEASED"
+  ],
+  "counters": {
+    "failedAttempts": 3,
+    "sameCause": 1,
+    "recurrences": 1
+  },
+  "escalation": null,
+  "fix": {
+    "commits": [],
+    "by": "none"
+  },
+  "verification": {
+    "kind": "public-step",
+    "link": "https://github.com/HivemindOS-Agents/hivepunk-667/blob/main/work/own-dataset-20261225T115632Z.judgement.json"
+  },
+  "close": {
+    "kind": "outcome-verified",
+    "closedBy": "step: a publish-dataset step ended done (own-dataset-20261225T115632Z); its judge passed (https://github.com/HivemindOS-Agents/hivepunk-667/blob/main/work/own-dataset-20261225T115632Z.judgement.json)",
+    "at": "2026-12-25T11:56:47.740Z",
+    "removedWithoutClosure": false,
+    "why": null
+  },
+  "check": {
+    "tested": "output",
+    "unusedData": true,
+    "why": "A later step with other input ended done and its public record was judged. The failing case was not run again."
+  },
+  "recheckDue": "2027-01-01T11:56:47.740Z",
+  "cause_code": "service-unavailable",
+  "cause_class": "external",
+  "cause_line": "An outside service did not answer; it is tried again later.",
+  "raw_reason_url": "https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/667.json",
+  "runVerdict": "pass",
+  "limitations": [
+    "Only a result was checked, not the failing case."
+  ]
+}
