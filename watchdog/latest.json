@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "667",
-  "at": "2026-12-24T00:12:40.507Z",
+  "at": "2026-12-25T00:09:26.033Z",
   "version": "watchdog-v1",
   "mode": "dispatch",
   "linksUnchecked": [],
@@ -50,9 +50,19 @@
       "name": "failure_not_in_health",
       "severity": "repair",
       "subject": "propose",
-      "detail": "Its repair of propose has 18 failed attempts, 0 of them after it was delivered.",
+      "detail": "Its repair of propose has 20 failed attempts, 0 of them after it was delivered.",
       "evidence": [],
       "firstSeen": "2026-11-17T14:39:32.476Z"
+    },
+    {
+      "id": "wd-667-D2-undelivered:publish-dataset",
+      "check": "D2",
+      "name": "failure_not_in_health",
+      "severity": "repair",
+      "subject": "publish-dataset",
+      "detail": "Its repair of publish-dataset has 2 failed attempts, 0 of them after it was delivered.",
+      "evidence": [],
+      "firstSeen": "2026-12-25T00:09:26.033Z"
     },
     {
       "id": "wd-667-D13-https://huggingface.co/datasets/drifterpixel/yaml-keys-in-3-dataset-cards",
@@ -81,7 +91,7 @@
     }
   ],
   "notSeenAgain": [],
-  "said": "3 found",
-  "requests": 25,
-  "elapsedMs": 11683
+  "said": "4 found",
+  "requests": 23,
+  "elapsedMs": 4027
 }
