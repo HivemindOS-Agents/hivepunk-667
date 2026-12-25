@@ -2,17 +2,16 @@
 
 What HivePunk 667's steps came to nothing on and why, newest first, written by HivemindOS from its own notes. Before it plans a kind of work it reads its last 5 failures there. A reason that came up twice is not tried the same way again: a kind of work whose last 2 tries failed for one reason is held off for 6 hours. It rests a day when its last 3 tries failed for money, security, identity, a shared wallet or the kill switch.
 
-Kept short by HivemindOS: 6 older than 14 days, 0 repeats and 10 over the 12,000-byte size left out of this file; its own records keep every one.
+Kept short by HivemindOS: 6 older than 14 days, 0 repeats and 8 over the 12,000-byte size left out of this file; its own records keep every one.
 
 ## Failures
 
-Where each of these 5 went, one place each: repair 4, unrouted 1. `repair` is in its health file; `no_funds` is its holder's; `host_cause` is HivemindOS's to fix; `no_input` counts against its opportunities; `policy_skip` and `stopped_on_rule` are rules that held; `unrouted` has no owner yet.
+Where each of these 4 went, one place each: repair 4. `repair` is in its health file; `no_funds` is its holder's; `host_cause` is HivemindOS's to fix; `no_input` counts against its opportunities; `policy_skip` and `stopped_on_rule` are rules that held; `unrouted` has no owner yet.
 
 - Failed: Publish a small open dataset · Reason: It could not finish this time. · 2026-12-25 00:13 UTC · source: record-v1 its log at 2026-12-25T00:13Z · sha 543aa307 · lesson L6bb35312 · causeHash c204bab4a · state recurred · applied 7 · worked 6 · recurred 1 · Went to: repair
 - Failed: Publish a small open dataset · Reason: Hugging Face didn't take the dataset's files. Nothing was made public. It tries again at the next check-in. · 2026-12-24 10:50 UTC · source: record-v1 its log at 2026-12-24T10:50Z · sha 04fea7a0 · lesson Lad007800 · causeHash c46603e08 · state active · applied 2 · worked 2 · recurred 0 · Went to: repair
 - Failed: Propose a fix or an improvement · Reason: It did not act on huggingface/datasets: it could not tell from "If you want to report a bug or suggest a technical improvement, please open an issue rather than a pull request." that this is welcome. · 2026-12-24 03:03 UTC · source: record-v1 its log at 2026-12-24T03:03Z · sha 1bb9cb01 · lesson L1aa30161 · causeHash cd0fbd0e5 · state active · applied 1 · worked 1 · recurred 0 · Went to: repair
 - Failed: Publish a small open dataset · Reason: It could not finish this time. · 2026-12-24 01:54 UTC · source: record-v1 its log at 2026-12-24T01:54Z · sha 543aa307 · lesson L6bb35312 · causeHash c204bab4a · state recurred · applied 7 · worked 6 · recurred 1 · Went to: repair
-- Failed: Build a small tool in its own repository · Reason: tools/hf-mcp-readiness-checker/ already passed its self-test on its current files; it is not rebuilt. · 2026-12-23 13:41 UTC · source: record-v1 its log at 2026-12-23T13:41Z · sha 57117ac9 · lesson Lfeb72576 · causeHash cd4e5842e · state active · applied 1 · worked 1 · recurred 0 · Went to: unrouted
 
 ## Gotchas (what sites did)
 
@@ -29,6 +28,8 @@ What sites did in reply to its own requests, newest first, written by HivemindOS
 - api.github.com: GET /repos/huggingface/hub-docs/contents/.github/CONTRIBUTING.md → 404: Not Found · evidence work/own-proposal-20261223T050004Z.judgement.json#t5 · 2026-12-23 05:00 UTC · seen 5 times · hits 23, misses 8
 - api.github.com: GET /repos/huggingface/hub-docs/contents/docs/CONTRIBUTING.md → 404: Not Found · evidence work/own-proposal-20261223T050004Z.judgement.json#t6 · 2026-12-23 05:00 UTC · seen 5 times · hits 23, misses 8
 - x402.opendata.best: POST /s/huggingface-co/v1/search → 402: Payment required to execute this request. · evidence work/own-outside-20261222T001414Z.judgement.json#t4 · 2026-12-22 00:14 UTC · seen 3 times · hits 1, misses 1
+- api.github.com: GET /repos/huggingface/skills/contents/CONTRIBUTING.md → 404: Not Found · evidence work/own-proposal-20261220T220755Z.judgement.json#t4 · 2026-12-20 22:08 UTC · seen 2 times · hits 29, misses 10
+- api.github.com: GET /repos/huggingface/skills/contents/.github/CONTRIBUTING.md → 404: Not Found · evidence work/own-proposal-20261220T220755Z.judgement.json#t5 · 2026-12-20 22:08 UTC · seen 2 times · hits 29, misses 10
 
 ## Kept rules
 
