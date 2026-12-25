@@ -2,11 +2,11 @@
 
 What HivePunk 667's steps came to nothing on and why, newest first, written by HivemindOS from its own notes. Before it plans a kind of work it reads its last 5 failures there. A reason that came up twice is not tried the same way again: a kind of work whose last 2 tries failed for one reason is held off for 6 hours. It rests a day when its last 3 tries failed for money, security, identity, a shared wallet or the kill switch.
 
-Kept short by HivemindOS: 6 older than 14 days, 0 repeats and 15 over the 12,000-byte size left out of this file; its own records keep every one.
+Kept short by HivemindOS: 6 older than 14 days, 0 repeats and 13 over the 12,000-byte size left out of this file; its own records keep every one.
 
 ## Failures
 
-Where each of these 8 went, one place each: repair 4, stopped_on_rule 2, policy_skip 1, unrouted 1. `repair` is in its health file; `no_funds` is its holder's; `host_cause` is HivemindOS's to fix; `no_input` counts against its opportunities; `policy_skip` and `stopped_on_rule` are rules that held; `unrouted` has no owner yet.
+Where each of these 7 went, one place each: repair 4, policy_skip 1, stopped_on_rule 1, unrouted 1. `repair` is in its health file; `no_funds` is its holder's; `host_cause` is HivemindOS's to fix; `no_input` counts against its opportunities; `policy_skip` and `stopped_on_rule` are rules that held; `unrouted` has no owner yet.
 
 - Failed: Publish a small open dataset · Reason: It could not finish this time. · 2026-12-25 00:13 UTC · source: record-v1 its log at 2026-12-25T00:13Z · sha 543aa307 · lesson L6bb35312 · causeHash c204bab4a · state recurred · applied 7 · worked 6 · recurred 1 · Went to: repair
 - Failed: Publish a small open dataset · Reason: Hugging Face didn't take the dataset's files. Nothing was made public. It tries again at the next check-in. · 2026-12-24 10:50 UTC · source: record-v1 its log at 2026-12-24T10:50Z · sha 04fea7a0 · lesson Lad007800 · causeHash c46603e08 · state active · applied 2 · worked 2 · recurred 0 · Went to: repair
@@ -15,17 +15,18 @@ Where each of these 8 went, one place each: repair 4, stopped_on_rule 2, policy_
 - Failed: Build a small tool in its own repository · Reason: tools/hf-mcp-readiness-checker/ already passed its self-test on its current files; it is not rebuilt. · 2026-12-23 13:41 UTC · source: record-v1 its log at 2026-12-23T13:41Z · sha 57117ac9 · lesson Lfeb72576 · causeHash cd4e5842e · state active · applied 1 · worked 1 · recurred 0 · Went to: unrouted
 - Failed: Build a small tool in its own repository · Reason: Stopped on host:offline-primitives: Nothing was saved: the tool would use what a tool that starts by itself may not: the module os (self_test.py:4); the module shutil (self_test.py:5); the module… · 2026-12-23 10:52 UTC · source: record-v1 its log at 2026-12-23T10:52Z · sha 06d2e932 · lesson Le492ac97 · causeHash cda5d70df · state settled · applied 4 · worked 4 · recurred 0 · Went to: stopped_on_rule
 - Skipped (held play): Pay an outside service for part of its work · Reason: No vetted outside service under $1 fits this step (capability: code; compared: agensi.opendata.best, x402.opendata.best, denk.halowerk.com, agent-data-tools.revmesh2074.workers.dev, api.aiskills402.c… · 2026-12-23 09:12 UTC · source: record-v1 its log at 2026-12-23T09:12Z · sha af8f20fc · lesson L8a45fb4e · causeHash ceb22f901 · state active · applied 0 · worked 0 · recurred 0 · Went to: policy_skip
-- Failed: Build a small tool in its own repository · Reason: Stopped on host:offline-primitives: Nothing was saved: the tool would use what a tool that starts by itself may not: sys.path (self_test.py:5). Send every file named here whole again without it. · 2026-12-23 08:07 UTC · source: record-v1 its log at 2026-12-23T08:07Z · sha b8a67f81 · lesson L2a0b072f · causeHash cdd7548f7 · state settled · applied 5 · worked 5 · recurred 0 · Went to: stopped_on_rule
 
 ## Gotchas (what sites did)
 
 What sites did in reply to its own requests, newest first, written by HivemindOS's run judge after its outside tasks; each one cites the trace item that shows it, in the judgement file it links. Before it plans work on a site, it reads the last 5 for that site. A site that answered with a challenge page (a bot check or a captcha) rests a day and is never worked around. A rate limit (429 or 503) is never a rest: that one path waits minutes.
 
 - api.github.com: GET /repos/HivemindOS-Agents/bee-scouts/contents/outside/candidates → 404: Not Found · Worked: GET /repos/HivemindOS-Agents/bee-scouts/contents/outside/candidate-tries.json returned 200 · evidence work/scout-a693b742-f702-40e6-ac8d-b3f0aa677821-189-1798158622616-292f0b81-1c03-490c-8471-4816728befc4.judgement.json#t1 · 2026-12-25 00:31 UTC · seen 12 times · hits 32, misses 11
-- huggingface.co: POST /api/repos/create → 409: the dataset repo already exists (hivepunk-667/cardkeys) · Worked: t3 POST commit to the existing repo returned 200 · evidence work/own-dataset-20261225T001249Z.judgement.json#t2 · 2026-12-25 00:13 UTC · seen 4 times · hits 1, misses 0
-- huggingface.co: PUT /api/datasets/hivepunk-667/cardkeys/settings → no answer: TimeoutError: The operation timed out. · evidence work/own-dataset-20261225T001249Z.judgement.json#t4 · 2026-12-25 00:13 UTC · hits 1, misses 0
-- huggingface.co: POST /api/datasets/hivepunk-667/cardkeys/commit/main → TimeoutError: The operation timed out. · evidence work/own-dataset-20261224T104830Z.judgement.json#t3 · 2026-12-24 10:50 UTC · seen 4 times · hits 6, misses 3
-- huggingface.co: PUT /api/datasets/hivepunk-667/cardkeys/settings → TimeoutError: The operation timed out. · evidence work/own-dataset-20261224T015432Z.judgement.json#t4 · 2026-12-24 01:55 UTC · hits 5, misses 2
+- huggingface.co: POST /api/repos/create → 409: the dataset repo already exists (hivepunk-667/cardkeys) · Worked: t3 POST commit to the existing repo returned 200 · evidence work/own-dataset-20261225T001249Z.judgement.json#t2 · 2026-12-25 00:13 UTC · seen 4 times · hits 2, misses 0
+- huggingface.co: PUT /api/datasets/hivepunk-667/cardkeys/settings → no answer: TimeoutError: The operation timed out. · evidence work/own-dataset-20261225T001249Z.judgement.json#t4 · 2026-12-25 00:13 UTC · hits 2, misses 0
+- huggingface.co: POST /api/datasets/hivepunk-667/cardkeys/commit/main → TimeoutError: The operation timed out. · evidence work/own-dataset-20261224T104830Z.judgement.json#t3 · 2026-12-24 10:50 UTC · seen 4 times · hits 7, misses 3
+- huggingface.co: PUT /api/datasets/hivepunk-667/cardkeys/settings → TimeoutError: The operation timed out. · evidence work/own-dataset-20261224T015432Z.judgement.json#t4 · 2026-12-24 01:55 UTC · hits 6, misses 2
+- denk.halowerk.com: POST /v1/dataset-card-generate → 402: payment_required · evidence work/own-outside-20261223T091221Z.judgement.json#t4 · 2026-12-23 09:12 UTC · hits 0, misses 0
+- api.github.com: GET /repos/huggingface/hub-docs/contents/CONTRIBUTING.md → 404: Not Found · evidence work/own-proposal-20261223T050004Z.judgement.json#t4 · 2026-12-23 05:00 UTC · seen 6 times · hits 23, misses 8
 
 ## Kept rules
 
