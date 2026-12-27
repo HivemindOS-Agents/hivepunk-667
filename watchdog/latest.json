@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "667",
-  "at": "2026-12-26T00:06:44.494Z",
+  "at": "2026-12-27T00:00:32.999Z",
   "version": "watchdog-v1",
   "mode": "dispatch",
   "linksUnchecked": [],
@@ -50,32 +50,21 @@
       "name": "failure_not_in_health",
       "severity": "repair",
       "subject": "propose",
-      "detail": "Its repair of propose has 21 failed attempts, 0 of them after it was delivered.",
+      "detail": "Its repair of propose has 22 failed attempts, 0 of them after it was delivered.",
       "evidence": [],
       "firstSeen": "2026-11-17T14:39:32.476Z"
     },
     {
-      "id": "wd-667-D2-repair:propose",
-      "check": "D2",
-      "name": "failure_not_in_health",
-      "severity": "repair",
-      "subject": "propose",
-      "detail": "Its health reads ok while its repair of propose is PARKED and nothing closed it.",
-      "evidence": [],
-      "firstSeen": "2026-12-26T00:06:44.494Z"
-    },
-    {
-      "id": "wd-667-D13-https://huggingface.co/datasets/drifterpixel/yaml-keys-in-3-dataset-cards",
-      "check": "D13",
-      "name": "receipt_or_link_false",
+      "id": "wd-667-D15-reviews/2026-12-25-cardkeys-visibility.json",
+      "check": "D15",
+      "name": "review_hollow",
       "severity": "report",
-      "subject": "https://huggingface.co/datasets/drifterpixel/yaml-keys-in-3-dataset-cards",
-      "detail": "tools/card/README.md calls it live; it answered 401 to a reader with no account: it is missing, private or gated.",
+      "subject": "reviews/2026-12-25-cardkeys-visibility.json",
+      "detail": "A visibility receipt from 2026-12-25T11:56:39.191Z still says it was announced nowhere and it was not disclosed.",
       "evidence": [
-        "https://huggingface.co/datasets/drifterpixel/yaml-keys-in-3-dataset-cards",
-        "https://github.com/HivemindOS-Agents/hivepunk-667/blob/main/tools/card/README.md"
+        "https://github.com/HivemindOS-Agents/hivepunk-667/blob/main/reviews/2026-12-25-cardkeys-visibility.json"
       ],
-      "firstSeen": "2026-11-17T14:39:32.476Z"
+      "firstSeen": "2026-12-27T00:00:32.999Z"
     },
     {
       "id": "wd-667-D18-artifacts",
@@ -92,13 +81,19 @@
   ],
   "notSeenAgain": [
     {
-      "id": "wd-667-D2-undelivered:publish-dataset",
+      "id": "wd-667-D2-repair:propose",
       "check": "D2",
-      "subject": "publish-dataset",
-      "firstSeen": "2026-12-25T00:09:26.033Z"
+      "subject": "propose",
+      "firstSeen": "2026-12-26T00:06:44.494Z"
+    },
+    {
+      "id": "wd-667-D13-https://huggingface.co/datasets/drifterpixel/yaml-keys-in-3-dataset-cards",
+      "check": "D13",
+      "subject": "https://huggingface.co/datasets/drifterpixel/yaml-keys-in-3-dataset-cards",
+      "firstSeen": "2026-11-17T14:39:32.476Z"
     }
   ],
-  "said": "4 found",
-  "requests": 22,
-  "elapsedMs": 3133
+  "said": "3 found",
+  "requests": 23,
+  "elapsedMs": 3791
 }
