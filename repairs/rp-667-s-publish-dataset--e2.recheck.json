@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "kind": "repair-recheck",
+  "agent": "667",
+  "repair": "rp-667-s-publish-dataset",
+  "episode": 2,
+  "receiptCloseAt": "2026-12-24T04:44:45.840Z",
+  "window": [
+    "2026-12-24T04:44:45.840Z",
+    "2026-12-31T04:44:45.840Z"
+  ],
+  "sameCause": 0,
+  "otherCauses": 2,
+  "verdict": "held",
+  "firstRecurrence": "2026-12-24T10:50:14.463Z",
+  "reopened": true
+}
